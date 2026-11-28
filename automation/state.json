@@ -16,9 +16,9 @@
       "at": "2026-11-28T14:00:46.066Z"
     },
     "2023-8": {
-      "attempts": 1,
-      "error": "AI convert me 40 question fail rahe",
-      "at": "2026-11-28T14:21:09.417Z"
+      "attempts": 2,
+      "error": "AI convert me 39 question fail rahe",
+      "at": "2026-11-28T17:29:17.985Z"
     }
   },
   "exhausted": {},
