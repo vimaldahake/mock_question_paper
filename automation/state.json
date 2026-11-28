@@ -29,6 +29,11 @@
       "attempts": 1,
       "error": "AI convert me 7 question fail rahe",
       "at": "2026-11-28T20:32:08.865Z"
+    },
+    "2023-17": {
+      "attempts": 1,
+      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.13 — Option B aur C aur D same hain: \"5\"\n• Math Q.22 — Option B aur D same hain: \"5 cm\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-11-28T21:13:48.872Z"
     }
   },
   "exhausted": {},
