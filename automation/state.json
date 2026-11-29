@@ -54,6 +54,11 @@
       "attempts": 1,
       "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• Reasoning Q.22 — Option B aur C same hain: \"p × q + r\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-11-29T06:45:41.273Z"
+    },
+    "2022-5": {
+      "attempts": 1,
+      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• G.K Q.15 — Option A aur D same hain: \"5 km\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-11-29T07:26:08.054Z"
     }
   },
   "exhausted": {
