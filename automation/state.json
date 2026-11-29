@@ -64,6 +64,11 @@
       "attempts": 1,
       "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.4 — Option A aur C aur D same hain: \"i have never played any game off side this track during the season.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-11-29T11:29:19.374Z"
+    },
+    "2022-10": {
+      "attempts": 1,
+      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.24 — Option B aur D same hain: \"9\"\n• English Q.15 — Option A aur B aur C aur D same hain: \"there are three cupholders placed on the cupboards of the secretariat table.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-11-29T12:09:25.411Z"
     }
   },
   "exhausted": {
