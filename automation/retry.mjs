@@ -218,9 +218,14 @@ async function processPaper(K, task, tmpPdf) {
       if (!m) throw new Error("AI convert ka result samajh nahi aaya: " + txt.slice(0, 200));
       stats = { text: +m[1], img: +m[2], fail: +m[3] };
       log(`   AI round ${round}: text ${stats.text}, image ${stats.img}, fail ${stats.fail}`);
-      if (stats.fail > 0) await sleep(5000);
+      if (stats.fail > 0) {
+        const why = await page.$$eval("#aiRes .err", (ns) => ns.map((n) => n.textContent.trim()));
+        why.slice(0, 12).forEach((w) => log("      " + w.slice(0, 220)));
+        stats.why = why;
+        await sleep(5000);
+      }
     }
-    if (stats.fail > 0) throw new Error(`AI convert me ${stats.fail} question fail rahe`);
+    if (stats.fail > 0) throw new Error(`AI convert me ${stats.fail} question fail rahe` + (stats.why && stats.why.length ? ":\n" + stats.why.slice(0, 6).map((w) => w.slice(0, 160)).join("\n") : ""));
     const ftn = parseInt(/\((\d+)\)/.exec(await page.locator("#tbFinal").innerText())[1], 10);
     if (ftn !== total) throw new Error(`Final Tab me ${ftn} question hain, PDF me ${total}`);
 
@@ -321,6 +326,9 @@ async function main() {
   const { tasks, pending, stuck, doneN } = await computePending(state);
   log(`Kul ${tasks.length} paper | ho chuke ${doneN} | atke (review chahiye) ${stuck.length} | baaki ${pending.length}`);
   if (!pending.length) { log("Kuch karna baaki nahi. 🎉"); summary.push("Kuch karna baaki nahi."); setOutput("next", "done"); return; }
+  // pehle wo papers jinka error "Checker/same option" tha (upload ho jayenge), "AI convert fail" wale sabse aakhir me — time unpar zaaya na ho
+  const aiFail = (t) => /AI convert me/.test((state.failed[t.id] || {}).error || "") ? 1 : 0;
+  pending.sort((a, b) => aiFail(a) - aiFail(b));
   const batch = cfg.maxPdfs > 0 ? pending.slice(0, cfg.maxPdfs) : pending;
   log("Is run me (max):", batch.map((t) => t.id).join(", "));
 
