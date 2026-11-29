@@ -44,6 +44,11 @@
       "attempts": 1,
       "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.18 — Option C aur D same hain: \"58\"\n• Math Q.24 — Option C aur D same hain: \"5\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-11-29T02:33:47.004Z"
+    },
+    "2022-2": {
+      "attempts": 1,
+      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.13 — Option B aur C same hain: \"15\"\n• English Q.10 — Option B aur C same hain: \"it would be impossible for them to continue living in this world if each of them knew exactly what fate had it store for them.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-11-29T03:55:26.089Z"
     }
   },
   "exhausted": {
