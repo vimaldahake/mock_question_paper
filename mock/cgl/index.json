@@ -288,6 +288,32 @@
         "-P7YZDX2Y-yBK6wXjCv-": 100,
         "-P7Z93tL4Q1lIzITxLvU": 100
       }
+    },
+    "-P7_I7AbgDk8jKEdo3yJ": {
+      "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentytwo.png",
+      "categoryName": "SSC CGL 2022",
+      "setInstruction": {
+        "-P7_I7Abu1LIn2CTVnBl": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
+      },
+      "setMarks": {
+        "-P7_I7Abu1LIn2CTVnBl": 2
+      },
+      "setName": {
+        "-P7_I7Abu1LIn2CTVnBl": "2022 Question Paper 1 Hindi"
+      },
+      "setNegMarks": {
+        "-P7_I7Abu1LIn2CTVnBl": 0.5
+      },
+      "setNum": 0,
+      "setTime": {
+        "-P7_I7Abu1LIn2CTVnBl": 60
+      },
+      "setShowAnswer": {
+        "-P7_I7Abu1LIn2CTVnBl": false
+      },
+      "setQuestionCount": {
+        "-P7_I7Abu1LIn2CTVnBl": 100
+      }
     }
   },
   "gkquiz": "https://vimaldahake.github.io/mock_question_paper/ssc-pyq-mock-dhamaka-json1.json",
