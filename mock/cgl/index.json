@@ -293,26 +293,33 @@
       "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentytwo.png",
       "categoryName": "SSC CGL 2022",
       "setInstruction": {
-        "-P7_I7Abu1LIn2CTVnBl": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
+        "-P7_I7Abu1LIn2CTVnBl": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "-P7_t9epUOCIxVI4N-x2": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
       },
       "setMarks": {
-        "-P7_I7Abu1LIn2CTVnBl": 2
+        "-P7_I7Abu1LIn2CTVnBl": 2,
+        "-P7_t9epUOCIxVI4N-x2": 2
       },
       "setName": {
-        "-P7_I7Abu1LIn2CTVnBl": "2022 Question Paper 1 Hindi"
+        "-P7_I7Abu1LIn2CTVnBl": "2022 Question Paper 1 Hindi",
+        "-P7_t9epUOCIxVI4N-x2": "2022 Question Paper 3 Hindi"
       },
       "setNegMarks": {
-        "-P7_I7Abu1LIn2CTVnBl": 0.5
+        "-P7_I7Abu1LIn2CTVnBl": 0.5,
+        "-P7_t9epUOCIxVI4N-x2": 0.5
       },
       "setNum": 0,
       "setTime": {
-        "-P7_I7Abu1LIn2CTVnBl": 60
+        "-P7_I7Abu1LIn2CTVnBl": 60,
+        "-P7_t9epUOCIxVI4N-x2": 60
       },
       "setShowAnswer": {
-        "-P7_I7Abu1LIn2CTVnBl": false
+        "-P7_I7Abu1LIn2CTVnBl": false,
+        "-P7_t9epUOCIxVI4N-x2": false
       },
       "setQuestionCount": {
-        "-P7_I7Abu1LIn2CTVnBl": 100
+        "-P7_I7Abu1LIn2CTVnBl": 100,
+        "-P7_t9epUOCIxVI4N-x2": 100
       }
     }
   },
