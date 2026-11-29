@@ -6,9 +6,9 @@
       "at": "2026-11-28T12:30:54.488Z"
     },
     "2023-5": {
-      "attempts": 2,
-      "error": "AI convert me 6 question fail rahe",
-      "at": "2026-11-28T13:17:41.487Z"
+      "attempts": 3,
+      "error": "AI convert me 7 question fail rahe",
+      "at": "2026-11-29T14:49:31.778Z"
     },
     "2023-6": {
       "attempts": 2,
@@ -74,5 +74,6 @@
   "exhausted": {
     "1": "2026-11-28T22:14:34.779Z"
   },
-  "pauseUntil": null
+  "pauseUntil": null,
+  "notes": {}
 }
