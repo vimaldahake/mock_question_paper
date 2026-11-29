@@ -446,32 +446,39 @@
       "categoryName": "SSC CGL 2021",
       "setInstruction": {
         "-P7dFduPLkOD6T-Ajqpl": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
-        "-P7dNyfjchAuFWwqgCAN": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
+        "-P7dNyfjchAuFWwqgCAN": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "-P7dWW2aJ45vbh8UFlYy": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
       },
       "setMarks": {
         "-P7dFduPLkOD6T-Ajqpl": 2,
-        "-P7dNyfjchAuFWwqgCAN": 2
+        "-P7dNyfjchAuFWwqgCAN": 2,
+        "-P7dWW2aJ45vbh8UFlYy": 2
       },
       "setName": {
         "-P7dFduPLkOD6T-Ajqpl": "2021 Question Paper 1 Hindi",
-        "-P7dNyfjchAuFWwqgCAN": "2021 Question Paper 2 Hindi"
+        "-P7dNyfjchAuFWwqgCAN": "2021 Question Paper 2 Hindi",
+        "-P7dWW2aJ45vbh8UFlYy": "2021 Question Paper 3 Hindi"
       },
       "setNegMarks": {
         "-P7dFduPLkOD6T-Ajqpl": 0.5,
-        "-P7dNyfjchAuFWwqgCAN": 0.5
+        "-P7dNyfjchAuFWwqgCAN": 0.5,
+        "-P7dWW2aJ45vbh8UFlYy": 0.5
       },
       "setNum": 0,
       "setTime": {
         "-P7dFduPLkOD6T-Ajqpl": 60,
-        "-P7dNyfjchAuFWwqgCAN": 60
+        "-P7dNyfjchAuFWwqgCAN": 60,
+        "-P7dWW2aJ45vbh8UFlYy": 60
       },
       "setShowAnswer": {
         "-P7dFduPLkOD6T-Ajqpl": false,
-        "-P7dNyfjchAuFWwqgCAN": false
+        "-P7dNyfjchAuFWwqgCAN": false,
+        "-P7dWW2aJ45vbh8UFlYy": false
       },
       "setQuestionCount": {
         "-P7dFduPLkOD6T-Ajqpl": 100,
-        "-P7dNyfjchAuFWwqgCAN": 100
+        "-P7dNyfjchAuFWwqgCAN": 100,
+        "-P7dWW2aJ45vbh8UFlYy": 100
       }
     }
   },
