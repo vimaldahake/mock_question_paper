@@ -40,6 +40,11 @@
       "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.22 — Option B aur C aur D same hain: \"5 वर्ष\"\n• English Q.2 — Option A aur D same hain: \"today is sixth day of our ...\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-11-29T01:51:42.410Z"
     },
+    "2023-20": {
+      "attempts": 2,
+      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.18 — Option C aur D same hain: \"58\"\n• Math Q.24 — Option C aur D same hain: \"5\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-11-29T04:37:57.351Z"
+    },
     "2022-2": {
       "attempts": 2,
       "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.13 — Option B aur C same hain: \"15\"\n• English Q.10 — Option B aur C same hain: \"it would be impossible for them to continue living in this world if each of them knew exactly what fate had it store for them.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
@@ -66,21 +71,14 @@
       "at": "2026-11-29T15:35:57.545Z"
     },
     "2022-16": {
-      "attempts": 1,
+      "attempts": 2,
       "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.3 — Option A aur B aur C aur D same hain: \"there are no tables at the classroom.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-29T17:46:33.478Z"
+      "at": "2026-11-29T19:45:48.520Z"
     }
   },
   "exhausted": {
     "1": "2026-11-28T22:14:34.779Z",
     "2": "2026-11-29T16:26:23.288Z"
   },
-  "pauseUntil": null,
-  "notes": {
-    "2023-20": {
-      "at": "2026-11-29T19:42:53.030Z",
-      "uploaded": true,
-      "problem": "⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.18 — Option C aur D same hain: \"58\"\n• Math Q.24 — Option C aur D same hain: \"5\""
-    }
-  }
+  "pauseUntil": null
 }
