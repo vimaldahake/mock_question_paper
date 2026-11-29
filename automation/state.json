@@ -26,9 +26,9 @@
       "at": "2026-11-28T23:47:04.233Z"
     },
     "2023-16": {
-      "attempts": 1,
-      "error": "AI convert me 7 question fail rahe",
-      "at": "2026-11-28T20:32:08.865Z"
+      "attempts": 2,
+      "error": "Checker ne roka:\n⚠ Checker ko 3 dikkat mili:\n\nSame option: 3\n• Math Q.7 — Option A aur B same hain: \"5 km\"\n• Math Q.7 — Option C aur D same hain: \"2 km\"\n• English Q.19 — Option A aur D same hain: \"one needs to abide by certain instructions in every society.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-11-29T00:28:50.107Z"
     },
     "2023-17": {
       "attempts": 1,
