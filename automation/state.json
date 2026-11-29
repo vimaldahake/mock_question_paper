@@ -1,9 +1,9 @@
 {
   "failed": {
     "2023-1": {
-      "attempts": 2,
-      "error": "AI convert me 6 question fail rahe",
-      "at": "2026-11-28T12:30:54.488Z"
+      "attempts": 3,
+      "error": "AI convert me 9 question fail rahe",
+      "at": "2026-11-29T14:03:00.978Z"
     },
     "2023-5": {
       "attempts": 2,
@@ -74,5 +74,6 @@
   "exhausted": {
     "1": "2026-11-28T22:14:34.779Z"
   },
-  "pauseUntil": null
+  "pauseUntil": null,
+  "notes": {}
 }
