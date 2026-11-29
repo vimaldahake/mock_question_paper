@@ -10,6 +10,11 @@
       "error": "AI convert me 6 question fail rahe",
       "at": "2026-11-28T13:17:41.487Z"
     },
+    "2023-6": {
+      "attempts": 2,
+      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• Math Q.16 — Option B aur D same hain: \"5 दिन\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-11-28T14:00:46.066Z"
+    },
     "2023-8": {
       "attempts": 2,
       "error": "AI convert me 39 question fail rahe",
@@ -69,12 +74,5 @@
   "exhausted": {
     "1": "2026-11-28T22:14:34.779Z"
   },
-  "pauseUntil": null,
-  "notes": {
-    "2023-6": {
-      "at": "2026-11-29T16:01:49.366Z",
-      "uploaded": true,
-      "problem": "⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• Math Q.16 — Option B aur D same hain: \"5 दिन\""
-    }
-  }
+  "pauseUntil": null
 }
