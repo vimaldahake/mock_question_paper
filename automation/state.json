@@ -6,9 +6,9 @@
       "at": "2026-11-28T12:30:54.488Z"
     },
     "2023-5": {
-      "attempts": 3,
-      "error": "AI convert me 7 question fail rahe",
-      "at": "2026-11-29T14:49:31.778Z"
+      "attempts": 2,
+      "error": "AI convert me 6 question fail rahe",
+      "at": "2026-11-28T13:17:41.487Z"
     },
     "2023-6": {
       "attempts": 2,
@@ -61,9 +61,9 @@
       "at": "2026-11-29T10:09:55.787Z"
     },
     "2022-9": {
-      "attempts": 1,
+      "attempts": 2,
       "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.4 — Option A aur C aur D same hain: \"i have never played any game off side this track during the season.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-29T11:29:19.374Z"
+      "at": "2026-11-29T14:55:59.027Z"
     },
     "2022-10": {
       "attempts": 1,
@@ -74,6 +74,5 @@
   "exhausted": {
     "1": "2026-11-28T22:14:34.779Z"
   },
-  "pauseUntil": null,
-  "notes": {}
+  "pauseUntil": null
 }
