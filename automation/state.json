@@ -84,6 +84,11 @@
       "attempts": 1,
       "error": "Koi model image nahi padh paya: ❌ Koi model image nahi padh paya. Neeche wajah dekho.\n❌ gpt-6-astra  —  402 AI error 402: GPT-6 Astra is not part of the free tier. Free accounts \n❌ nova-2-lite  —  402 AI error 402: Nova 2 Lite is not part of the free tier. Free accounts \n❌ grok-4-7  —  402 AI error 402: Grok 4.7 is not part of the",
       "at": "2026-11-30T00:07:58.569Z"
+    },
+    "2021-7": {
+      "attempts": 1,
+      "error": "AI convert me 1 question fail rahe",
+      "at": "2026-11-30T00:32:43.376Z"
     }
   },
   "exhausted": {
