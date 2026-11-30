@@ -114,11 +114,6 @@
       "attempts": 2,
       "error": "Koi model image nahi padh paya: ❌ Koi model image nahi padh paya. Neeche wajah dekho.\n❌ nova-lite  —  402 AI error 402: Nova Lite is not part of the free tier. Free accounts ca\n❌ ministral-3-3b  —  402 AI error 402: Ministral 3 3B is not part of the free tier. Free accoun\n❌ ministral-3-14b  —  402 AI error 402: Ministral 3 14B is ",
       "at": "2026-11-30T15:46:58.586Z"
-    },
-    "2020-7": {
-      "attempts": 1,
-      "error": "Koi model image nahi padh paya: ❌ Koi model image nahi padh paya. Neeche wajah dekho.\n❌ kimi-k3  —  402 AI error 402: Kimi K3 is not part of the free tier. Free accounts can \n❌ grok-4-7  —  402 AI error 402: Grok 4.7 is not part of the free tier. Free accounts can\n❌ ministral-3-8b  —  402 AI error 402: Ministral 3 8B is not part o",
-      "at": "2026-11-30T10:29:54.265Z"
     }
   },
   "exhausted": {
