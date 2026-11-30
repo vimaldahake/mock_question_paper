@@ -50,11 +50,6 @@
       "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.13 — Option B aur C same hain: \"15\"\n• English Q.10 — Option B aur C same hain: \"it would be impossible for them to continue living in this world if each of them knew exactly what fate had it store for them.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-11-29T05:21:28.874Z"
     },
-    "2022-4": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• Reasoning Q.22 — Option B aur C same hain: \"p × q + r\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-29T09:29:19.802Z"
-    },
     "2022-5": {
       "attempts": 2,
       "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• G.K Q.15 — Option A aur D same hain: \"5 km\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
@@ -131,5 +126,12 @@
     "2": "2026-11-29T16:26:23.288Z",
     "3": "2026-11-30T10:29:42.794Z"
   },
-  "pauseUntil": null
+  "pauseUntil": null,
+  "notes": {
+    "2022-4": {
+      "at": "2026-11-30T12:41:40.620Z",
+      "uploaded": true,
+      "problem": "⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• Reasoning Q.22 — Option B aur C same hain: \"p × q + r\""
+    }
+  }
 }
