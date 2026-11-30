@@ -175,7 +175,7 @@ async function processPaper(K, task, tmpPdf) {
   });
   page.on("pageerror", (e) => log("   page error:", e.message.slice(0, 160)));
   try {
-    await page.goto(pathToFileURL(path.join(HERE, "app.html")).href);
+    await page.goto(pathToFileURL(path.join(HERE, "app_retry.html")).href);
     await page.waitForSelector("#file", { state: "attached" });
     await page.evaluate(() => document.querySelectorAll("details").forEach((d) => (d.open = true)));   // AI / GitHub boxes khol do
 
@@ -225,7 +225,17 @@ async function processPaper(K, task, tmpPdf) {
         await sleep(5000);
       }
     }
-    if (stats.fail > 0) throw new Error(`AI convert me ${stats.fail} question fail rahe` + (stats.why && stats.why.length ? ":\n" + stats.why.slice(0, 6).map((w) => w.slice(0, 160)).join("\n") : ""));
+    let aiFailQ = [];
+    if (stats.fail > 0) {                       // AI padh nahi paya => in questions ko IMAGE question bana do (purana image tarika: GitHub par upload + link)
+      if (stats.fail > 50) throw new Error(`AI convert me ${stats.fail} question fail rahe (bahut zyada — AI/model ki dikkat lagti hai)`);
+      aiFailQ = await page.evaluate(() => {
+        const out = [];
+        for (const e of window.__FT.list.values()) if (e.kind === "img" && e.fail) { out.push({ q: e.q, why: e.fail }); e.fail = null; e.hint = Object.assign({}, e.hint || {}, { text: false }); window.__ftPut(e); }
+        window.__ftRender(); return out;
+      });
+      log(`   ⚠ AI ${aiFailQ.length} question text me nahi badal paya — image ke roop me upload karunga: Q.${aiFailQ.map((x) => x.q).join(", ")}`);
+      stats.fail = 0; stats.img += aiFailQ.length;
+    }
     const ftn = parseInt(/\((\d+)\)/.exec(await page.locator("#tbFinal").innerText())[1], 10);
     if (ftn !== total) throw new Error(`Final Tab me ${ftn} question hain, PDF me ${total}`);
 
@@ -268,7 +278,7 @@ async function processPaper(K, task, tmpPdf) {
     await page.waitForFunction(() => /(✅ GitHub par save ho gaya|❌|Roka gaya)/.test(document.getElementById("jgStatus").innerText), null, { timeout: 5 * 60000 });
     const st = await page.locator("#jgStatus").innerText();
     if (!/✅ GitHub par save ho gaya/.test(st)) throw new Error((checkerBlock ? "Checker ne roka:\n" + checkerBlock : "JSON save nahi hua: " + st).slice(0, 900));
-    return { total, stats, note: st.split("\n")[0], issues: issuesFull };
+    return { total, stats, note: st.split("\n")[0], issues: issuesFull.concat(aiFailQ.length ? ["AI ye question text me convert nahi kar paya, isliye IMAGE ke roop me upload kiye: " + aiFailQ.map((x) => "Q." + x.q).join(", ")] : []) };
   } catch (e) {
     if (!exhausted && quotaRun >= 2) exhausted = lastWhy;          // kaam fail hua aur akhir ke jawab limit/balance ke the (beech me ek bhi safal nahi) => key khatam
     if (exhausted) throw Object.assign(new KeyExhausted(exhausted), { keyNo: K.keyNo });
