@@ -70,6 +70,11 @@
       "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.24 — Option B aur D same hain: \"9\"\n• English Q.15 — Option A aur B aur C aur D same hain: \"there are three cupholders placed on the cupboards of the secretariat table.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-11-29T15:35:57.545Z"
     },
+    "2022-16": {
+      "attempts": 2,
+      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.3 — Option A aur B aur C aur D same hain: \"there are no tables at the classroom.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-11-29T19:45:48.520Z"
+    },
     "2022-20": {
       "attempts": 2,
       "error": "Koi model image nahi padh paya: ❌ Koi model image nahi padh paya. Neeche wajah dekho.\n❌ kimi-k3-1-pro  —  402 AI error 402: Kimi K3.1 Pro is not part of the free tier. Free account\n❌ kimi-k2-5  —  402 AI error 402: Kimi K2.5 is not part of the free tier. Free accounts ca\n❌ mistral-large-3  —  402 AI error 402: Mistral Large 3 is n",
@@ -110,11 +115,6 @@
       "error": "Koi model image nahi padh paya: ❌ Koi model image nahi padh paya. Neeche wajah dekho.\n❌ nova-lite  —  402 AI error 402: Nova Lite is not part of the free tier. Free accounts ca\n❌ ministral-3-3b  —  402 AI error 402: Ministral 3 3B is not part of the free tier. Free accoun\n❌ ministral-3-14b  —  402 AI error 402: Ministral 3 14B is ",
       "at": "2026-11-30T15:46:58.586Z"
     },
-    "2020-6": {
-      "attempts": 1,
-      "error": "Koi model image nahi padh paya: ❌ Koi model image nahi padh paya. Neeche wajah dekho.\n❌ gpt-6-2-sol  —  402 AI error 402: GPT-6.2 Sol is not part of the free tier. Free accounts \n❌ gpt-6-2-astra  —  402 AI error 402: GPT-6.2 Astra is not part of the free tier. Free account\n❌ kimi-k2-5  —  402 AI error 402: Kimi K2.5 is not part of",
-      "at": "2026-11-30T10:29:46.764Z"
-    },
     "2020-7": {
       "attempts": 1,
       "error": "Koi model image nahi padh paya: ❌ Koi model image nahi padh paya. Neeche wajah dekho.\n❌ kimi-k3  —  402 AI error 402: Kimi K3 is not part of the free tier. Free accounts can \n❌ grok-4-7  —  402 AI error 402: Grok 4.7 is not part of the free tier. Free accounts can\n❌ ministral-3-8b  —  402 AI error 402: Ministral 3 8B is not part o",
@@ -126,12 +126,5 @@
     "2": "2026-11-29T16:26:23.288Z",
     "3": "2026-11-30T10:29:42.794Z"
   },
-  "pauseUntil": null,
-  "notes": {
-    "2022-16": {
-      "at": "2026-11-30T16:21:28.422Z",
-      "uploaded": true,
-      "problem": "⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.3 — Option A aur B aur C aur D same hain: \"there are no tables at the classroom.\""
-    }
-  }
+  "pauseUntil": null
 }
