@@ -70,11 +70,6 @@
       "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.24 — Option B aur D same hain: \"9\"\n• English Q.15 — Option A aur B aur C aur D same hain: \"there are three cupholders placed on the cupboards of the secretariat table.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-11-29T15:35:57.545Z"
     },
-    "2022-16": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.3 — Option A aur B aur C aur D same hain: \"there are no tables at the classroom.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-29T19:45:48.520Z"
-    },
     "2022-20": {
       "attempts": 2,
       "error": "Koi model image nahi padh paya: ❌ Koi model image nahi padh paya. Neeche wajah dekho.\n❌ kimi-k3-1-pro  —  402 AI error 402: Kimi K3.1 Pro is not part of the free tier. Free account\n❌ kimi-k2-5  —  402 AI error 402: Kimi K2.5 is not part of the free tier. Free accounts ca\n❌ mistral-large-3  —  402 AI error 402: Mistral Large 3 is n",
@@ -131,5 +126,12 @@
     "2": "2026-11-29T16:26:23.288Z",
     "3": "2026-11-30T10:29:42.794Z"
   },
-  "pauseUntil": null
+  "pauseUntil": null,
+  "notes": {
+    "2022-16": {
+      "at": "2026-11-30T16:21:28.422Z",
+      "uploaded": true,
+      "problem": "⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.3 — Option A aur B aur C aur D same hain: \"there are no tables at the classroom.\""
+    }
+  }
 }
