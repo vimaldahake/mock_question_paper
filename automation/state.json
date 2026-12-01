@@ -10,11 +10,6 @@
       "error": "AI convert me 6 question fail rahe",
       "at": "2026-11-28T13:17:41.487Z"
     },
-    "2023-6": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• Math Q.16 — Option B aur D same hain: \"5 दिन\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-28T14:00:46.066Z"
-    },
     "2023-8": {
       "attempts": 2,
       "error": "AI convert me 39 question fail rahe",
@@ -25,62 +20,7 @@
       "error": "AI convert me 5 question fail rahe",
       "at": "2026-11-28T23:47:04.233Z"
     },
-    "2023-16": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 3 dikkat mili:\n\nSame option: 3\n• Math Q.7 — Option A aur B same hain: \"5 km\"\n• Math Q.7 — Option C aur D same hain: \"2 km\"\n• English Q.19 — Option A aur D same hain: \"one needs to abide by certain instructions in every society.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-29T00:28:50.107Z"
-    },
-    "2023-17": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.13 — Option B aur C aur D same hain: \"5\"\n• Math Q.22 — Option B aur D same hain: \"5 cm\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-29T01:08:07.730Z"
-    },
-    "2023-19": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.22 — Option B aur C aur D same hain: \"5 वर्ष\"\n• English Q.2 — Option A aur D same hain: \"today is sixth day of our ...\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-29T01:51:42.410Z"
-    },
-    "2023-20": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.18 — Option C aur D same hain: \"58\"\n• Math Q.24 — Option C aur D same hain: \"5\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-29T04:37:57.351Z"
-    },
-    "2022-2": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.13 — Option B aur C same hain: \"15\"\n• English Q.10 — Option B aur C same hain: \"it would be impossible for them to continue living in this world if each of them knew exactly what fate had it store for them.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-29T05:21:28.874Z"
-    },
-    "2022-4": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• Reasoning Q.22 — Option B aur C same hain: \"p × q + r\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-29T09:29:19.802Z"
-    },
-    "2022-5": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• G.K Q.15 — Option A aur D same hain: \"5 km\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-29T10:09:55.787Z"
-    },
-    "2022-9": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.4 — Option A aur C aur D same hain: \"i have never played any game off side this track during the season.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-29T14:55:59.027Z"
-    },
-    "2022-10": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.24 — Option B aur D same hain: \"9\"\n• English Q.15 — Option A aur B aur C aur D same hain: \"there are three cupholders placed on the cupboards of the secretariat table.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-29T15:35:57.545Z"
-    },
-    "2022-16": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.3 — Option A aur B aur C aur D same hain: \"there are no tables at the classroom.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-29T19:45:48.520Z"
-    },
-    "2022-20": {
-      "attempts": 2,
-      "error": "Koi model image nahi padh paya: ❌ Koi model image nahi padh paya. Neeche wajah dekho.\n❌ kimi-k3-1-pro  —  402 AI error 402: Kimi K3.1 Pro is not part of the free tier. Free account\n❌ kimi-k2-5  —  402 AI error 402: Kimi K2.5 is not part of the free tier. Free accounts ca\n❌ mistral-large-3  —  402 AI error 402: Mistral Large 3 is n",
-      "at": "2026-11-30T00:07:54.903Z"
-    },
-    "2021-6": {
+      "2021-6": {
       "attempts": 2,
       "error": "Koi model image nahi padh paya: ❌ Koi model image nahi padh paya. Neeche wajah dekho.\n❌ ministral-3-3b  —  402 AI error 402: Ministral 3 3B is not part of the free tier. Free accoun\n❌ grok-4-7  —  402 AI error 402: Grok 4.7 is not part of the free tier. Free accounts can\n❌ kimi-k2-5  —  402 AI error 402: Kimi K2.5 is not part of t",
       "at": "2026-11-30T05:09:25.769Z"
@@ -115,11 +55,6 @@
       "error": "Koi model image nahi padh paya: ❌ Koi model image nahi padh paya. Neeche wajah dekho.\n❌ nova-lite  —  402 AI error 402: Nova Lite is not part of the free tier. Free accounts ca\n❌ ministral-3-3b  —  402 AI error 402: Ministral 3 3B is not part of the free tier. Free accoun\n❌ ministral-3-14b  —  402 AI error 402: Ministral 3 14B is ",
       "at": "2026-11-30T15:46:58.586Z"
     }
-  },
-  "exhausted": {
-    "1": "2026-11-28T22:14:34.779Z",
-    "2": "2026-11-29T16:26:23.288Z",
-    "3": "2026-11-30T10:29:42.794Z"
   },
   "pauseUntil": null
 }
