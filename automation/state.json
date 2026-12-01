@@ -31,9 +31,9 @@
       "at": "2026-11-30T05:34:19.271Z"
     },
     "2021-14": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 3 dikkat mili:\n\nSame option: 2, Sahi jawab galat: 1\n• Reasoning Q.2 — Option B aur D same hain: \"tmgiba\"\n• Reasoning Q.5 — Option A aur B aur C aur D same hain: \"(छवि उपलब्ध नहीं)\"\n• Reasoning Q.5 — Sahi jawab (\"\") kisi option se match nahi karta — app me ye question kabhi sahi count nahi hoga\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-11-30T06:03:29.073Z"
+      "attempts": 3,
+      "error": "Paper cancel: lagatar 44 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14…",
+      "at": "2026-12-01T11:26:25.955Z"
     },
     "2021-18": {
       "attempts": 2,
