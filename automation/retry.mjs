@@ -145,6 +145,7 @@ async function processPaper(K, task, tmpPdf) {
   if (E.TEST_MODULE) await (await import(pathToFileURL(path.resolve(E.TEST_MODULE)).href)).setup(ctx, cfg);
   const page = await ctx.newPage();
   page.setDefaultTimeout(60000);
+  let phase = "", swapPending = false, imageOnly = false;
   const dialogs = [], issuesFull = []; let checkerBlock = "", exhausted = "", quotaRun = 0, lastWhy = "";
   // AI ke har jawab par nazar: balance/limit khatam hui to turant ruko aur agli key par jao
   page.on("response", async (r) => {
@@ -153,14 +154,20 @@ async function processPaper(K, task, tmpPdf) {
       const st = r.status();
       if (st === 200) { quotaRun = 0; return; }
       if (st < 400) return;
+      if (swapPending) return;                                       // key badalne ka kaam chal raha hai
       let body = ""; try { body = (await r.text()).slice(0, 400); } catch (e) {}
       if (exhausted) return;
       const why = `HTTP ${st} ${body.replace(/\s+/g, " ").slice(0, 200)}`;
-      if (MODEL_LEVEL_RE.test(body)) return;                       // "ye model free tier me nahi" — sirf us model par rok, key theek hai (app pool me dusra model chunegi)
+      if (MODEL_LEVEL_RE.test(body)) return;
+      if (st === 429 && /per\s*min|requests per minute|rpm/i.test(body) && !/per\s*day|daily|balance|insufficient|quota/i.test(body)) return;   // sirf "ek minute me zyada request" — key khatam nahi, app khud ruk kar dobara try karti hai                       // "ye model free tier me nahi" — sirf us model par rok, key theek hai (app pool me dusra model chunegi)
       lastWhy = why;
       if (st === 401) exhausted = why;                              // key galat/band
       else if ((st === 402 || st === 429 || st === 403 || st === 400) && (st === 402 || QUOTA_RE.test(body)) && ++quotaRun >= 6) exhausted = why;   // lagataar 6 baar limit/balance jawab, beech me ek bhi safal nahi
-      if (exhausted) { log(`   🔑 key #${K.keyNo} ki limit/balance khatam lagti hai (${exhausted})`); ctx.close().catch(() => {}); }
+      if (exhausted) {
+        log(`   🔑 key #${K.keyNo} ki limit/balance khatam lagti hai (${exhausted})`);
+        if (phase === "convert" && K.swap) { swapPending = true; exhausted = ""; quotaRun = 0; page.click("#aiConvStop").catch(() => {}); }   // paper beech me mat chhodo: roko, nayi key lagao, wahin se aage
+        else ctx.close().catch(() => {});
+      }
     } catch (e) {}
   });
   page.on("dialog", async (d) => {
@@ -189,11 +196,27 @@ async function processPaper(K, task, tmpPdf) {
       await page.click("#aiProbe");
       await page.waitForFunction(() => { const b = document.getElementById("aiProbe"); return !b.disabled && /(image padh sakte hain|Koi model image nahi|❌)/.test(document.getElementById("aiRes").innerText); }, null, { timeout: 15 * 60000 });
       const pr = await page.locator("#aiRes").innerText();
-      if (!/image padh sakte hain/.test(pr) || /Koi model image nahi/.test(pr)) throw new Error("Koi model image nahi padh paya: " + pr.slice(0, 300));
-      const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("qshot_ai") || "{}"));
-      if (!saved.pool || !saved.pool.length) throw new Error("Pool khali raha");
-      K.model = { model: saved.model || saved.pool[0], models: saved.models, pool: saved.pool };
-      log("   model pool:", K.model.pool.join(", "));
+      if (!/image padh sakte hain/.test(pr) || /Koi model image nahi/.test(pr)) {
+        // koi model image nahi padh paya (jaise sab "free tier me nahi") => paper chhodo mat: har question IMAGE link tarike se jayega
+        const ids = await page.$$eval("#aiModel option", (os) => os.map((o) => o.value).filter(Boolean));
+        if (!ids.length) throw new Error("Koi model image nahi padh paya: " + pr.slice(0, 300));
+        const [g1, g2] = (E.MODEL_FILTER || "deepseek|gemini&flash").split("&").map((x) => new RegExp(x, "i"));
+        const fl = ids.filter((m) => g1.test(m) && (!g2 || g2.test(m)));
+        const pool = (fl.length ? fl : ids).slice(0, 3);
+        await page.evaluate((pl) => { const m = document.getElementById("aiModel"); m.value = pl[0]; m.dispatchEvent(new Event("change", { bubbles: true })); const sel = document.getElementById("aiPool"); for (const o of sel.options) o.selected = pl.includes(o.value); sel.dispatchEvent(new Event("change", { bubbles: true })); }, pool);
+        imageOnly = true;
+        log("   ⚠ koi model image nahi padh paya — text try hoga, jo na chale wo IMAGE link tarike se jayega. Model:", pool.join(", "));
+      } else {
+        const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("qshot_ai") || "{}"));
+        if (!saved.pool || !saved.pool.length) throw new Error("Pool khali raha");
+        // sirf DeepSeek aur Gemini ke "flash" model (MODEL_FILTER se badal sakte ho: "regex1&regex2" — dono match hone chahiye)
+        const [f1, f2] = (E.MODEL_FILTER || "deepseek|gemini&flash").split("&").map((x) => new RegExp(x, "i"));
+        const only = saved.pool.filter((m) => f1.test(m) && (!f2 || f2.test(m)));
+        if (only.length) { saved.pool = only; saved.model = only[0]; if (Array.isArray(saved.models)) saved.models = saved.models.filter((m) => only.includes(m)); log("   filter laga (DeepSeek/Gemini flash):", only.join(", ")); }
+        else log("   ⚠ DeepSeek/Gemini flash model image-test me nahi mila — baaki chale hue model use ho rahe hain:", saved.pool.join(", "));
+        K.model = { model: saved.model || saved.pool[0], models: saved.models, pool: saved.pool };
+      }
+      if (K.model) log("   model pool:", K.model.pool.join(", "));
     }
 
     await page.locator("#file").setInputFiles(tmpPdf);
@@ -209,15 +232,24 @@ async function processPaper(K, task, tmpPdf) {
 
     // --- 1) Text/Image pehchan + AI se text convert (Final Tab me)
     let stats = { text: 0, img: 0, fail: 1 }, round = 0;
-    while (stats.fail > 0 && round < 3) {
+    phase = "convert"; let verify = false;
+    while (stats.fail > 0 && round < (imageOnly ? 1 : 3)) {
       round++;
       await page.click("#aiConv");
       await page.waitForFunction(() => { const b = document.getElementById("aiConv"), r = document.getElementById("aiRes").innerText; return !b.disabled && /(Ho gaya|Roka gaya|❌|Pehle PDF)/.test(r); }, null, { timeout: cfg.paperMin * 60000 });
+      if (swapPending) {                                           // key khatam: nayi key lagao aur usi question se aage chalo (paper shuru se nahi)
+        const nk = await K.swap(); swapPending = false; quotaRun = 0; lastWhy = "";
+        if (!nk) throw Object.assign(new KeyExhausted("sab key khatam"), { keyNo: K.keyNo });
+        await page.fill("#aiKey", nk);
+        log(`   🔁 key #${K.keyNo} lagayi — paper wahin se aage chal raha hai`);
+        round--; verify = true; continue;
+      }
       const txt = await page.locator("#aiRes").innerText();
       const m = /text:\s*(\d+)\D+image:\s*(\d+)\D+fail:\s*(\d+)/.exec(txt);
       if (!m) throw new Error("AI convert ka result samajh nahi aaya: " + txt.slice(0, 200));
       stats = { text: +m[1], img: +m[2], fail: +m[3] };
       log(`   AI round ${round}: text ${stats.text}, image ${stats.img}, fail ${stats.fail}`);
+      if (verify) { verify = false; if (stats.fail === 0 && round < 3) { log("   key badli thi — ek baar poora dobara check (jo question beech me chhute unke liye)"); stats.fail = 1; continue; } }
       if (stats.fail > 0) {
         const why = await page.$$eval("#aiRes .err", (ns) => ns.map((n) => n.textContent.trim()));
         why.slice(0, 12).forEach((w) => log("      " + w.slice(0, 220)));
@@ -225,9 +257,19 @@ async function processPaper(K, task, tmpPdf) {
         await sleep(5000);
       }
     }
+    phase = "";
     let aiFailQ = [];
     if (stats.fail > 0) {                       // AI padh nahi paya => in questions ko IMAGE question bana do (purana image tarika: GitHub par upload + link)
-      if (stats.fail > 50) throw new Error(`AI convert me ${stats.fail} question fail rahe (bahut zyada — AI/model ki dikkat lagti hai)`);
+      const maxStreak = parseInt(E.FAIL_STREAK_MAX || "40", 10);
+      const r = await page.evaluate(() => {
+        const es = [...window.__FT.list.values()].sort((x, y) => x.q - y.q || x.occ - y.occ);
+        let run = 0, best = 0;
+        for (const e of es) { if (e.kind === "img" && e.fail) { run++; best = Math.max(best, run); } else if (e.kind === "text") run = 0; }   // asli image questions (figure wale) is ginti me nahi
+        const out = [];
+        for (const e of es) if (e.kind === "img" && e.fail) out.push({ q: e.q, why: e.fail });
+        return { best, out };
+      });
+      if (r.best > maxStreak) throw new Error(`Paper cancel: lagatar ${r.best} question text me nahi bane (limit ${maxStreak}) — AI/model padh nahi pa raha. Q.${r.out.slice(0, 12).map((x) => x.q).join(", ")}…`);
       aiFailQ = await page.evaluate(() => {
         const out = [];
         for (const e of window.__FT.list.values()) if (e.kind === "img" && e.fail) { out.push({ q: e.q, why: e.fail }); e.fail = null; e.hint = Object.assign({}, e.hint || {}, { text: false }); window.__ftPut(e); }
@@ -349,6 +391,7 @@ async function main() {
   const persist = (ids) => (cfg.retryOnly ? saveStateMerged(state, ids) : saveState(state));
   const dead = new Set(Object.keys(state.exhausted || {}).map(Number));          // exhausted key numbers (1-based)
   let cur = 0, ok = 0, bad = 0, budgetHit = false, allDead = false;
+  K.swap = async () => { dead.add(K.keyNo); state.exhausted[K.keyNo] = new Date().toISOString(); if (!cfg.dry) await persist([]); summary.push(`🔑 key #${K.keyNo} ki limit khatam (paper beech me, nayi key se aage)`); return nextKey() ? K.key : null; };
   const nextKey = () => { for (let k = 0; k < cfg.aiKeys.length; k++) { const i = (cur + k) % cfg.aiKeys.length; if (!dead.has(i + 1)) { cur = i; K.key = cfg.aiKeys[i]; K.keyNo = i + 1; return true; } } return false; };
   try {
     paperLoop: for (const t of batch) {
