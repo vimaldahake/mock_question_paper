@@ -1,10 +1,5 @@
 {
   "failed": {
-    "2023-5": {
-      "attempts": 2,
-      "error": "AI convert me 6 question fail rahe",
-      "at": "2026-11-28T13:17:41.487Z"
-    },
     "2023-8": {
       "attempts": 2,
       "error": "AI convert me 39 question fail rahe",
@@ -43,6 +38,11 @@
       "at": "2026-12-01T14:57:50.058Z",
       "uploaded": true,
       "problem": "⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.10 — Option B aur D same hain: \"asociation\""
+    },
+    "2023-5": {
+      "at": "2026-12-01T15:58:37.794Z",
+      "uploaded": true,
+      "problem": "AI ye question text me convert nahi kar paya, isliye IMAGE ke roop me upload kiye: Q.95, Q.96, Q.97, Q.98, Q.99, Q.100"
     }
   }
 }
