@@ -1,10 +1,5 @@
 {
   "failed": {
-    "2023-1": {
-      "attempts": 2,
-      "error": "AI convert me 6 question fail rahe",
-      "at": "2026-11-28T12:30:54.488Z"
-    },
     "2023-5": {
       "attempts": 2,
       "error": "AI convert me 6 question fail rahe",
@@ -43,5 +38,11 @@
   },
   "exhausted": {},
   "pauseUntil": null,
-  "notes": {}
+  "notes": {
+    "2023-1": {
+      "at": "2026-12-01T14:57:50.058Z",
+      "uploaded": true,
+      "problem": "⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.10 — Option B aur D same hain: \"asociation\""
+    }
+  }
 }
