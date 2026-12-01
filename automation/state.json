@@ -40,11 +40,6 @@
       "error": "Paper cancel: lagatar 44 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.1, 2, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14…",
       "at": "2026-12-01T11:26:39.722Z"
     },
-    "2020-4": {
-      "attempts": 2,
-      "error": "Koi model image nahi padh paya: ❌ Koi model image nahi padh paya. Neeche wajah dekho.\n❌ grok-4-7  —  402 AI error 402: Grok 4.7 is not part of the free tier. Free accounts can\n❌ ministral-3-3b  —  402 AI error 402: Ministral 3 3B is not part of the free tier. Free accoun\n❌ ministral-3-14b  —  402 AI error 402: Ministral 3 14B is n",
-      "at": "2026-11-30T15:46:52.351Z"
-    },
     "2020-5": {
       "attempts": 2,
       "error": "Koi model image nahi padh paya: ❌ Koi model image nahi padh paya. Neeche wajah dekho.\n❌ nova-lite  —  402 AI error 402: Nova Lite is not part of the free tier. Free accounts ca\n❌ ministral-3-3b  —  402 AI error 402: Ministral 3 3B is not part of the free tier. Free accoun\n❌ ministral-3-14b  —  402 AI error 402: Ministral 3 14B is ",
