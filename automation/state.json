@@ -1,9 +1,9 @@
 {
   "failed": {
     "2023-8": {
-      "attempts": 2,
-      "error": "AI convert me 39 question fail rahe",
-      "at": "2026-11-28T17:29:17.985Z"
+      "attempts": 3,
+      "error": "Paper cancel: lagatar 42 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.43, 44, 45, 46, 47, 48, 49, 50, 52, 53, 54, 59…",
+      "at": "2026-12-01T16:27:52.614Z"
     },
     "2023-15": {
       "attempts": 2,
