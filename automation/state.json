@@ -4,6 +4,11 @@
       "attempts": 1,
       "error": "Paper cancel: lagatar 48 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.21, 22, 23, 24, 25, 26, 28, 29, 31, 32, 33, 34…",
       "at": "2026-12-02T12:30:22.816Z"
+    },
+    "CHSL2020-5": {
+      "attempts": 1,
+      "error": "PDF download 503: https://dahashu.github.io/demoprojectchs1/2020/Hindi/5.pdf",
+      "at": "2026-12-02T12:30:24.667Z"
     }
   },
   "exhausted": {},
