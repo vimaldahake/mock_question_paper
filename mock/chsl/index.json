@@ -1,0 +1,30 @@
+{
+  "categories": {
+    "-P7q9iMYnxJVZYQgHqg9": {
+      "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twenty.png",
+      "categoryName": "SSC CHSL 2020",
+      "setInstruction": {
+        "-P7q9iMYoeJIhOV2vJ-X": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
+      },
+      "setMarks": {
+        "-P7q9iMYoeJIhOV2vJ-X": 2
+      },
+      "setName": {
+        "-P7q9iMYoeJIhOV2vJ-X": "2020 Question Paper in Hindi 1"
+      },
+      "setNegMarks": {
+        "-P7q9iMYoeJIhOV2vJ-X": 0.5
+      },
+      "setNum": 0,
+      "setTime": {
+        "-P7q9iMYoeJIhOV2vJ-X": 60
+      },
+      "setShowAnswer": {
+        "-P7q9iMYoeJIhOV2vJ-X": false
+      },
+      "setQuestionCount": {
+        "-P7q9iMYoeJIhOV2vJ-X": 100
+      }
+    }
+  }
+}
