@@ -5,11 +5,6 @@
       "error": "Paper cancel: lagatar 68 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12…",
       "at": "2026-12-02T16:57:36.960Z"
     },
-    "CHSL2020-5": {
-      "attempts": 1,
-      "error": "PDF download 503: https://dahashu.github.io/demoprojectchs1/2020/Hindi/5.pdf",
-      "at": "2026-12-02T12:30:24.667Z"
-    },
     "CHSL2020-9": {
       "attempts": 1,
       "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• Reasoning Q.5 — Option A aur B same hain: \"केवल निष्कर्ष ii अनुसरण करता है।\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
