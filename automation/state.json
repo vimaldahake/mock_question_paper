@@ -9,6 +9,11 @@
       "attempts": 1,
       "error": "PDF download 503: https://dahashu.github.io/demoprojectchs1/2020/Hindi/5.pdf",
       "at": "2026-12-02T12:30:24.667Z"
+    },
+    "CHSL2020-9": {
+      "attempts": 1,
+      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• Reasoning Q.5 — Option A aur B same hain: \"केवल निष्कर्ष ii अनुसरण करता है।\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-12-02T15:02:33.493Z"
     }
   },
   "exhausted": {},
