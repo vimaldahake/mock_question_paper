@@ -144,6 +144,32 @@
         "-P7skK_Go99panelebma": 100,
         "-P7svJtSDuZgf9V2toTL": 100
       }
+    },
+    "-P7t3ObPUiBDUw69B1UP": {
+      "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentyone.png",
+      "categoryName": "SSC CHSL 2021",
+      "setInstruction": {
+        "-P7t3ObPun4fAdnQydr4": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
+      },
+      "setMarks": {
+        "-P7t3ObPun4fAdnQydr4": 2
+      },
+      "setName": {
+        "-P7t3ObPun4fAdnQydr4": "2021 Question Paper in Hindi 1"
+      },
+      "setNegMarks": {
+        "-P7t3ObPun4fAdnQydr4": 0.5
+      },
+      "setNum": 0,
+      "setTime": {
+        "-P7t3ObPun4fAdnQydr4": 60
+      },
+      "setShowAnswer": {
+        "-P7t3ObPun4fAdnQydr4": false
+      },
+      "setQuestionCount": {
+        "-P7t3ObPun4fAdnQydr4": 100
+      }
     }
   }
 }
