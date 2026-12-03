@@ -9,6 +9,11 @@
       "attempts": 2,
       "error": "Bahut kam questions mile (3) — PDF ya index theek nahi",
       "at": "2026-12-02T22:04:42.155Z"
+    },
+    "CHSL2021-6": {
+      "attempts": 1,
+      "error": "Checker ne roka:\n⚠ Checker ko 3 dikkat mili:\n\nSame option: 3\n• Math Q.19 — Option B aur C same hain: \"4165 m³\"\n• G.K Q.19 — Option A aur C same hain: \"us$ 900 बिलियन\"\n• G.K Q.19 — Option B aur D same hain: \"us$ 600 बिलियन\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-12-03T02:53:12.714Z"
     }
   },
   "exhausted": {},
