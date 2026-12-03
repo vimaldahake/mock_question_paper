@@ -54,6 +54,11 @@
       "attempts": 2,
       "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• English #21 — Option C aur D same hain: \"terms\"\n• English #22 — Option B aur C same hain: \"next\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-12-03T20:43:47.780Z"
+    },
+    "CHSL2022-4": {
+      "attempts": 1,
+      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.20 — Option A aur C same hain: \"i do not require any technical knowledge or expertise.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-12-03T21:38:11.877Z"
     }
   },
   "exhausted": {
