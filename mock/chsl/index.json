@@ -149,26 +149,33 @@
       "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentyone.png",
       "categoryName": "SSC CHSL 2021",
       "setInstruction": {
-        "-P7t3ObPun4fAdnQydr4": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
+        "-P7t3ObPun4fAdnQydr4": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "-P7tCshqSTpyy6jM8pIi": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
       },
       "setMarks": {
-        "-P7t3ObPun4fAdnQydr4": 2
+        "-P7t3ObPun4fAdnQydr4": 2,
+        "-P7tCshqSTpyy6jM8pIi": 2
       },
       "setName": {
-        "-P7t3ObPun4fAdnQydr4": "2021 Question Paper in Hindi 1"
+        "-P7t3ObPun4fAdnQydr4": "2021 Question Paper in Hindi 1",
+        "-P7tCshqSTpyy6jM8pIi": "2021 Question Paper in Hindi 2"
       },
       "setNegMarks": {
-        "-P7t3ObPun4fAdnQydr4": 0.5
+        "-P7t3ObPun4fAdnQydr4": 0.5,
+        "-P7tCshqSTpyy6jM8pIi": 0.5
       },
       "setNum": 0,
       "setTime": {
-        "-P7t3ObPun4fAdnQydr4": 60
+        "-P7t3ObPun4fAdnQydr4": 60,
+        "-P7tCshqSTpyy6jM8pIi": 60
       },
       "setShowAnswer": {
-        "-P7t3ObPun4fAdnQydr4": false
+        "-P7t3ObPun4fAdnQydr4": false,
+        "-P7tCshqSTpyy6jM8pIi": false
       },
       "setQuestionCount": {
-        "-P7t3ObPun4fAdnQydr4": 100
+        "-P7t3ObPun4fAdnQydr4": 100,
+        "-P7tCshqSTpyy6jM8pIi": 100
       }
     }
   }
