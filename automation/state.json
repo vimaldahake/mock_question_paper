@@ -64,6 +64,11 @@
       "attempts": 1,
       "error": "Paper cancel: lagatar 41 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.22, 24, 30, 31, 32, 33, 35, 37, 38, 39, 40, 42…",
       "at": "2026-12-03T22:25:00.741Z"
+    },
+    "CHSL2022-8": {
+      "attempts": 1,
+      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English #25 — Option C aur D same hain: \"happily\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-12-03T23:36:21.444Z"
     }
   },
   "exhausted": {
