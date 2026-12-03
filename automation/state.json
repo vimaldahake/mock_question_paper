@@ -19,6 +19,11 @@
       "attempts": 2,
       "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 1, Sahi jawab galat: 1\n• Reasoning Q.6 — Option A aur B aur C aur D same hain: \"उपलब्ध नहीं\"\n• Reasoning Q.6 — Sahi jawab (\"\") kisi option se match nahi karta — app me ye question kabhi sahi count nahi hoga\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-12-03T04:33:01.831Z"
+    },
+    "CHSL2021-8": {
+      "attempts": 1,
+      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.17 — Option A aur D same hain: \"reconciliation\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-12-03T05:13:05.749Z"
     }
   },
   "exhausted": {},
