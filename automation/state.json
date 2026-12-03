@@ -21,9 +21,9 @@
       "at": "2026-12-03T04:33:01.831Z"
     },
     "CHSL2021-12": {
-      "attempts": 1,
+      "attempts": 2,
       "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• G.K Q.19 — Option A aur D same hain: \"5 v\"\n• G.K Q.19 — Option B aur C same hain: \"0 v\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-12-03T07:52:25.791Z"
+      "at": "2026-12-03T09:55:04.049Z"
     }
   },
   "exhausted": {},
