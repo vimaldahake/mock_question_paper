@@ -109,6 +109,11 @@
       "attempts": 1,
       "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.15 — Option A aur B aur D same hain: \"versatile\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-12-04T08:49:43.894Z"
+    },
+    "CHSL2023-6": {
+      "attempts": 1,
+      "error": "Checker ne roka:\n⚠ Checker ko 5 dikkat mili:\n\nSame option: 5\n• English #21 — Option A aur C same hain: \"commercial success, stagnation, innovation\"\n• English #22 — Option B aur C same hain: \"a lack of team work and a weakness for quick profit\"\n• English #23 — Option B aur C same hain: \"due to the hold of hierarchy, fear of poverty, and a lack of team work\"\n• English #24 — Option C aur D same hain: \"crippling\"\n• English #25 — Option C aur D same hain: \"emancipating\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-12-04T09:49:08.771Z"
     }
   },
   "exhausted": {
