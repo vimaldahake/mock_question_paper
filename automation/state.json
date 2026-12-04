@@ -66,9 +66,9 @@
       "at": "2026-12-04T01:17:14.965Z"
     },
     "CHSL2022-8": {
-      "attempts": 1,
-      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English #25 — Option C aur D same hain: \"happily\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-12-03T23:36:21.444Z"
+      "attempts": 2,
+      "error": "page.waitForFunction: Timeout 3000000ms exceeded.",
+      "at": "2026-12-04T02:07:18.645Z"
     }
   },
   "exhausted": {
