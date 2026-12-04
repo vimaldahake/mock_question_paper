@@ -31,9 +31,9 @@
       "at": "2026-12-03T14:30:46.716Z"
     },
     "CHSL2021-16": {
-      "attempts": 3,
-      "error": "Image upload fail: ❌ GitHub error 409: is at d49828e3bb93119ea154f909c94a1b8645a28cf3 but expected 8e0ea81d4cae587f7efe24b2859f79a125329003",
-      "at": "2026-12-04T07:38:29.993Z"
+      "attempts": 2,
+      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.9 — Option A aur B same hain: \"3\"\n• Math Q.13 — Option A aur D same hain: \"3\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-12-03T15:34:45.995Z"
     },
     "CHSL2021-19": {
       "attempts": 2,
@@ -94,6 +94,11 @@
       "attempts": 1,
       "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English #24 — Option C aur D same hain: \"swipe\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-12-04T06:07:07.270Z"
+    },
+    "CHSL2022-19": {
+      "attempts": 1,
+      "error": "Checker ne roka:\n⚠ Checker ko 3 dikkat mili:\n\nSame option: 3\n• English Q.5 — Option C aur D same hain: \"a well done introduction grabs the reader.\"\n• English #21 — Option C aur D same hain: \"produce\"\n• English #22 — Option B aur C same hain: \"uncomfortable\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-12-04T07:39:50.994Z"
     }
   },
   "exhausted": {
