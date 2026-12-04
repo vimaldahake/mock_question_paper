@@ -56,9 +56,9 @@
       "at": "2026-12-03T20:43:47.780Z"
     },
     "CHSL2022-4": {
-      "attempts": 1,
-      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.20 — Option A aur C same hain: \"i do not require any technical knowledge or expertise.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-12-03T21:38:11.877Z"
+      "attempts": 2,
+      "error": "page.waitForFunction: Timeout 3000000ms exceeded.",
+      "at": "2026-12-04T00:27:12.187Z"
     },
     "CHSL2022-6": {
       "attempts": 1,
