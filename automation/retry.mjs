@@ -15,7 +15,7 @@ const cfg = {
   aiBase: (E.AI_BASE || "https://coarena.ai/api/v1").replace(/\/+$/, ""),
   aiKeys: (E.AI_KEYS || "").split(/[\s,;]+/).filter(Boolean),
   aiModels: (E.AI_MODELS || "").split(/[,;\n]+/).map((s) => s.trim()).filter(Boolean),   // khali = app ki tarah khud chunega (model list + image test)
-  resumeHour: parseFloat(E.RESUME_HOUR_IST || "8"),     // sab key khatam hone par agle din is baje (IST) dobara
+  resumeHour: parseFloat(E.RESUME_HOUR_IST || "7"),     // sab key khatam hone par agle din is baje (IST) dobara
   aiPar: parseInt(E.AI_PAR || "4", 10),
   maxPdfs: parseInt(E.MAX_PDFS || "0", 10),              // 0 = list ke saare (jab tak key ki limit chale)
   list: E.PDF_LIST || path.join(HERE, "pdf_list.json"),
