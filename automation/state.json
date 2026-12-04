@@ -61,9 +61,9 @@
       "at": "2026-12-04T00:27:12.187Z"
     },
     "CHSL2022-6": {
-      "attempts": 1,
-      "error": "Paper cancel: lagatar 41 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.22, 24, 30, 31, 32, 33, 35, 37, 38, 39, 40, 42…",
-      "at": "2026-12-03T22:25:00.741Z"
+      "attempts": 2,
+      "error": "page.waitForFunction: Timeout 3000000ms exceeded.",
+      "at": "2026-12-04T01:17:14.965Z"
     },
     "CHSL2022-8": {
       "attempts": 1,
