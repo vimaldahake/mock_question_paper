@@ -1,9 +1,9 @@
 {
   "failed": {
     "CHSL2020-4": {
-      "attempts": 2,
-      "error": "Paper cancel: lagatar 68 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12…",
-      "at": "2026-12-02T16:57:36.960Z"
+      "attempts": 3,
+      "error": "Paper cancel: lagatar 48 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.18, 19, 21, 22, 23, 24, 25, 26, 28, 29, 31, 32…",
+      "at": "2026-12-04T03:04:19.535Z"
     },
     "CHSL2020-13": {
       "attempts": 2,
