@@ -10,35 +10,10 @@
       "error": "Bahut kam questions mile (3) — PDF ya index theek nahi",
       "at": "2026-12-02T22:04:42.155Z"
     },
-    "CHSL2021-6": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• Math Q.19 — Option B aur C same hain: \"4165 m³\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-12-03T04:02:41.244Z"
-    },
     "CHSL2021-7": {
       "attempts": 2,
       "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 1, Sahi jawab galat: 1\n• Reasoning Q.6 — Option A aur B aur C aur D same hain: \"उपलब्ध नहीं\"\n• Reasoning Q.6 — Sahi jawab (\"\") kisi option se match nahi karta — app me ye question kabhi sahi count nahi hoga\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-12-03T04:33:01.831Z"
-    },
-    "CHSL2021-12": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• G.K Q.19 — Option A aur D same hain: \"5 v\"\n• G.K Q.19 — Option B aur C same hain: \"0 v\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-12-03T09:55:04.049Z"
-    },
-    "CHSL2021-15": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• Math Q.25 — Option B aur C same hain: \"5 : 3\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-12-03T14:30:46.716Z"
-    },
-    "CHSL2021-16": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.9 — Option A aur B same hain: \"3\"\n• Math Q.13 — Option A aur D same hain: \"3\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-12-03T15:34:45.995Z"
-    },
-    "CHSL2021-19": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.12 — Option A aur D same hain: \"2\"\n• Math Q.12 — Option B aur C same hain: \"3\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-12-03T19:21:44.110Z"
     },
     "CHSL2022-1": {
       "attempts": 2,
