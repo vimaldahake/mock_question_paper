@@ -552,29 +552,37 @@
       "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentyfour.png",
       "categoryName": "SSC CHSL 2024",
       "setInstruction": {
-        "-P82F45sbrBwTPtt0JGg": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
+        "-P82F45sbrBwTPtt0JGg": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "-P82N80b9ECYJHTf427R": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
       },
       "setMarks": {
-        "-P82F45sbrBwTPtt0JGg": 2
+        "-P82F45sbrBwTPtt0JGg": 2,
+        "-P82N80b9ECYJHTf427R": 2
       },
       "setName": {
-        "-P82F45sbrBwTPtt0JGg": "SSC CHSL 01/07/2024 Shift -2 Hindi"
+        "-P82F45sbrBwTPtt0JGg": "SSC CHSL 01/07/2024 Shift -2 Hindi",
+        "-P82N80b9ECYJHTf427R": "SSC CHSL 01/07/2024 Shift -3 Hindi"
       },
       "setNegMarks": {
-        "-P82F45sbrBwTPtt0JGg": 0.5
+        "-P82F45sbrBwTPtt0JGg": 0.5,
+        "-P82N80b9ECYJHTf427R": 0.5
       },
       "setNum": 0,
       "setTime": {
-        "-P82F45sbrBwTPtt0JGg": 60
+        "-P82F45sbrBwTPtt0JGg": 60,
+        "-P82N80b9ECYJHTf427R": 60
       },
       "setShowAnswer": {
-        "-P82F45sbrBwTPtt0JGg": false
+        "-P82F45sbrBwTPtt0JGg": false,
+        "-P82N80b9ECYJHTf427R": false
       },
       "setQuestionCount": {
-        "-P82F45sbrBwTPtt0JGg": 100
+        "-P82F45sbrBwTPtt0JGg": 100,
+        "-P82N80b9ECYJHTf427R": 100
       },
       "setNumber": {
-        "-P82F45sbrBwTPtt0JGg": 1
+        "-P82F45sbrBwTPtt0JGg": 1,
+        "-P82N80b9ECYJHTf427R": 2
       }
     }
   }
