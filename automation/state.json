@@ -71,9 +71,9 @@
       "at": "2026-12-04T02:07:18.645Z"
     },
     "CHSL2022-12": {
-      "attempts": 1,
-      "error": "Paper cancel: lagatar 68 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12…",
-      "at": "2026-12-04T04:40:39.583Z"
+      "attempts": 2,
+      "error": "Checker ne roka:\n⚠ Checker ko 3 dikkat mili:\n\nSame option: 3\n• English Q.12 — Option A aur C same hain: \"motivational quotes will not help you.\"\n• English #23 — Option B aur C same hain: \"planning\"\n• English #24 — Option A aur B same hain: \"rooted\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-12-04T10:26:57.779Z"
     },
     "CHSL2022-13": {
       "attempts": 1,
