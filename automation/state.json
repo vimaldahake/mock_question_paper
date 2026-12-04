@@ -124,6 +124,11 @@
       "attempts": 1,
       "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• English Q.11 — Option A aur D same hain: \"although he had never traveled abroad before, jack felt confident navigating the familiar customs and language.\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-12-04T21:22:57.472Z"
+    },
+    "CHSL2024-1": {
+      "attempts": 1,
+      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 1, Sahi jawab galat: 1\n• G.K Q.23 — Option A aur B aur C aur D same hain: \"उपलब्ध नहीं\"\n• G.K Q.23 — Sahi jawab (\"\") kisi option se match nahi karta — app me ye question kabhi sahi count nahi hoga\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-12-04T22:14:32.324Z"
     }
   },
   "exhausted": {
