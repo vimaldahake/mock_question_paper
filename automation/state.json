@@ -15,6 +15,11 @@
       "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• Math Q.19 — Option B aur C same hain: \"4165 m³\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-12-03T04:02:41.244Z"
     },
+    "CHSL2021-7": {
+      "attempts": 2,
+      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 1, Sahi jawab galat: 1\n• Reasoning Q.6 — Option A aur B aur C aur D same hain: \"उपलब्ध नहीं\"\n• Reasoning Q.6 — Sahi jawab (\"\") kisi option se match nahi karta — app me ye question kabhi sahi count nahi hoga\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
+      "at": "2026-12-03T04:33:01.831Z"
+    },
     "CHSL2021-12": {
       "attempts": 2,
       "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• G.K Q.19 — Option A aur D same hain: \"5 v\"\n• G.K Q.19 — Option B aur C same hain: \"0 v\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
@@ -79,6 +84,11 @@
       "attempts": 1,
       "error": "Paper cancel: lagatar 68 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12…",
       "at": "2026-12-04T04:41:10.683Z"
+    },
+    "CHSL2022-15": {
+      "attempts": 1,
+      "error": "Paper cancel: lagatar 44 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.21, 23, 25, 27, 28, 29, 30, 32, 33, 34, 35, 37…",
+      "at": "2026-12-04T04:49:38.160Z"
     }
   },
   "exhausted": {},
@@ -93,11 +103,6 @@
       "at": "2026-12-03T17:21:06.388Z",
       "uploaded": true,
       "problem": "AI ye question text me convert nahi kar paya, isliye IMAGE ke roop me upload kiye: Q.1, Q.2, Q.3, Q.4, Q.49, Q.82, Q.83, Q.85, Q.86, Q.87, Q.88, Q.89, Q.90, Q.91, Q.92, Q.93, Q.94, Q.95, Q.96, Q.97, Q.98, Q.99, Q.100"
-    },
-    "CHSL2021-7": {
-      "at": "2026-12-04T04:43:14.379Z",
-      "uploaded": true,
-      "problem": "⚠ Checker ko 2 dikkat mili:\n\nSame option: 1, Sahi jawab galat: 1\n• Reasoning Q.6 — Option A aur B aur C aur D same hain: \"उपलब्ध नहीं\"\n• Reasoning Q.6 — Sahi jawab (\"\") kisi option se match nahi karta — app me ye question kabhi sahi count nahi hoga"
     }
   }
 }
