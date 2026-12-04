@@ -69,12 +69,14 @@
       "attempts": 2,
       "error": "page.waitForFunction: Timeout 3000000ms exceeded.",
       "at": "2026-12-04T02:07:18.645Z"
+    },
+    "CHSL2022-12": {
+      "attempts": 1,
+      "error": "Paper cancel: lagatar 68 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12…",
+      "at": "2026-12-04T04:40:39.583Z"
     }
   },
-  "exhausted": {
-    "1": "2026-12-03T16:45:56.345Z",
-    "2": "2026-12-04T02:28:30.825Z"
-  },
+  "exhausted": {},
   "pauseUntil": null,
   "notes": {
     "CHSL2021-3": {
