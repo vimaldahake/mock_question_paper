@@ -35,11 +35,6 @@
       "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.9 — Option A aur B same hain: \"3\"\n• Math Q.13 — Option A aur D same hain: \"3\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-12-03T15:34:45.995Z"
     },
-    "CHSL2021-19": {
-      "attempts": 2,
-      "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.12 — Option A aur D same hain: \"2\"\n• Math Q.12 — Option B aur C same hain: \"3\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-12-03T19:21:44.110Z"
-    },
     "CHSL2022-1": {
       "attempts": 2,
       "error": "Paper cancel: lagatar 48 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.19, 21, 22, 23, 24, 25, 26, 27, 29, 31, 32, 33…",
@@ -121,6 +116,11 @@
       "at": "2026-12-03T17:21:06.388Z",
       "uploaded": true,
       "problem": "AI ye question text me convert nahi kar paya, isliye IMAGE ke roop me upload kiye: Q.1, Q.2, Q.3, Q.4, Q.49, Q.82, Q.83, Q.85, Q.86, Q.87, Q.88, Q.89, Q.90, Q.91, Q.92, Q.93, Q.94, Q.95, Q.96, Q.97, Q.98, Q.99, Q.100"
+    },
+    "CHSL2021-19": {
+      "at": "2026-12-04T08:20:06.229Z",
+      "uploaded": true,
+      "problem": "⚠ Checker ko 2 dikkat mili:\n\nSame option: 2\n• Math Q.12 — Option A aur D same hain: \"2\"\n• Math Q.12 — Option B aur C same hain: \"3\""
     }
   }
 }
