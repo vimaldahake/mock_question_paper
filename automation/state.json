@@ -99,6 +99,11 @@
       "attempts": 1,
       "error": "Checker ne roka:\n⚠ Checker ko 3 dikkat mili:\n\nSame option: 3\n• English Q.5 — Option C aur D same hain: \"a well done introduction grabs the reader.\"\n• English #21 — Option C aur D same hain: \"produce\"\n• English #22 — Option B aur C same hain: \"uncomfortable\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-12-04T07:39:50.994Z"
+    },
+    "CHSL2022-20": {
+      "attempts": 1,
+      "error": "Paper cancel: lagatar 46 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 36, 38…",
+      "at": "2026-12-04T07:48:50.697Z"
     }
   },
   "exhausted": {
