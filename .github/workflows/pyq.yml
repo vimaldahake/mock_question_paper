@@ -1,8 +1,7 @@
 name: SSC PYQ automation
 on:
   schedule:
-    - cron: "30 2 * * *"
-    - cron: "40 */3 * * *"
+    - cron: "30 1 * * *"      # roz subah 7:00 IST
   workflow_dispatch:
     inputs:
       only:     { description: "Sirf ye papers (jaise CHSL2023-1,CHSL2023-2). Khali = sab", required: false, default: "" }
@@ -63,7 +62,7 @@ jobs:
           path: automation/out
           if-no-files-found: ignore
       - name: Agla run turant
-        if: steps.run.outputs.next == 'continue'
+        if: ${{ !cancelled() && steps.run.outputs.next == 'continue' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run pyq.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}"
