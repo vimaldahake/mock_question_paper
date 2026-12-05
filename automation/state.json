@@ -131,9 +131,9 @@
       "at": "2026-12-05T01:36:23.976Z"
     },
     "CHSL2024-4": {
-      "attempts": 1,
+      "attempts": 2,
       "error": "Checker ne roka:\n⚠ Checker ko 14 dikkat mili:\n\nKhaali option: 8, Sahi jawab galat: 4, Same option: 2\n• Reasoning Q.41 — Option A khaali hai (na text, na image)\n• Reasoning Q.41 — Option B khaali hai (na text, na image)\n• Reasoning Q.41 — Option C khaali hai (na text, na image)\n• Reasoning Q.41 — Option D khaali hai (na text, na image)\n• Reasoning Q.41 — Sahi jawab (\"\") kisi option se match nahi karta — app me ye question kabhi sahi count nahi hoga\n• Math Q.54 — Option A khaali hai (na text, na image)\n• Math Q.54 — Option B khaali hai (na text, na image)\n• Math Q.54 — Option C khaali hai (na te",
-      "at": "2026-12-05T00:02:53.882Z"
+      "at": "2026-12-05T02:14:19.565Z"
     }
   },
   "exhausted": {
