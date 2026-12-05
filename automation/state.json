@@ -176,9 +176,9 @@
       "at": "2026-12-05T11:14:44.330Z"
     },
     "CHSL2024-18": {
-      "attempts": 1,
+      "attempts": 2,
       "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• Math Q.8 — Option A aur C same hain: \"12 m\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-12-05T12:23:52.764Z"
+      "at": "2026-12-05T14:13:49.843Z"
     },
     "CHSL2024-19": {
       "attempts": 1,
