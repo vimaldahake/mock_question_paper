@@ -136,9 +136,9 @@
       "at": "2026-12-05T02:14:19.565Z"
     },
     "CHSL2024-6": {
-      "attempts": 1,
+      "attempts": 2,
       "error": "Checker ne roka:\n⚠ Checker ko 1 dikkat mili:\n\nSame option: 1\n• Math Q.16 — Option A aur B same hain: \"5\"\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-12-05T02:47:42.379Z"
+      "at": "2026-12-05T06:22:54.608Z"
     },
     "CHSL2024-7": {
       "attempts": 1,
@@ -166,10 +166,7 @@
       "at": "2026-12-05T05:44:25.122Z"
     }
   },
-  "exhausted": {
-    "1": "2026-12-04T05:59:37.630Z",
-    "2": "2026-12-04T06:29:21.192Z"
-  },
+  "exhausted": {},
   "pauseUntil": null,
   "notes": {
     "CHSL2021-3": {
