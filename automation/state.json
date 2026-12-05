@@ -129,6 +129,11 @@
       "attempts": 1,
       "error": "Checker ne roka:\n⚠ Checker ko 2 dikkat mili:\n\nSame option: 1, Sahi jawab galat: 1\n• G.K Q.23 — Option A aur B aur C aur D same hain: \"उपलब्ध नहीं\"\n• G.K Q.23 — Sahi jawab (\"\") kisi option se match nahi karta — app me ye question kabhi sahi count nahi hoga\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
       "at": "2026-12-04T22:14:32.324Z"
+    },
+    "CHSL2024-4": {
+      "attempts": 1,
+      "error": "Checker ne roka:\n⚠ Checker ko 14 dikkat mili:\n\nKhaali option: 8, Sahi jawab galat: 4, Same option: 2\n• Reasoning Q.41 — Option A khaali hai (na text, na image)\n• Reasoning Q.41 — Option B khaali hai (na text, na image)\n• Reasoning Q.41 — Option C khaali hai (na text, na image)\n• Reasoning Q.41 — Option D khaali hai (na text, na image)\n• Reasoning Q.41 — Sahi jawab (\"\") kisi option se match nahi karta — app me ye question kabhi sahi count nahi hoga\n• Math Q.54 — Option A khaali hai (na text, na image)\n• Math Q.54 — Option B khaali hai (na text, na image)\n• Math Q.54 — Option C khaali hai (na te",
+      "at": "2026-12-05T00:02:53.882Z"
     }
   },
   "exhausted": {
