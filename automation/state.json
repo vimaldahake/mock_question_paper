@@ -181,9 +181,9 @@
       "at": "2026-12-05T14:13:49.843Z"
     },
     "CHSL2024-19": {
-      "attempts": 1,
+      "attempts": 2,
       "error": "Checker ne roka:\n⚠ Checker ko 5 dikkat mili:\n\nKhaali option: 4, Sahi jawab galat: 1\n• Reasoning Q.34 — Option A khaali hai (na text, na image)\n• Reasoning Q.34 — Option B khaali hai (na text, na image)\n• Reasoning Q.34 — Option C khaali hai (na text, na image)\n• Reasoning Q.34 — Option D khaali hai (na text, na image)\n• Reasoning Q.34 — Sahi jawab (\"\") kisi option se match nahi karta — app me ye question kabhi sahi count nahi hoga\n\nFir bhi save karun? (Cancel = pehle JSON tab me theek karo)",
-      "at": "2026-12-05T12:59:38.623Z"
+      "at": "2026-12-05T14:50:47.524Z"
     },
     "CHSL2024-20": {
       "attempts": 1,
