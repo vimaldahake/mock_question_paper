@@ -156,9 +156,9 @@
       "at": "2026-12-05T08:09:46.535Z"
     },
     "CHSL2024-11": {
-      "attempts": 1,
-      "error": "Paper cancel: lagatar 55 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.5, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21…",
-      "at": "2026-12-05T05:09:36.080Z"
+      "attempts": 2,
+      "error": "Paper cancel: lagatar 54 question text me nahi bane (limit 40) — AI/model padh nahi pa raha. Q.9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21…",
+      "at": "2026-12-05T08:13:38.247Z"
     },
     "CHSL2024-12": {
       "attempts": 1,
