@@ -1,0 +1,57 @@
+name: CHSL 2025 automation
+on:
+  schedule:
+    - cron: "30 1 * * *"      # roz subah 7:00 IST
+  workflow_dispatch:
+    inputs:
+      only:     { description: "Sirf ye papers (jaise 2025-11-12-S2). Khali = sab", required: false, default: "" }
+      max_pdfs: { description: "Is run me max kitne PDF (0 = sab)", required: false, default: "0" }
+      dry_run:  { description: "1 = set save mat karo, sirf test", required: false, default: "" }
+concurrency:
+  group: pyq-automation   # purane automation ke saath ek waqt me ek hi (AI limit sajha hai)
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: air
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install
+        working-directory: air
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - id: run
+        working-directory: air
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          GH_BRANCH: ${{ github.ref_name }}
+          AI_KEYS: ${{ secrets.AI_KEYS }}
+          AI_BASE: ${{ vars.AI_BASE }}
+          AI_MODELS: ${{ vars.AI_MODELS }}
+          CAT_IMAGES: ${{ vars.CAT_IMAGES }}
+          ONLY: ${{ github.event.inputs.only }}
+          MAX_PDFS: ${{ github.event.inputs.max_pdfs || '0' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+          TIME_BUDGET_MIN: "290"
+        run: node run_air.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: air-output
+          path: air/out
+          if-no-files-found: ignore
+      - name: Agla run turant
+        if: ${{ !cancelled() && steps.run.outputs.next == 'continue' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pyq-air.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}"
