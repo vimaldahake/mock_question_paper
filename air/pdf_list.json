@@ -1,0 +1,102 @@
+[
+ {
+  "categoryName": "SSC CHSL 2025",
+  "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentyfive.png",
+  "folder": "mock/chsl",
+  "imageFolder": "CHSL",
+  "pdfs": [
+   {
+    "name": "SSC CHSL 12/11/2025 Shift -2 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-12-nov-2025-shift-2(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 12/11/2025 Shift -3 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-12-nov-2025-shift-3(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 13/11/2025 Shift -1 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-13-nov-2025-shift-1(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 13/11/2025 Shift -2 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-13-nov-2025-shift-2(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 13/11/2025 Shift -3 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-13-nov-2025-shift-3(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 14/11/2025 Shift -1 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-14-nov-2025-shift-1(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 14/11/2025 Shift -2 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-14-nov-2025-shift-2(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 14/11/2025 Shift -3 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-14-nov-2025-shift-3(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 15/11/2025 Shift -1 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-15-nov-2025-shift-1(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 15/11/2025 Shift -2 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-15-nov-2025-shift-2(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 15/11/2025 Shift -3 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-15-nov-2025-shift-3(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 17/11/2025 Shift -1 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-17-nov-2025-shift-1(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 17/11/2025 Shift -2 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-17-nov-2025-shift-2(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 17/11/2025 Shift -3 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-17-nov-2025-shift-3(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 18/11/2025 Shift -1 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-18-nov-2025-shift-1(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 18/11/2025 Shift -2 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-18-nov-2025-shift-2(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 18/11/2025 Shift -3 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-18-nov-2025-shift-3(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 19/11/2025 Shift -1 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-19-nov-2025-shift-1(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 19/11/2025 Shift -2 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-19-nov-2025-shift-2(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 19/11/2025 Shift -3 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-19-nov-2025-shift-3(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 20/11/2025 Shift -2 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-20-nov-2025-shift-2(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 20/11/2025 Shift -3 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-20-nov-2025-shift-3(full%20permission).pdf"
+   },
+   {
+    "name": "SSC CHSL 21/11/2025 Shift -1 Hindi",
+    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-21-nov-2025-shift-1(full%20permission).pdf"
+   }
+  ]
+ }
+]
