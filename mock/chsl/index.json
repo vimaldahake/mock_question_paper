@@ -647,7 +647,8 @@
         "-P8AjwJ1TZTABInHjxMo": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
         "-P8AmyxS9dWEzDkHSMw2": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
         "-P8Aq0mecwj12vbZiF_h": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
-        "-P8AtR_ppVkUuz8eQCqD": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
+        "-P8AtR_ppVkUuz8eQCqD": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "-P8AwU1xr1B6t_6oNQor": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (2 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
       },
       "setMarks": {
         "-P899dtNCFpdIcIWO8LR": 2,
@@ -667,7 +668,8 @@
         "-P8AjwJ1TZTABInHjxMo": 2,
         "-P8AmyxS9dWEzDkHSMw2": 2,
         "-P8Aq0mecwj12vbZiF_h": 2,
-        "-P8AtR_ppVkUuz8eQCqD": 2
+        "-P8AtR_ppVkUuz8eQCqD": 2,
+        "-P8AwU1xr1B6t_6oNQor": 2
       },
       "setName": {
         "-P899dtNCFpdIcIWO8LR": "SSC CHSL 12/11/2025 Shift -2 ",
@@ -687,7 +689,8 @@
         "-P8AjwJ1TZTABInHjxMo": "SSC CHSL 18/11/2025 Shift -1  ",
         "-P8AmyxS9dWEzDkHSMw2": "SSC CHSL 18/11/2025 Shift -2  ",
         "-P8Aq0mecwj12vbZiF_h": "SSC CHSL 18/11/2025 Shift -3  ",
-        "-P8AtR_ppVkUuz8eQCqD": "SSC CHSL 19/11/2025 Shift -1  "
+        "-P8AtR_ppVkUuz8eQCqD": "SSC CHSL 19/11/2025 Shift -1  ",
+        "-P8AwU1xr1B6t_6oNQor": "SSC CHSL 19/11/2025 Shift -2  "
       },
       "setNegMarks": {
         "-P899dtNCFpdIcIWO8LR": 0.5,
@@ -707,7 +710,8 @@
         "-P8AjwJ1TZTABInHjxMo": 0.5,
         "-P8AmyxS9dWEzDkHSMw2": 0.5,
         "-P8Aq0mecwj12vbZiF_h": 0.5,
-        "-P8AtR_ppVkUuz8eQCqD": 0.5
+        "-P8AtR_ppVkUuz8eQCqD": 0.5,
+        "-P8AwU1xr1B6t_6oNQor": 0.5
       },
       "setTime": {
         "-P899dtNCFpdIcIWO8LR": 60,
@@ -727,7 +731,8 @@
         "-P8AjwJ1TZTABInHjxMo": 60,
         "-P8AmyxS9dWEzDkHSMw2": 60,
         "-P8Aq0mecwj12vbZiF_h": 60,
-        "-P8AtR_ppVkUuz8eQCqD": 60
+        "-P8AtR_ppVkUuz8eQCqD": 60,
+        "-P8AwU1xr1B6t_6oNQor": 60
       },
       "setShowAnswer": {
         "-P899dtNCFpdIcIWO8LR": false,
@@ -747,7 +752,8 @@
         "-P8AjwJ1TZTABInHjxMo": false,
         "-P8AmyxS9dWEzDkHSMw2": false,
         "-P8Aq0mecwj12vbZiF_h": false,
-        "-P8AtR_ppVkUuz8eQCqD": false
+        "-P8AtR_ppVkUuz8eQCqD": false,
+        "-P8AwU1xr1B6t_6oNQor": false
       },
       "setQuestionCount": {
         "-P899dtNCFpdIcIWO8LR": 100,
@@ -767,7 +773,8 @@
         "-P8AjwJ1TZTABInHjxMo": 100,
         "-P8AmyxS9dWEzDkHSMw2": 100,
         "-P8Aq0mecwj12vbZiF_h": 100,
-        "-P8AtR_ppVkUuz8eQCqD": 100
+        "-P8AtR_ppVkUuz8eQCqD": 100,
+        "-P8AwU1xr1B6t_6oNQor": 100
       },
       "setNumber": {
         "-P899dtNCFpdIcIWO8LR": 1,
@@ -787,7 +794,8 @@
         "-P8AjwJ1TZTABInHjxMo": 15,
         "-P8AmyxS9dWEzDkHSMw2": 16,
         "-P8Aq0mecwj12vbZiF_h": 17,
-        "-P8AtR_ppVkUuz8eQCqD": 18
+        "-P8AtR_ppVkUuz8eQCqD": 18,
+        "-P8AwU1xr1B6t_6oNQor": 19
       }
     }
   }
