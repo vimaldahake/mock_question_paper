@@ -101,7 +101,13 @@ for (const cat of cats) {
     if (r.ok) {
       ok++; const out = path.join(HERE, "out"); fs.mkdirSync(out, { recursive: true });
       fs.writeFileSync(path.join(out, t.id + ".json"), r.json); fs.writeFileSync(path.join(out, t.id + "_report.txt"), r.report);
-    } else if (r.stop === "keys") { log("⏸", r.error, "— kal 7 baje (ya workflow haath se) wahin se chalega"); halt = true; break; }
+    } else if (r.stop === "keys") {
+      log("⏸", r.error);
+      /* AI kuch der ke liye atka (limit / model band) — chhoti neend ke baad naya run, par sirf tab jab is run me kuch paper ho chuke (warna loop ban jata) */
+      if (ok > 0 && !dry && Date.now() - T0 < BUDGET - 600000) { log("10 min ruk kar agla run chalega"); await new Promise((f) => setTimeout(f, 600000)); output("next", "continue"); }
+      else log("kal 7 baje (ya workflow haath se) wahin se chalega");
+      halt = true; break;
+    }
     else if (r.stop === "time") { log("⏱ time poora — agla run turant"); if (!dry) output("next", "continue"); halt = true; break; }
     else { bad++; log("  ❌", r.error); }
   }

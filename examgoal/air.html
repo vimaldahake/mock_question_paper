@@ -1091,7 +1091,7 @@ async function aiAsk(c, content, need = ["question", "A", "B", "C", "D", "explan
       if (st === 402) { s.dead = "free tier me nahi"; log(`model ${model}: ${msg.slice(0, 100)}`); continue; }
       if (st === 429) {
         /* daily free limit khatam (insufficient_quota) = ye key aaj ke liye khatam. Baaki 429 = bahut tez: poore account ko thoda rok kar wahi dobara */
-        if (/insufficient_quota|free usage is used up|used up|per\s*day|daily|PerDay|quota|exhaust|limit:\s*0\b/i.test(msg)) { log(`key #${k + 1} band (daily limit): ${msg.slice(0, 140)}`); nextKey(k); continue; }
+        if (/insufficient_quota|free usage is used up|used up|per\s*day|daily|PerDay|exhaust/i.test(msg)) { log(`key #${k + 1} band (daily limit): ${msg.slice(0, 140)}`); nextKey(k); continue; }
         aiLearn(msg);
         if (k429k !== k) { k429k = k; k429 = 0; }
         if (++k429 >= 12 && k + 1 < AI.keys.length) { log(`key #${k + 1}: ${k429} baar lagatar 429 — agli key (${msg.slice(0, 120)})`); k429 = 0; nextKey(k); continue; }
