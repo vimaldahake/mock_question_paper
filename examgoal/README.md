@@ -7,7 +7,7 @@ Purana "CHSL Automation" folder jaisa tha waisa hi hai. Ye naya alag hai (repo m
 
 ## Automation (repo: mock_question_paper)
 1. Repo me daalo: `examgoal/` poora folder. `workflow_file/chsl-examgoal-2324.yml` ko repo me `.github/workflows/chsl-examgoal-2324.yml` par daalo (ye jagah main khud nahi likh sakta tha)
-2. PDF daalo: `examgoal/pdfs/2023/` aur `examgoal/pdfs/2024/` (file ke naam mat badlo)
+2. PDF repo me `CHSL/2023/` aur `CHSL/2024/` me daalo (file ke naam mat badlo); `pdf_list.json` unhi ke link se download karta hai. Poori 76 ki list: `pdf_list_all76.json`
 3. Secrets wahi purane: GH_PAT, AI_KEYS (AI: solution, khali answer, aur Google fail ho to translate)
 4. `pdf_list.json` me dono category ki `categoryImage` ka link bharo (khali rahi to 2025 wali photo lagegi)
 5. Pehla test: Actions -> "CHSL ExamGOAL 2324" -> only = 2024-07-10-S1, dry_run = 1. Artifact "examgoal-output" me JSON dekho.
