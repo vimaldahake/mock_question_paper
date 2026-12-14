@@ -31,3 +31,26 @@ Purana "CHSL Automation" folder jaisa tha waisa hi hai. Ye naya alag hai (repo m
 
 ## Dobara banana
 index.json se set hatao. Naya translation chahiye to repo ki `examgoal/cache/<id>.tr.json` delete karo (solution: `.sol.json`, AI ka answer: `.ans.json`).
+
+## Alag exam ke liye time / marks / sections badalna
+`pdf_list.json` me ye 6 cheezein (sab optional) likh sakte ho — category par likho to us category ke saare paper par lagengi, kisi ek paper par likho to sirf usi par (paper wali value category se upar chalti hai):
+
+| Likhne ki cheez | Matlab | Misal |
+|---|---|---|
+| `setTime` | minute | `50` |
+| `setMarks` | ek sawal ke marks | `1` |
+| `setNeg` | negative marks | `0.25` |
+| `sections` | section ke naam aur kitne sawal | `"Reasoning:25, GA:25, Quant:25, English:25"` |
+| `setInstruction` | app me set kholne se pehle dikhne wala instruction text (`\n` = nayi line). `{time}` `{count}` `{marks}` `{total}` likhoge to apne aap time, sawal, marks aur kul marks se badal jayenge | `"Samay: {time} minute\nKul marks: {total}"` |
+| `setShowAnswer` | answer/explanation dikhana hai ya nahi. `true` = dikhao, `false` = mat dikhao. Kuch na likho to `false` | `true` |
+
+Jo nahi likhoge, wo pehle jaisa hi chalega: PDF ke pehle page par likha ho to wahi, warna 60 minute, +2, -0.5 aur PDF ke hisaab se sections.
+
+Misal:
+```json
+{"categoryName": "SSC CPO 2024", "folder": "mock/cpo", "imageFolder": "CPO", "setTime": 120, "setMarks": 0.5, "setNeg": 0.125, "pdfs": [
+  {"name": "SSC CPO 01/01/2024 Shift -1", "pdfUrl": "https://..."},
+  {"name": "SSC CPO 02/01/2024 Shift -1", "pdfUrl": "https://...", "setTime": 90}
+]}
+```
+Galat value (jaise `"setMarks": "abc"`) likhi to run shuru hote hi saaf error aa jata hai, kuch save nahi hota. Index.json ya instruction ka text haath se nahi badalna padta, wo in numbers se apne aap banta hai.

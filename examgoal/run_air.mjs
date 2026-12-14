@@ -1,4 +1,4 @@
-// ExamGOAL automation (CHSL 2023-2024): air.html ko headless Chrome me chalata hai (jaise haath se chalate ho)
+// CHSL 2025 automation: air.html ko headless Chrome me chalata hai (jaise haath se chalate ho)
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -28,24 +28,11 @@ async function getPdf(t) {
   throw new Error("PDF download nahi hui: " + last);
 }
 
-/* Hindi -> English. Node se bulate hain taaki browser ki CORS rok na lage */
-async function translate(q, url) {
-  const res = await fetch(E.TR_URL || url, { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" }, body: new URLSearchParams({ q }), signal: AbortSignal.timeout(20000) });
-  if (!res.ok) throw new Error("translate HTTP " + res.status);
-  return await res.json();
-}
-/* answers.json (marzi se): jinka jawab key me nahi ("Scan"), yahan likha ho to AI ki jagah ye lagega — {"2024-07-11-S2": {"9": "C", "74": "B"}} */
-function answersFor(id) {
-  const f = path.join(HERE, "answers.json");
-  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8").replace(/^\uFEFF/, ""))[id] || {} : {};
-}
-
 const browser = await chromium.launch();
 async function openPage(cat) {
   const ctx = await browser.newContext(), page = await ctx.newPage();
   page.on("console", (m) => { if (m.text().startsWith("AIR ")) log("  " + m.text().slice(4)); });
   page.on("pageerror", (e) => log("  page error:", e.message.slice(0, 200)));
-  await page.exposeFunction("trHook", translate);
   if (E.GH_API) await page.addInitScript((u) => { window.GH_API = u; }, E.GH_API);
   await page.goto(pathToFileURL(path.join(HERE, "air.html")).href);
   const values = { ...common, catName: cat.categoryName, catImage: cat.categoryImage || cat.defaultImage, jsonDir: cat.folder, imgDir: cat.imageFolder };
@@ -56,24 +43,39 @@ async function openPage(cat) {
   return { ctx, page };
 }
 
-/* pdf_list.json: [{categoryName, categoryImage, folder, imageFolder, pdfs:[{name, pdfUrl}]}]  */
+/* pdf_list.json: [{categoryName, categoryImage, folder, imageFolder, pdfs:[{name, pdfUrl}]}]  (purani seedhi list = SSC CHSL 2025) */
 const slug = (s) => s.replace(/[^A-Za-z0-9]+/g, "_").replace(/^_+|_+$/g, "");
 /* id (cache aur "only" ke liye) naam se */
 const idOf = (name) => { const m = /^SSC CHSL (\d\d)\/(\d\d)\/(\d{4}) Shift -(\d)/.exec(name); return m ? `${m[3]}-${m[2]}-${m[1]}-S${m[4]}` : slug(name); };
 function readList() {
   let list = JSON.parse(fs.readFileSync(path.join(HERE, "pdf_list.json"), "utf8").replace(/^\uFEFF/, ""));
-  if (list.length && !list[0].pdfs) list = [{ categoryName: "SSC CHSL 2024", pdfs: list }];
+  if (list.length && !list[0].pdfs) list = [{ categoryName: "SSC CHSL 2025", pdfs: list }];
   return list.map((c, i) => {
     const name = String(c.categoryName || "").trim(), exam = (/(?:^|\s)(CHSL|CGL|CPO|MTS|GD|JE)(?=\s|$)/i.exec(name) || [])[1];
     if (!name) throw new Error(`pdf_list.json: ${i + 1} number category me categoryName nahi hai`);
     const folder = c.folder || (exam && "mock/" + exam.toLowerCase()), imageFolder = c.imageFolder || (exam && exam.toUpperCase());
     if (!folder || !imageFolder) throw new Error(`pdf_list.json: "${name}" me folder aur imageFolder likho`);
     const defaultImage = name === "SSC CHSL 2025" ? "https://vimaldahake.github.io/demohscproject1/hsclogo/twentyfive.png" : "";
+    checkOverrides(c, `"${name}"`);
+    for (const t of c.pdfs || []) checkOverrides(t, `"${t.name}"`);
     for (const t of c.pdfs || []) if (!t.name || !(t.pdfUrl || t.file)) throw new Error(`pdf_list.json: "${name}" ke kisi paper me name ya pdfUrl nahi hai`);
     return { ...c, categoryName: name, folder, imageFolder, defaultImage, pdfs: (c.pdfs || []).map((t) => ({ ...t, id: idOf(t.name) })) };
   });
 }
 
+/* pdf_list.json me (category ya kisi paper par) setTime, setMarks, setNeg, sections likhe ho to wahi lagenge; paper wali value category se upar */
+const OVER_KEYS = ["setTime", "setMarks", "setNeg", "sections", "setInstruction", "setShowAnswer"];
+function overrides(cat, t) {
+  const o = {};
+  for (const src of [cat, t]) for (const k of OVER_KEYS) if (src[k] !== undefined && src[k] !== null && String(src[k]).trim() !== "") o[k] = src[k];
+  return o;
+}
+function checkOverrides(c, where) {
+  for (const k of ["setTime", "setMarks", "setNeg"]) if (c[k] !== undefined && c[k] !== "" && !(isFinite(+c[k]) && +c[k] >= 0)) throw new Error(`pdf_list.json: ${where} me ${k} number hona chahiye (mila: ${JSON.stringify(c[k])})`);
+  if (c.setShowAnswer !== undefined && c.setShowAnswer !== "" && !(typeof c.setShowAnswer === "boolean" || /^(true|false)$/i.test(String(c.setShowAnswer)))) throw new Error(`pdf_list.json: ${where} me setShowAnswer true ya false hona chahiye`);
+  if (c.setInstruction !== undefined && typeof c.setInstruction !== "string") throw new Error(`pdf_list.json: ${where} me setInstruction text (string) hona chahiye`);
+  if (c.sections !== undefined && c.sections !== "" && !/^\s*[^:,]+:\s*\d+(\s*,\s*[^:,]+:\s*\d+)*\s*$/.test(String(c.sections))) throw new Error(`pdf_list.json: ${where} me sections aise likho: "English:25, G.K:25, Reasoning:25, Math:25"`);
+}
 const cats = readList();
 let ok = 0, bad = 0, used = 0, halt = false;
 for (const cat of cats) {
@@ -96,18 +98,12 @@ for (const cat of cats) {
     let r;
     try {
       const pdf = (await getPdf(t)).toString("base64");
-      r = await page.evaluate((a) => window.AIR.paper(a), { pdf, name: t.name, id: t.id, dry, deadline: T0 + BUDGET, answers: answersFor(t.id) });
+      r = await page.evaluate((a) => window.AIR.paper(a), { pdf, name: t.name, id: t.id, dry, deadline: T0 + BUDGET, over: overrides(cat, t) });
     } catch (e) { r = { ok: false, error: e.message }; }
     if (r.ok) {
       ok++; const out = path.join(HERE, "out"); fs.mkdirSync(out, { recursive: true });
       fs.writeFileSync(path.join(out, t.id + ".json"), r.json); fs.writeFileSync(path.join(out, t.id + "_report.txt"), r.report);
-    } else if (r.stop === "keys") {
-      log("⏸", r.error);
-      /* AI kuch der ke liye atka (limit / model band) — chhoti neend ke baad naya run, par sirf tab jab is run me kuch paper ho chuke (warna loop ban jata) */
-      if (ok > 0 && !dry && Date.now() - T0 < BUDGET - 600000) { log("10 min ruk kar agla run chalega"); await new Promise((f) => setTimeout(f, 600000)); output("next", "continue"); }
-      else log("kal 7 baje (ya workflow haath se) wahin se chalega");
-      halt = true; break;
-    }
+    } else if (r.stop === "keys") { log("⏸", r.error, "— kal 7 baje (ya workflow haath se) wahin se chalega"); halt = true; break; }
     else if (r.stop === "time") { log("⏱ time poora — agla run turant"); if (!dry) output("next", "continue"); halt = true; break; }
     else { bad++; log("  ❌", r.error); }
   }

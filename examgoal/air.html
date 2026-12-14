@@ -651,6 +651,14 @@ async function extractPdf(data, progress) {
   /* patli jodne wali lakeeren (question ke beech) */
   const isDivider = (d) => d.width > 480 && d.height < 2.5;
   P.draws = P.draws.filter((d) => !isDivider(d));
+  /* bold akshar ke peeche ki parchhai-akriti (2025 wale PDF me): wahi text-line ke upar akshar maujood hon to ye alag chitra nahi hai */
+  const txt = P.bits.filter((b) => !b.math && b.text.trim());
+  P.draws = P.draws.filter((d) => {
+    if (d.height < 5 || d.height > 20 || d.width > 130 || Math.max(...d.color) > 120) return true;
+    let cov = 0;
+    for (const b of txt) if (b.base > d.top && b.base < d.bottom + 2 && b.size > 8 && b.size < 16) cov += Math.max(0, Math.min(b.x1, d.x1) - Math.max(b.x0, d.x0));
+    return cov < 0.7 * d.width;
+  });
   const boxes = P.draws.filter((d) => d.width > 380 && d.height > 24 && Math.min(...d.color) > 218 && Math.min(...d.color) < 253);   // passage ka dabba
   P.draws = P.draws.filter((d) => !(Math.min(...d.color) > 230));                                                                     // safed/halke background
   const tables = findTables(P.draws);
@@ -1272,6 +1280,7 @@ function draftsFromJson(text) {
   });
   return { cat, drafts };
 }
+const fillInstr = (time, n, marks) => window.__instr ? window.__instr.replace(/\{time\}/g, time).replace(/\{count\}/g, n).replace(/\{marks\}/g, marks).replace(/\{total\}/g, n * marks) : instr(time, n, marks);
 const instr = (time, n, marks) => `⏱️ Total Duration: ${time} Minutes\n📝 Total Questions: ${n} Multiple Choice Questions (MCQs)\n🎯 Total Marks: ${n * marks} Marks (${marks} Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.`;
 async function loadIndex(c) {
   const { text, sha } = await ghText(c, c.jsonDir + "/index.json");
@@ -1304,7 +1313,7 @@ async function saveSet(c, name, drafts) {
     upStep(uploads.length, total, "Set file: " + file);
     await ghPut(c, file, b64Text(JSON.stringify({ Sets: { [c.catName]: { questions } } })), `${name}: set ${no}`);
     C.setNumber[sk] = no; C.setName[sk] = name; C.setTime[sk] = +c.setTime; C.setMarks[sk] = +c.setMarks; C.setNegMarks[sk] = +c.setNeg;
-    C.setInstruction[sk] = instr(+c.setTime, n, +c.setMarks); C.setShowAnswer[sk] = false; C.setQuestionCount[sk] = n;
+    C.setInstruction[sk] = fillInstr(+c.setTime, n, +c.setMarks); C.setShowAnswer[sk] = window.__show === true; C.setQuestionCount[sk] = n;
     try { upStep(uploads.length + 1, total, "index.json me data ja raha hai…"); await ghPut(c, c.jsonDir + "/index.json", b64Text(JSON.stringify(idx, null, 2)), "index: " + name, sha); upStep(total, total, "index.json update ho gaya"); log(`✅ save: ${file}  (setNumber ${no})`); return { file, no }; }
     catch (e) { if (e.status !== 409 && e.status !== 422) throw e; log("index beech me badla — dobara"); await sleep(3000); }
   }
@@ -1454,7 +1463,7 @@ async function autoSolve(c, drafts, cache, deadline, save) {
   return miss;
 }
 window.AIR = {
-  async paper({ pdf, name, id, dry, deadline, answers }) {
+  async paper({ pdf, name, id, dry, deadline, answers, over }) {
     try {
       const res = await extractPdf(Uint8Array.from(atob(pdf), (x) => x.charCodeAt(0)));
       const m = res.meta || {}, secs = m.sections || [];
@@ -1475,7 +1484,16 @@ window.AIR = {
         log("⚠ AI ne jawab bhare, ek baar jaanch lo: Q." + aiFilled.join(", "));
       }
       checkPaper(res, (secs.length && secs[secs.length - 1].b) || 100);
+      const BASE = (window.__base = window.__base || Object.fromEntries(["setTime", "setMarks", "setNeg", "sections"].map((k) => [k, $(k).value])));
+      for (const k in BASE) $(k).value = BASE[k];                  // pichhle paper ki value aage na jaye
       applyMeta(m);
+      /* pdf_list.json me jo likha ho wahi chalega (PDF/default ke upar); nahi likha to jaisa chal raha tha waisa hi */
+      window.__instr = String((over && over.setInstruction) || "");
+      window.__show = !!over && (over.setShowAnswer === true || String(over.setShowAnswer).toLowerCase() === "true");
+      if (over) { const put = (id, v) => { if (v !== undefined && v !== null && String(v).trim() !== "") $(id).value = String(v); };
+        put("setTime", over.setTime); put("setMarks", over.setMarks); put("setNeg", over.setNeg); put("sections", over.sections);
+        const used = ["setTime", "setMarks", "setNeg", "sections", "setInstruction", "setShowAnswer"].filter((k) => over[k] !== undefined && over[k] !== null && String(over[k]).trim() !== "");
+        if (used.length) log("pdf_list se liya: " + used.map((k) => k + "=" + String(over[k]).slice(0, 40)).join(", ")); }
       const c = cfg(), drafts = res.map(draftFromPdf);
       const tpath = `examgoal/cache/${id}.tr.json`, told = (await ghText(c, tpath)).text;
       TR.clear(); if (told) for (const [k, v] of Object.entries(JSON.parse(told))) TR.set(k, v);
