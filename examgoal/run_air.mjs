@@ -33,6 +33,17 @@ async function openPage(cat) {
   const ctx = await browser.newContext(), page = await ctx.newPage();
   page.on("console", (m) => { if (m.text().startsWith("AIR ")) log("  " + m.text().slice(4)); });
   page.on("pageerror", (e) => log("  page error:", e.message.slice(0, 200)));
+  /* AI server browser ko CORS nahi deta: uski request Node se bhejo (alag proxy ki zarurat nahi) */
+  const aiOrigin = new URL(E.AI_BASE || "https://coarena.ai/api/v1").origin;
+  await ctx.route((u) => u.origin === aiOrigin, async (route) => {
+    const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "authorization, content-type", "access-control-allow-methods": "GET, POST, OPTIONS" };
+    if (route.request().method() === "OPTIONS") return route.fulfill({ status: 204, headers: cors });
+    try {
+      const headers = Object.fromEntries(Object.entries(route.request().headers()).filter(([k]) => k !== "origin" && k !== "referer" && !k.startsWith("sec-")));
+      const res = await route.fetch({ headers, timeout: 120000 });
+      await route.fulfill({ response: res, headers: { ...res.headers(), ...cors } });
+    } catch (e) { log("  AI request fail:", e.message.split("\n")[0].slice(0, 150)); await route.abort().catch(() => {}); }
+  });
   if (E.GH_API) await page.addInitScript((u) => { window.GH_API = u; }, E.GH_API);
   await page.goto(pathToFileURL(path.join(HERE, "air.html")).href);
   const values = { ...common, catName: cat.categoryName, catImage: cat.categoryImage || cat.defaultImage, jsonDir: cat.folder, imgDir: cat.imageFolder };
