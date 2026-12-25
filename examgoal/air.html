@@ -1008,6 +1008,8 @@ async function aiHttp1(c, key, path, body) {
 }
 const aiChat = async (c, key, model, content) => (await aiHttp(c, key, "/chat/completions", { model, messages: [{ role: "user", content }], max_tokens: 3000, temperature: 0 })).choices[0].message.content || "";
 function nextKey(bad) { if (AI.ki === bad) { AI.ki++; log(`🔁 key #${bad + 1} khatam/band — agli key`); } if (AI.ki >= AI.keys.length) throw new Exhausted("sab AI key khatam"); }
+/* ye error matlab ye key ab kaam ki nahi */
+const keyGone = (st, msg) => st === 401 || st === 402 && !/free tier|not part of/i.test(msg) || st === 403 && /key|auth|permission|quota|credit|balance|used up|exhaust/i.test(msg) || st === 429 && /insufficient_quota|used up|per\s*day|daily|PerDay|exhaust/i.test(msg);
 async function aiChoose(c) {
   const sig = c.aiBase + "|" + c.keys.join() + "|" + c.models.join();
   if (sig !== AI.sig) Object.assign(AI, { ki: 0, pool: [], i: 0, keys: c.keys, sig });
@@ -1019,7 +1021,7 @@ async function aiChoose(c) {
   for (;;) {
     const k = AI.ki;
     try { ids = (await aiHttp(c, AI.keys[k], "/models")).data.map((m) => m.id); break; }
-    catch (e) { if ([401, 402].includes(e.status)) { log(`key #${k + 1} band: ${e.message.slice(0, 160)}`); nextKey(k); } else if ([403, 429].includes(e.status) && ++mt < 6) await sleep(15000 * mt); else throw new Error("Model list nahi mili: " + e.message); }
+    catch (e) { if (keyGone(e.status, e.message) || [403, 429].includes(e.status) && mt >= 5) { log(`key #${k + 1} band: ${e.message.slice(0, 160)}`); nextKey(k); mt = 0; } else if ([403, 429].includes(e.status) && ++mt < 6) await sleep(15000 * mt); else throw new Error("Model list nahi mili: " + e.message); }
   }
   try {                                                         // docs: GET /limits — asli limit padh lo (shape pata nahi, isliye dhyan se)
     const L = await aiHttp(c, AI.keys[AI.ki], "/limits"), found = {};
@@ -1043,11 +1045,14 @@ async function aiChoose(c) {
     try { if ((await aiChat(c, AI.keys[AI.ki], list[j], [{ type: "text", text: "Image me kaunsa number hai? Sirf number likho." }, aiPart(t)])).includes(num)) AI.pool.push(list[j]); }
     catch (e) {
       last = e.message;
-      if (e.status === 401 || e.status === 403 && /key|auth|permission/i.test(e.message) || e.status === 402 && !/free tier|not part of/i.test(e.message)) { log(`key #${AI.ki + 1} band: ${e.message.slice(0, 160)}`); nextKey(AI.ki); j--; }   // agli key se wahi model
+      if (keyGone(e.status, e.message)) { log(`key #${AI.ki + 1} band: ${e.message.slice(0, 160)}`); nextKey(AI.ki); j--; }   // agli key se wahi model
       else if (e.status === 429) { aiLearn(e.message); await sleep(3000); if (AI.pool.length < 2 && ++rl < 6) j--; }                // limit: ruk kar wahi model; pool pehle se 2+ ho to chhod do
     }
   }
-  if (!AI.pool.length) throw new Exhausted("koi model image nahi padh paya (balance/model check karo) " + last);
+  if (!AI.pool.length) {                                        // is key se ek bhi model nahi chala: agli key se dobara
+    if (AI.ki + 1 >= AI.keys.length) throw new Exhausted("koi model image nahi padh paya (balance/model check karo) " + last);
+    log(`key #${AI.ki + 1} se koi model nahi chala: ${last.slice(0, 120)}`); nextKey(AI.ki); return aiChoose(c);
+  }
   log(`model pool (${AI.pool.length}/${tried} jaanche): ` + AI.pool.join(", "));
 }
 function parseJson(s) { const m = s.match(/\{[\s\S]*\}/)[0], fix = (x) => x.replace(/[\u0000-\u001f]/g, (ch) => ch === "\n" ? "\\n" : ch === "\t" ? " " : ""); const body = m.replace(/(?<!\\)\\(?=(?:frac|dfrac|sqrt|times|theta|tan|text|therefore|triangle|beta|binom|right|rightarrow|neq|nabla|bar|forall)(?![a-z]))/g, "\\\\").replace(/"(?:[^"\\]|\\[\s\S])*"/g, fix); try { return JSON.parse(body); } catch (e) { return JSON.parse(body.replace(/\\(?![\\"n\/])/g, "\\\\")); } }
@@ -1095,7 +1100,7 @@ async function aiAsk(c, content, need = ["question", "A", "B", "C", "D", "explan
       if (check && !e.status && (e instanceof BadText || e instanceof SyntaxError || e instanceof TypeError && /null|undefined/.test(e.message))) { last = e instanceof BadText ? e.message : "format galat"; log("AI jawab reject: " + last); t++; if (++bad >= 4) break; continue; }
       last = e.message; const st = e.status || 0, msg = e.message;
       /* key tabhi khatam jab AI khud bole: key galat (401/403 key-auth) ya balance khatam (402). "free tier me nahi" = sirf wo model band */
-      if (st === 401 || st === 403 && /key|auth|permission/i.test(msg) || st === 402 && !/free tier|not part of/i.test(msg)) { log(`key #${k + 1} band: ${msg.slice(0, 160)}`); nextKey(k); continue; }
+      if (keyGone(st, msg)) { log(`key #${k + 1} band: ${msg.slice(0, 160)}`); nextKey(k); continue; }
       if (st === 402) { s.dead = "free tier me nahi"; log(`model ${model}: ${msg.slice(0, 100)}`); continue; }
       if (st === 429) {
         /* daily free limit khatam (insufficient_quota) = ye key aaj ke liye khatam. Baaki 429 = bahut tez: poore account ko thoda rok kar wahi dobara */
