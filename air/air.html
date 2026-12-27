@@ -740,6 +740,16 @@ function aiLearn(msg) {
   const m = /per minute\W+Limit:\s*(\d+)/i.exec(msg || ""); if (!m || +m[1] < 1) return;
   const g = Math.ceil(60000 / +m[1]) + 250; if (g > AI.gap) { AI.gap = g; log(`AI limit: ${m[1]} request/minute — ab har ${(g / 1000).toFixed(1)}s me ek`); }
 }
+/* pehle seedha; browser block kare (CORS) to coarena ke liye local proxy */
+let viaProxy = false;
+async function smartFetch(url, opt) {
+  const alt = url.replace(/^https:\/\/coarena\.ai\/api(?=\/)/i, "http://127.0.0.1:31416/coarena");
+  if (alt === url) return fetch(url, opt);
+  if (viaProxy) return fetch(alt, opt);
+  try { return await fetch(url, opt); }
+  catch (e) { if (e.name === "AbortError") throw e; const r = await fetch(alt, opt); viaProxy = true; return r; }
+}
+const modelIds = (j) => (j.data || j.models || j.result || (Array.isArray(j) ? j : [])).map((m) => typeof m === "string" ? m : m.id || m.name).filter(Boolean);
 async function aiHttp(c, key, path, body) {
   while (AI.flight >= AI.maxFlight) await sleep(150);
   AI.flight++;
@@ -749,7 +759,7 @@ async function aiHttp1(c, key, path, body) {
   await aiSlot();
   const ac = new AbortController(), tm = setTimeout(() => ac.abort(), 120000);
   try {
-    const r = await fetch(c.aiBase + path, { method: body ? "POST" : "GET", cache: "no-store", signal: ac.signal, headers: { Authorization: "Bearer " + key, ...(body ? { "Content-Type": "application/json" } : {}) }, body: body ? JSON.stringify(body) : undefined });
+    const r = await smartFetch(c.aiBase + path, { method: body ? "POST" : "GET", cache: "no-store", signal: ac.signal, headers: { Authorization: "Bearer " + key, ...(body ? { "Content-Type": "application/json" } : {}) }, body: body ? JSON.stringify(body) : undefined });
     const raw = await r.text();
     if (!r.ok) throw Object.assign(new Error(`${r.status} ${raw.slice(0, 250)}`), { status: r.status });
     return JSON.parse(raw);
@@ -757,6 +767,8 @@ async function aiHttp1(c, key, path, body) {
 }
 const aiChat = async (c, key, model, content) => (await aiHttp(c, key, "/chat/completions", { model, messages: [{ role: "user", content }], max_tokens: 3000, temperature: 0 })).choices[0].message.content || "";
 function nextKey(bad) { if (AI.ki === bad) { AI.ki++; log(`🔁 key #${bad + 1} khatam/band — agli key`); } if (AI.ki >= AI.keys.length) throw new Exhausted("sab AI key khatam"); }
+/* ye error matlab ye key ab kaam ki nahi */
+const keyGone = (st, msg) => st === 401 || st === 402 && !/free tier|not part of/i.test(msg) || st === 403 && /key|auth|permission|quota|credit|balance|used up|exhaust/i.test(msg) || st === 429 && /insufficient_quota|used up|per\s*day|daily|PerDay|quota|exhaust|limit:\s*0\b/i.test(msg);
 async function aiChoose(c) {
   const sig = c.aiBase + "|" + c.keys.join() + "|" + c.models.join();
   if (sig !== AI.sig) Object.assign(AI, { ki: 0, pool: [], i: 0, keys: c.keys, sig });
@@ -767,8 +779,8 @@ async function aiChoose(c) {
   let ids, mt = 0;
   for (;;) {
     const k = AI.ki;
-    try { ids = (await aiHttp(c, AI.keys[k], "/models")).data.map((m) => m.id); break; }
-    catch (e) { if ([401, 402].includes(e.status)) { log(`key #${k + 1} band: ${e.message.slice(0, 160)}`); nextKey(k); } else if ([403, 429].includes(e.status) && ++mt < 6) await sleep(15000 * mt); else throw new Error("Model list nahi mili: " + e.message); }
+    try { ids = modelIds(await aiHttp(c, AI.keys[k], "/models")); break; }
+    catch (e) { if (keyGone(e.status, e.message) || [403, 429].includes(e.status) && mt >= 5) { log(`key #${k + 1} band: ${e.message.slice(0, 160)}`); nextKey(k); mt = 0; } else if ([403, 429].includes(e.status) && ++mt < 6) await sleep(15000 * mt); else throw new Error("Model list nahi mili: " + e.message); }
   }
   try {                                                         // docs: GET /limits — asli limit padh lo (shape pata nahi, isliye dhyan se)
     const L = await aiHttp(c, AI.keys[AI.ki], "/limits"), found = {};
@@ -792,11 +804,14 @@ async function aiChoose(c) {
     try { if ((await aiChat(c, AI.keys[AI.ki], list[j], [{ type: "text", text: "Image me kaunsa number hai? Sirf number likho." }, aiPart(t)])).includes(num)) AI.pool.push(list[j]); }
     catch (e) {
       last = e.message;
-      if (e.status === 401 || e.status === 403 && /key|auth|permission/i.test(e.message) || e.status === 402 && !/free tier|not part of/i.test(e.message)) { log(`key #${AI.ki + 1} band: ${e.message.slice(0, 160)}`); nextKey(AI.ki); j--; }   // agli key se wahi model
+      if (keyGone(e.status, e.message)) { log(`key #${AI.ki + 1} band: ${e.message.slice(0, 160)}`); nextKey(AI.ki); j--; }   // agli key se wahi model
       else if (e.status === 429) { aiLearn(e.message); await sleep(3000); if (AI.pool.length < 2 && ++rl < 6) j--; }                // limit: ruk kar wahi model; pool pehle se 2+ ho to chhod do
     }
   }
-  if (!AI.pool.length) throw new Exhausted("koi model image nahi padh paya (balance/model check karo) " + last);
+  if (!AI.pool.length) {                                        // is key se ek bhi model nahi chala: agli key se dobara
+    if (AI.ki + 1 >= AI.keys.length) throw new Exhausted("koi model image nahi padh paya (balance/model check karo) " + last);
+    log(`key #${AI.ki + 1} se koi model nahi chala: ${last.slice(0, 120)}`); nextKey(AI.ki); return aiChoose(c);
+  }
   log(`model pool (${AI.pool.length}/${tried} jaanche): ` + AI.pool.join(", "));
 }
 function parseJson(s) { const m = s.match(/\{[\s\S]*\}/)[0], fix = (x) => x.replace(/[\u0000-\u001f]/g, (ch) => ch === "\n" ? "\\n" : ch === "\t" ? " " : ""); const body = m.replace(/(?<!\\)\\(?=(?:frac|dfrac|sqrt|times|theta|tan|text|therefore|triangle|beta|binom|right|rightarrow|neq|nabla|bar|forall)(?![a-z]))/g, "\\\\").replace(/"(?:[^"\\]|\\[\s\S])*"/g, fix); try { return JSON.parse(body); } catch (e) { return JSON.parse(body.replace(/\\(?![\\"n\/])/g, "\\\\")); } }
@@ -844,7 +859,7 @@ async function aiAsk(c, content, need = ["question", "A", "B", "C", "D", "explan
       if (check && !e.status && (e instanceof BadText || e instanceof SyntaxError || e instanceof TypeError && /null|undefined/.test(e.message))) { last = e instanceof BadText ? e.message : "format galat"; log("AI jawab reject: " + last); t++; if (++bad >= 4) break; continue; }
       last = e.message; const st = e.status || 0, msg = e.message;
       /* key tabhi khatam jab AI khud bole: key galat (401/403 key-auth) ya balance khatam (402). "free tier me nahi" = sirf wo model band */
-      if (st === 401 || st === 403 && /key|auth|permission/i.test(msg) || st === 402 && !/free tier|not part of/i.test(msg)) { log(`key #${k + 1} band: ${msg.slice(0, 160)}`); nextKey(k); continue; }
+      if (keyGone(st, msg)) { log(`key #${k + 1} band: ${msg.slice(0, 160)}`); nextKey(k); continue; }
       if (st === 402) { s.dead = "free tier me nahi"; log(`model ${model}: ${msg.slice(0, 100)}`); continue; }
       if (st === 429) {
         /* daily free limit khatam (insufficient_quota) = ye key aaj ke liye khatam. Baaki 429 = bahut tez: poore account ko thoda rok kar wahi dobara */
@@ -1194,6 +1209,29 @@ async function updateSet(c0, edit, name, drafts) {
 
 /* ---- automation ke liye (run_air.mjs) ---- */
 /* text/image bina AI (haath jaisa), AI sirf explanation. cache = {"n":{ex}} — jo ban gaye wo dobara nahi */
+async function aiAnswer(c, d) {
+  await aiChoose(c);
+  const letters = d.r.letters || "ABCD";
+  const content = [{ type: "text", text: `Ye ek MCQ hai. Answer key me iska jawab nahi hai. Dhyan se khud hal karo aur sahi option batao.
+SIRF ye JSON do: {"hal":"2-3 line me","answer":"${[...letters].join(" ya ")}"}` }];
+  const add = (label, text, image) => { content.push({ type: "text", text: label + ": " + (text || "") }); if (image) content.push(typeof image === "string" ? { type: "image_url", image_url: { url: image } } : aiPart(image)); };
+  if (d.passage) add("PASSAGE", d.passage);
+  add("QUESTION", d.q, d.qImage);
+  for (const L of letters) add("OPTION " + L, d.opt[L], d.pic[L]);
+  const votes = {};
+  for (let t = 1; t <= letters.length + 1; t++) {              // jab tak do baar ek hi jawab na aaye (4 option: 5 baar me pakka)
+    const x = await aiAsk(c, content, ["answer"], (r) => {
+      const m = /^\W*(?:option\s*)?([A-E1-5])(?![a-z0-9])/i.exec(r.answer);
+      const a = m && (/\d/.test(m[1]) ? letters[m[1] - 1] : m[1].toUpperCase());
+      if (!a || !letters.includes(a)) throw new BadText("answer option me se nahi aaya");
+      return a;
+    });
+    votes[x] = (votes[x] || 0) + 1;
+    if (votes[x] === 2) return { ans: x, votes: `2/${t}` };
+  }
+  throw new Error("AI ek jawab par nahi tika");
+}
+
 async function autoSolve(c, drafts, cache, deadline, save) {
   await aiChoose(c);
   for (const d of drafts) if (d.r.bonus) cache[d.n] = { ex: "" };
@@ -1227,6 +1265,22 @@ window.AIR = {
     try {
       const res = await extractPdf(Uint8Array.from(atob(pdf), (x) => x.charCodeAt(0)));
       const m = res.meta || {}, secs = m.sections || [];
+      /* answer key me jawab na ho to AI khud hal kare (cache me yaad rehta hai) */
+      const noKey = res.filter((r) => !r.ans), aiFilled = [];
+      if (noKey.length) {
+        const c0 = cfg();
+        if (!c0.keys.length) throw new Error("Answer key me jawab nahi: Q." + noKey.map((r) => r.n).join(", ") + " — AI key bharo");
+        const apath = `air/cache/${id}.ans.json`, had = (await ghText(c0, apath)).text, saved = had ? JSON.parse(had) : {};
+        for (const r of noKey) {
+          if (!saved[r.n]) {
+            log(`Q.${r.n}: key me jawab nahi — AI se hal kar rahe hain`);
+            saved[r.n] = await aiAnswer(c0, draftFromPdf(r));
+            if (!dry) await ghPut(c0, apath, b64Text(JSON.stringify(saved)), "AI answer " + id);
+          }
+          r.ans = saved[r.n].ans; aiFilled.push(`${r.n}=${r.ans}`);
+        }
+        log("⚠ AI ne jawab bhare, ek baar jaanch lo: Q." + aiFilled.join(", "));
+      }
       checkPaper(res, +pattern.questions || wantCount(m) || 100);   // pdf_list.json ka pattern, warna PDF se
       applyMeta(m);
       /* time / marks / negative: pdf_list.json me likha ho to wahi pakka */
@@ -1241,13 +1295,13 @@ window.AIR = {
       const cpath = `air/cache/${id}.sol.json`, raw = (await ghText(c, cpath)).text, cache = raw ? JSON.parse(raw) : {};
       if (raw) log(`pehle ke ${Object.keys(cache).length} solution mil gaye`);
       const save = async () => { if (!dry && Object.keys(cache).length) await ghPut(c, cpath, b64Text(JSON.stringify(cache)), "solution cache " + id); };
-      const miss = await autoSolve(c, drafts, cache, deadline, save);
+      const miss = c.keys.length ? await autoSolve(c, drafts, cache, deadline, save) : [];
       for (const d of drafts) d.ex = (cache[d.n] || {}).ex || "";
       const imgs = drafts.filter((d) => d.qImage || Object.values(d.pic).some(Boolean)).length;
       const checks = drafts.filter((d) => (cache[d.n] || {}).check).map((d) => d.n);
       log(`${drafts.length} question, image wale ${imgs}`);
       if (checks.length) log("⚠ AI ko answer key par shak, solution nahi lagaya (haath se jaanch lo): Q." + checks.join(", "));
-      const report = `${name}\nImage wale: ${imgs}\nAnswer jaanchne wale: ${checks}\nSolution nahi bana: ${miss}\n`;
+      const report = `${name}\nImage wale: ${imgs}\nAnswer jaanchne wale: ${checks}\nSolution nahi bana: ${miss}\nAI ne bhare answer (jaanch lo): ${aiFilled.join(", ")}\n`;
       const json = JSON.stringify({ Sets: { [c.catName]: { questions: buildQuestions(c, name, drafts).questions } } }, null, 1);
       if (dry) log("DRY_RUN — set save nahi kiya"); else await saveSet(c, name, drafts);
       return { ok: true, report, json };
