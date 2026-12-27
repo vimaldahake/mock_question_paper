@@ -43,7 +43,7 @@ async function openPage(cat) {
   return { ctx, page };
 }
 
-/* pdf_list.json: [{categoryName, categoryImage, folder, imageFolder, pdfs:[{name, pdfUrl}]}]  (purani seedhi list = SSC CHSL 2025) */
+/* pdf_list.json: [{categoryName, categoryImage, folder, imageFolder, pattern:{questions,time,marks,negative,sections}, pdfs:[{name, pdfUrl}]}]  (purani seedhi list = SSC CHSL 2025) */
 const slug = (s) => s.replace(/[^A-Za-z0-9]+/g, "_").replace(/^_+|_+$/g, "");
 /* id (cache aur "only" ke liye) naam se */
 const idOf = (name) => { const m = /^SSC CHSL (\d\d)\/(\d\d)\/(\d{4}) Shift -(\d)/.exec(name); return m ? `${m[3]}-${m[2]}-${m[1]}-S${m[4]}` : slug(name); };
@@ -56,8 +56,12 @@ function readList() {
     const folder = c.folder || (exam && "mock/" + exam.toLowerCase()), imageFolder = c.imageFolder || (exam && exam.toUpperCase());
     if (!folder || !imageFolder) throw new Error(`pdf_list.json: "${name}" me folder aur imageFolder likho`);
     const defaultImage = name === "SSC CHSL 2025" ? "https://vimaldahake.github.io/demohscproject1/hsclogo/twentyfive.png" : "";
-    for (const t of c.pdfs || []) if (!t.name || !(t.pdfUrl || t.file)) throw new Error(`pdf_list.json: "${name}" ke kisi paper me name ya pdfUrl nahi hai`);
-    return { ...c, categoryName: name, folder, imageFolder, defaultImage, pdfs: (c.pdfs || []).map((t) => ({ ...t, id: idOf(t.name) })) };
+    for (const t of c.pdfs || []) if (!t.name) throw new Error(`pdf_list.json: "${name}" ke kisi paper me name nahi hai`);
+    for (const k of ["questions", "time", "marks", "negative"]) { const v = (c.pattern || {})[k]; if (v !== undefined && v !== "" && !(Number(v) >= 0)) throw new Error(`pdf_list.json: "${name}" ke pattern me ${k} sirf number likho (jaise 0.33)`); }
+    const ready = (c.pdfs || []).filter((t) => (t.pdfUrl || t.file) && !/DD\/MM/.test(t.name)), empty = (c.pdfs || []).length - ready.length;
+    for (const t of c.pdfs || []) if ((t.pdfUrl || t.file) && /DD\/MM/.test(t.name)) log(`⚠ "${t.name}": naam me DD/MM ki jagah asli tareekh likho — ye paper chhoda`);
+    if (empty) log(`⚠ ${name}: ${empty} paper ka pdfUrl khali hai ya naam adhura hai — chhod diye`);
+    return { ...c, categoryName: name, folder, imageFolder, defaultImage, pdfs: ready.map((t) => ({ ...t, id: idOf(t.name) })) };
   });
 }
 
@@ -66,7 +70,7 @@ let ok = 0, bad = 0, used = 0, halt = false;
 for (const cat of cats) {
   if (halt || (max && used >= max)) break;
   const want = cat.pdfs.filter((t) => !only.length || only.includes(t.id) || only.includes(slug(cat.categoryName)));
-  if (only.length && !want.length) continue;
+  if (!want.length && (only.length || !cat.pdfs.length)) continue;
   let { ctx, page } = await openPage(cat), done;
   try {
     done = new Set(await page.evaluate(() => window.AIR.done()));
@@ -83,7 +87,7 @@ for (const cat of cats) {
     let r;
     try {
       const pdf = (await getPdf(t)).toString("base64");
-      r = await page.evaluate((a) => window.AIR.paper(a), { pdf, name: t.name, id: t.id, dry, deadline: T0 + BUDGET });
+      r = await page.evaluate((a) => window.AIR.paper(a), { pdf, name: t.name, id: t.id, dry, deadline: T0 + BUDGET, pattern: cat.pattern });
     } catch (e) { r = { ok: false, error: e.message }; }
     if (r.ok) {
       ok++; const out = path.join(HERE, "out"); fs.mkdirSync(out, { recursive: true });

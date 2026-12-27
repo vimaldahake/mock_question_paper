@@ -241,6 +241,8 @@ function joinRow(bits, base, size) {
     t = t.replace(/[\u2061-\u2064\s]/g, "");
     const next = row[i + 1], map = up ? SUP : SUB;
     let v;
+    const prev = out[out.length - 1];        // cube root ka chhota 3 aur √ ek hi jagah se shuru hon to √ pehle aa jata hai
+    if (up && prev && /^√/.test(prev.text) && /^[34]$/.test(t) && Math.abs(b.x0 - prev.x0) < size * 0.3) { prev.text = (t === "3" ? "∛" : "∜") + prev.text.slice(1); continue; }
     if (up && next && /^√/.test(next.text) && /^[34]$/.test(t) && next.x0 - x1 < size * 0.5) { next.text = (t === "3" ? "∛" : "∜") + next.text.slice(1); next.x0 = b.x0; continue; }
     if (up && /^[∘°o]$/.test(t)) v = "°";
     else if (up && /^['′’]+$/.test(t)) v = "′".repeat(t.length);
@@ -312,8 +314,32 @@ function shortSection(s) {
 }
 const lineOf = (words, w) => words.filter((v) => Math.abs(v.base - w.base) < 3).sort((a, b) => a.x0 - b.x0).map((v) => v.text).join(" ").replace(/\s+/g, " ").trim();
 const PASSAGE = /^(In the following passage|In the passage|Read the (given |following )?(passage|comprehension)|Comprehension\s*:)/i;
+/* Hindi "निर्देश (प्र. 96-100)": shabd "निर्देश" ki matra padhte waqt kho jati hai, isliye bracket wale hisse se pehchan */
+const HDIR = /^.{0,20}\(\s*प्र\s*\.?\s*(\d+)\s*[-–]\s*(\d+)\s*\)/;
 /* aisa question apne aap me poora hota hai: yahan passage khatam */
 const ALONE = /^(Select the (most appropriate (word to fill in the blank|meaning of the given idiom|option to substitute|(synonym|antonym) of the given)|(wrongly|incorrectly|correctly) spel|option that (can be used|expresses))|Identify the segment|Sentences of a|Parts of)/i;
+
+/* option ke akshar: 5 option wale paper (IBPS) me A-E, baaki sab me A-D */
+const LET = (o) => (o && "E" in o ? "ABCDE" : "ABCD");
+
+/* ---- puzzle / table / passage box (neeli patti wala) jisme question number nahi likhe hote ----
+   Niyam: box ke baad ke question tab tak uske hain jab tak wo box ki baat karte hain.
+   Pehla alag question aate hi group khatam, aage dobara nahi judta. */
+const COMMON = new Set("the a an of to in is are and or following information carefully answer answers question questions given below study read each some which who what how many much with respect based them these that this for not but all from on at as be will one two three four five six seven eight does do than their his her its if only more less also another total find new same different way alike group form belong pair pairs true statements statement necessarily order person persons number numbers other others there between when would should above exactly immediately after before none first second third last left right end ends follow followed treat decide work out use through details detail clue trace appear logically definitely conclusion conclusions correct incorrect certain".split(" "));
+const termsOf = (s) => new Set([...s.matchAll(/(?<![A-Za-z’'])([B-HJ-Z])(?![A-Za-z’'])/g)].map((m) => m[1])
+  .concat((s.match(/[A-Za-z]{3,}/g) || []).filter((w) => !COMMON.has(w.toLowerCase())).map((w) => w.toLowerCase().replace(/s$/, ""))));
+/* IBPS ka pattern: group ke baad wala alag sawal apna data khud laata hai (Statements, bada shabd, lamba number, series);
+   box wala sawal box ke naam/shabd dohrata hai ya "same / given / above" likh kar peeche ishara karta hai */
+const STMT = /Statements?\s*:/;
+const OWNDATA = /letter(-number)?[- ]cluster|number series|place of the question mark|wrong number|\b[Ii]n a certain code language\b|\b[Tt]he word ['’‘]?[A-Z]{3}|\bnumber ['’‘]?\d{5}/;
+const BACKREF = /\bsame (code|arrangement|series|information|family)\b|\b(given|above) (code|arrangement|series|table|information|family|words|numbers)\b|\b[Tt]he arrangement\b/;
+const ownData = (box, q) => OWNDATA.test(q) || (q.match(/\b[A-Z]{4,}\b/g) || []).some((w) => !box.includes(w));
+function sameGroup(box, q) {
+  const a = termsOf(box), shared = [...termsOf(q)].some((t) => a.has(t));
+  if (/conclusions/i.test(box)) return STMT.test(q) || /Conclusions?/.test(q) || (!ownData(box, q) && shared);   // syllogism jaisa nirdesh box
+  if (STMT.test(q) || ownData(box, q)) return false;
+  return BACKREF.test(q) || shared || /\b(arrangement|series|above|table)\b/i.test(q);
+}
 
 /* ek ilaake ka text. null = text me sahi nahi likh sakte (image rakho) */
 const SUP = { 0:"⁰",1:"¹",2:"²",3:"³",4:"⁴",5:"⁵",6:"⁶",7:"⁷",8:"⁸",9:"⁹","+":"⁺","-":"⁻","−":"⁻","(":"⁽",")":"⁾",n:"ⁿ",x:"ˣ" };
@@ -423,13 +449,18 @@ function stack2(a, b) {
 function parseKey(words, more) {                       // more = key ka agla page (bina heading)
   const text = [...words].sort((a, b) => Math.abs(a.base - b.base) < 4 ? a.x0 - b.x0 : a.base - b.base).map((w) => w.text).join(" ");
   const key = {}, body = (more ? text : text.split("Answer Key").slice(1).join(" ")).split("Why is")[0];
-  for (const m of body.matchAll(/(?<![\w\/])(\d{1,3})\s+([A-D])(?![\w])/g)) key[+m[1]] = m[2];
+  for (const m of body.matchAll(/(?<![\w\/])(\d{1,3})\s+([A-E]|Bonus)(?![\w])/g)) key[+m[1]] = m[2];
   return key;
 }
 
+/* "1/3" -> 0.33,  "0.25" -> 0.25 */
+const fraction = (s) => { const [a, b] = String(s).split("/").map(Number); return b ? Math.round(a / b * 100) / 100 : a; };
+/* paper me kitne question hone chahiye: cover aur aakhri section me jo bada ho (SSC GD: cover 80, English + Hindi milakar 100) */
+const wantCount = (m) => Math.max((m.cover && m.cover.total) || 0, ...(m.sections || []).map((s) => s.b));
+
 async function extractPdf(data, progress) {
   const doc = await pdfjsLib.getDocument({ data, isEvalSupported: false }).promise;
-  const pages = [], items = [], dirs = [], secs = [], blocks = []; let key = {}, cover = null;
+  const pages = [], items = [], dirs = [], secs = [], blocks = [], boxes = []; let key = {}, cover = null;
   for (let pi = 0; pi < doc.numPages; pi++) {
     const page = await doc.getPage(pi + 1), P = await readPage(page);
     P.page = page; pages.push(P);
@@ -437,23 +468,36 @@ async function extractPdf(data, progress) {
     /* key agle page par bhi chalti hai (200 question wale paper) */
     if (Object.keys(key).length && !P.words.some((w) => /^Q\d{1,3}\./.test(w.text) && w.x0 < 60)) { const k = parseKey(P.words.filter((w) => w.top > 40 && w.top < P.H - 40), true); if (Object.keys(k).length >= 5) { key = { ...k, ...key }; continue; } }
     const words = P.words.filter((w) => w.top > 45 && w.top < P.H - 45);
-    if (pi === 0) { const m = /(\d+)\s*questions\s*(\d+)\s*marks\s*(\d+)\s*minutes\s*\+\s*([\d.]+)\s*\/\s*[−–-]\s*([\d.]+)/i.exec(P.words.map((w) => w.text).join(" ").replace(/\s+/g, " ")); if (m) cover = { total: +m[1], time: +m[3], marks: +m[4], neg: +m[5] }; }
+    if (pi === 0) { const m = /(\d+)\s*questions\s*(\d+)\s*marks\s*(\d+)\s*minutes\s*\+\s*([\d.]+)\s*\/\s*[−–-]\s*([\d.]+(?:\s*\/\s*[\d.]+)?)/i.exec(P.words.map((w) => w.text).join(" ").replace(/\s+/g, " ")); if (m) cover = { total: +m[1], time: +m[3], marks: +m[4], neg: fraction(m[5]) }; }
     for (const w of words) if (/^Section\b/.test(w.text) && w.size > 10 && w.x0 < 60) {
       const m = /Section\s*\d+\s*:\s*(.+?)\s*\(\s*Q\.?\s*(\d+)\s*[–—-]\s*Q?\.?\s*(\d+)\s*\)/.exec(lineOf(words, w));
       if (m && !secs.some((x) => x.a === +m[2])) secs.push({ name: shortSection(m[1]), a: +m[2], b: +m[3] });
     }
     const qs = words.filter((w) => /^Q\d{1,3}\./.test(w.text) && w.x0 < 60).sort((a, b) => a.top - b.top);
-    const opts = words.filter((w) => /^[ABCD]$/.test(w.text) && w.size < 8.5 && same(w.color, C_MARK));
+    const opts = words.filter((w) => /^[ABCDE]$/.test(w.text) && w.size < 8.5 && same(w.color, C_MARK));
     const stops = words.filter((w) => (/^Section\b/.test(w.text) && w.size > 10 && w.x0 < 60) || /^Directions\b/.test(w.text)).map((w) => w.top - 14);
     const heads = words.filter((w) => w.x0 < 80 && /^(In|Read|Comprehension)/.test(w.text) && PASSAGE.test(lineOf(words, w)) && !words.some((v) => /^Directions\b/.test(v.text) && w.top - v.top >= -3 && w.top - v.top < 60)).filter((w) => {
       const q = qs.filter((v) => v.top < w.top).pop();                    // question ke andar ki line nahi: uske option D ke baad hi
       return !q || opts.some((o) => o.text === "D" && o.top > q.top && o.top < w.top);
     });
     for (const w of heads) { stops.push(w.top - 8); if (!blocks.some((b) => b.pi === pi && Math.abs(b.top - w.top) < 20)) blocks.push({ pi, top: w.top }); }
+    const hdirs = words.filter((w) => w.x0 < 80 && HDIR.test(lineOf(words, w)));
+    for (const w of hdirs) {
+      stops.push(w.top - 14);
+      const m = HDIR.exec(lineOf(words, w));
+      if (!dirs.some((d) => d.pi === pi && d.a === +m[1])) dirs.push({ pi, top: w.top, a: +m[1], b: +m[2] });
+    }
     const rules = P.draws.filter((r) => r.width > 480 && r.height < 2).map((r) => r.top);
     for (const w of words) if (/^Directions\b/.test(w.text) && w.x0 < 80) {
       const m = words.filter((v) => Math.abs(v.base - w.base) < 3).map((v) => v.text).join(" ").match(/Directions\s*\(Qs?\.?\s*(\d+)\s*[-–]\s*(\d+)\)/);
       if (m) dirs.push({ pi, top: w.top, a: +m[1], b: +m[2] });
+    }
+    /* neeli patti wale box. jinko Directions / heading wala tareeka pehle se pakadta hai unhe chhedo mat */
+    for (const d of P.draws.filter((r) => r.width > 1.5 && r.width < 4 && r.height > 20 && r.x0 < 60 && r.top > 40 && same(r.color, C_MARK)).sort((a, b) => a.top - b.top)) {
+      const inside = (t) => t > d.top - 8 && t < d.bottom;
+      const covered = dirs.some((x) => x.pi === pi && inside(x.top)) || blocks.some((x) => x.pi === pi && inside(x.top));
+      boxes.push({ pi, top: d.top, bottom: d.bottom, H: P.H, covered });
+      if (!covered) stops.push(d.top - 8);
     }
     qs.forEach((q, i) => {
       const top = q.top - 5;
@@ -526,10 +570,40 @@ async function extractPdf(data, progress) {
       passages[it.n] = img; ptext[it.n] = text;
     }
   }
+  /* puzzle / table box */
+  const groups = [], merged = [], puzzle = new Set();
+  for (const b of boxes) {                                   // box agle page par bhi chala ho to ek hi maano
+    const a = merged[merged.length - 1], z = a && a.parts[a.parts.length - 1];
+    if (z && b.pi === z.pi + 1 && b.top < 60 && z.bottom > z.H - 60 && !items.some((it) => pos(it.pi, it.top) > pos(z.pi, z.top) && pos(it.pi, it.top) < pos(b.pi, b.top))) a.parts.push(b);
+    else merged.push({ pi: b.pi, top: b.top, covered: b.covered, parts: [b] });
+  }
+  const wordsIn = (pi, y0, y1) => pages[pi].words.filter((w) => w.top > y0 && w.top < y1 && !(/^[A-E]$/.test(w.text) && w.size < 8.5 && same(w.color, C_MARK)))
+    .sort((a, b) => Math.abs(a.base - b.base) < 3 ? a.x0 - b.x0 : a.base - b.base).map((w) => w.text).join(" ");
+  for (const [bi, bl] of merged.entries()) {
+    if (bl.covered) continue;
+    const after = items.filter((it) => pos(it.pi, it.top) > pos(bl.pi, bl.top)).sort((a, b) => a.n - b.n);
+    if (!after.length) continue;
+    const first = after[0], sec = secs.find((x) => first.n >= x.a && first.n <= x.b), next = merged[bi + 1];
+    const crops = [], texts = [];
+    for (const p of bl.parts) {
+      crops.push(cropCanvas(await render(p.pi), 42, p.top - 1, pages[p.pi].W - 30, p.bottom + 1));
+      texts.push(regionText(pages[p.pi], 42, p.top - 1, pages[p.pi].W - 28, p.bottom + 1));
+    }
+    const img = crops.filter(Boolean).reduce((a, c) => stack2(a, c)), text = texts.every((t) => t) ? texts.join("\n") : null;
+    const about = bl.parts.map((p) => wordsIn(p.pi, p.top - 2, p.bottom)).join(" ");
+    let last = null;
+    for (const [i, it] of after.entries()) {
+      if (it.n !== first.n + i || (sec && it.n > sec.b) || (next && pos(it.pi, it.top) > pos(next.pi, next.top))) break;
+      if (i && !sameGroup(about, wordsIn(it.pi, it.top, it.end).replace(/^Q\d{1,3}\./, ""))) break;
+      passages[it.n] = img; ptext[it.n] = text; last = it.n; puzzle.add(it.n);
+    }
+    if (last !== null) groups.push(`${first.n}-${last}`);
+  }
+  const five = items.some((it) => it.o.some((w) => w.text === "E"));
   const res = [];
   for (const it of items) {
     const P = pages[it.pi], W = P.W, src = await render(it.pi), o = it.o;
-    const r = { n: it.n, section: (secs.find((x) => it.n >= x.a && it.n <= x.b) || {}).name || "", ans: key[it.n] || null, nopt: o.length, opt: {}, optfig: [], direction: passages[it.n] || null, figure: null, question: null };
+    const r = { n: it.n, section: (secs.find((x) => it.n >= x.a && it.n <= x.b) || {}).name || "", ans: key[it.n] === "Bonus" ? "A" : key[it.n] || null, bonus: key[it.n] === "Bonus", nopt: o.length, letters: five ? "ABCDE" : "ABCD", puzzle: puzzle.has(it.n), opt: {}, optfig: [], direction: passages[it.n] || null, figure: null, question: null };
     const big = (x0, y0, x1, y1) => P.draws.filter((d) => d.x0 >= x0 - 2 && d.x1 <= x1 + 2 && d.top >= y0 - 2 && d.bottom <= y1 + 2 && !(d.width > 450 && d.height < 3));
     const tall = (l) => l.length > 0 && Math.max(...l.map((d) => d.bottom)) - Math.min(...l.map((d) => d.top)) > 34 && l.some((d) => d.height > 20);
     /* question poora jaisa PDF me hai: dono bhasha hon to dono, ek ho to ek */
@@ -563,7 +637,7 @@ async function extractPdf(data, progress) {
   }
   res.sort((a, b) => a.n - b.n);
   await doc.destroy();
-  res.meta = { cover, sections: secs };
+  res.meta = { cover, sections: secs, ...(groups.length ? { groups } : {}) };
   return res;
 }
 
@@ -640,10 +714,10 @@ async function ghPut(c, p, content64, msg, sha) {
 const pagesUrl = (c, p) => { const [o, n] = c.ghRepo.split("/"); return `https://${o.toLowerCase()}.github.io/${n}/${encPath(p)}`; };
 
 /* ---- AI ---- */
-const PROMPT = (ans, eng) => `Ye ek MCQ ke screenshots hain. Pehle QUESTION, phir options A, B, C, D.
+const PROMPT = (ans, eng, five) => `Ye ek MCQ ke screenshots hain. Pehle QUESTION, phir options A, B, C, D${five ? ", E" : ""}.
 Sahi option (answer key se, pakka): ${ans}
 SIRF ek JSON object do, koi aur text nahi:
-{"question":"...","A":"...","B":"...","C":"...","D":"...","explanation":"..."}
+{"question":"...","A":"...","B":"...","C":"...","D":"...",${five ? '"E":"...",' : ""}"explanation":"..."}
 Niyam:
 - Question ka text jaisa likha hai waisa hi copy karo. Image me English aur Hindi dono hon to DONO do: pehle English, phir \\n, phir Hindi. Sirf ek bhasha ho to wahi ek. Khud se anuvaad bilkul mat karo.
 - Option bhi jaisa likha hai waisa hi do: "English / हिंदी" dono likhe hon to dono, usi tarah.
@@ -804,11 +878,11 @@ async function aiTest(c, say) {
   return out.join("\n") + "\nModel: " + AI.pool.join(", ");
 }
 function transcribe(c, r) {
-  const content = [{ type: "text", text: PROMPT(r.ans, /english/i.test(r.section || sectionOf(c, r.n))) }];
+  const content = [{ type: "text", text: PROMPT(r.ans, /english/i.test(r.section || sectionOf(c, r.n)), r.letters === "ABCDE") }];
   if (r.direction) content.push({ type: "text", text: "PASSAGE (sirf samajhne ke liye, isse question me copy mat karo):" }, aiPart(r.direction));
-  for (const [label, im] of [["QUESTION", r.question], ["OPTION A", r.opt.A], ["OPTION B", r.opt.B], ["OPTION C", r.opt.C], ["OPTION D", r.opt.D]])
+  for (const [label, im] of [["QUESTION", r.question], ...[...(r.letters || "ABCD")].map((L) => ["OPTION " + L, r.opt[L]])])
     content.push({ type: "text", text: label + ":" }, im ? aiPart(im) : { type: "text", text: "(khali)" });
-  return aiAsk(c, content);
+  return aiAsk(c, content, ["question", ...(r.letters || "ABCD"), "explanation"]);
 }
 /* ek card ka solution: card me abhi jo likha / laga hai wahi AI ko jata hai */
 async function solve(c, d, section) {
@@ -817,7 +891,7 @@ async function solve(c, d, section) {
   const hindi = !/english/i.test(section);
   const content = [{ type: "text", text: `Ye ek MCQ hai. Answer key ke hisaab se sahi option ${d.ans} hai.
 SIRF ye JSON do, uske aage-peeche kuch nahi:
-{"answer":"A ya B ya C ya D (jo aapne khud nikala)","explanation":"..."}
+{"answer":"${[...LET(d.opt)].join(" ya ")} (jo aapne khud nikala)","explanation":"..."}
 explanation ke niyam:
 - ${hindi ? "Hindi (Devanagari)" : "Hinglish"} me, 2 se 6 chhoti line, line todne ke liye \\n.
 - Sirf saada text. Koi code, HTML, markdown (**, #, \`\`\`), LaTeX, $ ya backslash nahi.
@@ -827,9 +901,9 @@ explanation ke niyam:
   const add = (label, text, image) => { content.push({ type: "text", text: label + ": " + (text || "") }); if (image) content.push(part(image)); };
   if (d.passage) add("PASSAGE", d.passage);
   add("QUESTION", d.q, d.qImage);
-  for (const L of "ABCD") add("OPTION " + L, d.opt[L], d.pic[L]);
+  for (const L of LET(d.opt)) add("OPTION " + L, d.opt[L], d.pic[L]);
   const x = await aiAsk(c, content, ["answer", "explanation"], (r) => {
-    const mine = (/^\W*(?:option\s*)?([ABCD])(?![a-z])/i.exec(r.answer) || [])[1];
+    const mine = (/^\W*(?:option\s*)?([ABCDE])(?![a-z])/i.exec(r.answer) || [])[1];
     const text = cleanEx(r.explanation.replace(/^\s*CHECK:\s*/, ""), hindi);
     /* AI ka apna answer key se alag ho to card par chetavni */
     return mine && mine.toUpperCase() !== d.ans || /^\s*CHECK:/.test(r.explanation) ? "CHECK: " + text : text;
@@ -850,7 +924,7 @@ function onlyOneKind(d) {
   const r = d.r, pics = Object.values(d.pic).some(Boolean);
   if (!d.qImage && !pics) return d;
   if (r.question) { d.q = ""; d.qImage = d.qImage && d.qImage !== r.figure ? d.qImage : r.question; }      // cloze me question hota hi nahi, wahan likha hua rehta hai
-  for (const L of "ABCD") if (r.opt[L]) { d.opt[L] = ""; d.pic[L] = r.opt[L]; }
+  for (const L of LET(d.opt)) if (r.opt[L]) { d.opt[L] = ""; d.pic[L] = r.opt[L]; }
   return d;
 }
 function safeEx(raw) {                                   // kharab ho to khali: "AI solution" se dobara ban sakta hai
@@ -858,15 +932,15 @@ function safeEx(raw) {                                   // kharab ho to khali: 
   try { return (/^CHECK:/.test(t) ? "CHECK: " : "") + cleanEx(t.replace(/^CHECK:\s*/, ""), false); } catch (e) { log("solution hataya: " + e.message); return ""; }
 }
 function draftOf(r, ai, passage) {                      // AI ke jawab se editable question
-  const opt = {}; for (const L of "ABCD") opt[L] = String(ai[L] || "").trim();
-  let q = clean(ai.question || ""), qImage = null, ex = safeEx(ai.explanation);
+  const letters = r.letters || "ABCD", opt = {}; for (const L of letters) opt[L] = String(ai[L] || "").trim();
+  let q = clean(ai.question || ""), qImage = null, ex = r.bonus ? "" : safeEx(ai.explanation);
   if (!r.question) q = `Select the most appropriate option to fill in blank number ${r.n}.`;
   else if (r.figure) { qImage = r.figure; if (q.includes("__IMAGE__")) { qImage = r.question; q = ""; } }
   else if (!q || q.includes("__IMAGE__")) { qImage = r.question; q = ""; }
-  const optImg = r.optfig.length > 0 || Object.values(opt).some((v) => !v || v.includes("__IMAGE__")) || new Set(Object.values(opt)).size < 4;
+  const optImg = r.optfig.length > 0 || Object.values(opt).some((v) => !v || v.includes("__IMAGE__")) || new Set(Object.values(opt)).size < letters.length;
   const check = ex.startsWith("CHECK:"), pic = {};
-  for (const L of "ABCD") { pic[L] = optImg ? r.opt[L] : null; if (optImg) opt[L] = ""; }
-  return onlyOneKind({ n: r.n, r, q, qImage, opt, pic, ans: r.ans, ex: check ? "" : ex, exImage: null, check, passage: passage || "", section: r.section || "", exmShift: "" });
+  for (const L of letters) { pic[L] = optImg ? r.opt[L] : null; if (optImg) opt[L] = ""; }
+  return onlyOneKind({ n: r.n, r, q, qImage, opt, pic, ans: r.ans, ex: check ? "" : ex, exImage: null, check, passage: passage || "", noHead: !!r.puzzle, section: r.section || "", exmShift: "" });
 }
 /* PDF ki chhoti galtiyan: toote quote, khali chinh, galat list number — text pehle saaf karo */
 function fixQuotes(s) {
@@ -882,7 +956,7 @@ function splitParts(q) {
 const BAD_SYM = /'\s+'\s+'|′\s*'|\^\(\s*[∗*]\s*\)/;                  // chinh PDF text me aaye hi nahi: text par bharosa nahi
 function fixList(q, opts) {
   const nums = opts.map((o) => String(o).match(/\d+/g)).filter(Boolean);
-  if (nums.length !== 4 || !opts.every((o) => /^[\d,\s]+$/.test(o))) return q;
+  if (nums.length !== opts.length || !opts.every((o) => /^[\d,\s]+$/.test(o))) return q;
   const mx = Math.max(...nums.flat().map(Number));
   return q.replace(/(?:^|\n)(\d{1,2})\. [^\n]*(?:\n\d{1,2}\. [^\n]*)+/g, (blk) => {          // lagatar numbered lines
     const lines = blk.replace(/^\n/, "").split("\n"), ns = lines.map((l) => +/^(\d+)\./.exec(l)[1]);
@@ -892,19 +966,19 @@ function fixList(q, opts) {
 }
 /* bina AI: PDF ka apna text; jo text me nahi ban sakta wo image */
 function draftFromPdf(r) {
-  const t = r.text, vals = [..."ABCD"].map((L) => (t.opt[L] || "").trim());
-  const optImg = r.optfig.length > 0 || vals.some((v) => !v) || new Set(vals).size < 4;
+  const t = r.text, letters = r.letters || "ABCD", vals = [...letters].map((L) => (t.opt[L] || "").trim());
+  const optImg = r.optfig.length > 0 || vals.some((v) => !v) || new Set(vals).size < letters.length;
   const opt = {}, pic = {};
-  [..."ABCD"].forEach((L, i) => { opt[L] = optImg ? "" : vals[i]; pic[L] = optImg ? r.opt[L] || null : null; });
+  [...letters].forEach((L, i) => { opt[L] = optImg ? "" : vals[i]; pic[L] = optImg ? r.opt[L] || null : null; });
   let q = "", qImage = null;
   if (!r.question) q = `Select the most appropriate option to fill in blank number ${r.n}.`;
   else if (t.question) { q = clean(t.question); qImage = r.figure; }
   else qImage = r.question;
   if (q) { q = splitParts(fixList(fixQuotes(q), vals)); if (BAD_SYM.test(q) && r.question) { q = ""; qImage = r.question; } }
-  if (!optImg) for (const L of "ABCD") opt[L] = fixQuotes(opt[L]);
+  if (!optImg) for (const L of letters) opt[L] = fixQuotes(opt[L]);
   const passage = r.direction && t.direction ? t.direction : "";
   if (r.direction && !passage) qImage = qImage ? stack2(r.direction, qImage) : r.direction;
-  return onlyOneKind({ n: r.n, r, q, qImage, opt, pic, ans: r.ans || "", ex: "", exImage: null, check: !r.ans, passage, section: r.section || "", exmShift: "" });
+  return onlyOneKind({ n: r.n, r, q, qImage, opt, pic, ans: r.ans || "", ex: "", exImage: null, check: !r.ans, passage, noHead: !!r.puzzle, section: r.section || "", exmShift: "" });
 }
 const ALPHA = "-0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ_abcdefghijklmnopqrstuvwxyz";
 function pushId(t) { let s = ""; for (let i = 0; i < 8; i++) { s = ALPHA[t % 64] + s; t = Math.floor(t / 64); } let r = ""; for (let i = 0; i < 12; i++) r += ALPHA[Math.floor(Math.random() * 64)]; return "-" + s.slice(1) + r; }
@@ -924,8 +998,8 @@ function buildQuestions(c, name, drafts, tag = "") {    // -> {questions, upload
   const known = secOf.every((x) => RANK(x) < 9), items = (known ? ord : drafts.map((d, i) => i)).map((i) => [drafts[i], secOf[i]]);
   items.forEach(([d, sec], i) => {
     const n = i + 1, o = { answerEx: "", answerExImage: "", direQuestion: "", exmShift: d.exmShift || "" };
-    const passage = (d.passage || "").replace(/^\s*Directions\s*\([^)]*\)\s*:?\s*/, "").trim();
-    for (const L of "ABCD") {
+    const passage = (d.passage || "").replace(/^\s*(?:Directions|निर्देश)\s*\([^)]*\)\s*:?\s*/, "").trim();
+    for (const L of LET(d.opt)) {
       o["option" + L] = L + ") " + (d.opt[L] || "").trim();
       o["option" + L + "Image"] = up(d.pic[L], `Q${n}/Q${n}_option_${L.toLowerCase()}`);
     }
@@ -936,8 +1010,9 @@ function buildQuestions(c, name, drafts, tag = "") {    // -> {questions, upload
     /* khule hue purane set me Q number wahi rahe jo pehle tha */
     const no = n, text = d.q.trim().replace(/^((?:<[bu]>\s*)*)Q\s*\.?\s*\d+\s*/i, `$1Q.${n} `), numbered = /^(?:<[bu]>\s*)*Q\.\d+/i.test(text);       // "Q.n" pehle se likha ho to dobara nahi
     const ask = text ? (numbered ? text : `Q.${no} ${text}`) : "";
-    o.question = passage ? `<b>Comprehension:</b>\n${passage}\n\n<b>SubQuestion No : ${no}</b>\n\n` + (numbered ? ask : `<b>${ask || "Q." + no}</b>`) : ask;
-    for (const k of ["question", "answerEx", "optionA", "optionB", "optionC", "optionD"]) o[k] = o[k].replace(/\r?\n/g, "\r\n");      // app ke sets jaisi line
+    /* puzzle / table box par PDF me koi heading nahi hoti, isliye app me bhi nahi */
+    o.question = passage ? `${d.noHead ? "" : "<b>Comprehension:</b>\n"}${passage}\n\n<b>SubQuestion No : ${no}</b>\n\n` + (numbered ? ask : `<b>${ask || "Q." + no}</b>`) : ask;
+    for (const k of ["question", "answerEx", ...[...LET(d.opt)].map((L) => "option" + L)]) o[k] = o[k].replace(/\r?\n/g, "\r\n");      // app ke sets jaisi line
     o.correctAnsw = o["option" + d.ans];
     o.questionImage = up(d.qImage, `Q${n}/Q${n}_question`);
     o.section = sec;
@@ -951,16 +1026,17 @@ function draftsFromJson(text) {
   const cat = j.Sets && Object.keys(j.Sets)[0], qs = cat ? j.Sets[cat].questions : j.questions;
   if (!qs) throw new Error('Is file me "Sets" → "questions" nahi mila (ye set JSON nahi hai)');
   const num = (q) => { const m = /(?:^\s*(?:<b>)?|<b>)Q\s*\.?\s*(\d+)/.exec(q.question || ""); return m ? +m[1] : 0; };
-  const COMP = /^\s*<b>Comprehension:?<\/b>\s*([\s\S]*?)\s*(?:<b>SubQuestion[^<]*<\/b>\s*)?<b>\s*Q\s*\.?\s*\d+(?:<\/b>)?\s*([\s\S]*?)(?:<\/b>)?\s*$/;
+  const COMP = /^\s*(?:<b>Comprehension:?<\/b>\s*|(?=[\s\S]*<b>SubQuestion))([\s\S]*?)\s*(?:<b>SubQuestion[^<]*<\/b>\s*)?<b>\s*Q\s*\.?\s*\d+(?:<\/b>)?\s*([\s\S]*?)(?:<\/b>)?\s*$/;
   const list = Object.values(qs); if (list.every(num) && new Set(list.map(num)).size === list.length) list.sort((a, b) => num(a) - num(b));
   const strip = (v, L) => String(v || "").replace(new RegExp("^\\s*" + L + "\\)\\s?"), "");
   const keyOf = new Map(Object.entries(qs).map(([k, v]) => [v, k]));
   const drafts = list.map((q, i) => {
-    const opt = {}, pic = {};
-    for (const L of "ABCD") { opt[L] = strip(q["option" + L], L); pic[L] = q["option" + L + "Image"] || null; }
-    const m = /^\s*([ABCD])\)/.exec(q.correctAnsw || ""), ans = m ? m[1] : [..."ABCD"].find((L) => opt[L] === q.correctAnsw) || "";
+    const opt = {}, pic = {}, letters = "optionE" in q ? "ABCDE" : "ABCD";
+    for (const L of letters) { opt[L] = strip(q["option" + L], L); pic[L] = q["option" + L + "Image"] || null; }
+    const m = /^\s*([ABCDE])\)/.exec(q.correctAnsw || ""), ans = m ? m[1] : [...letters].find((L) => opt[L] === q.correctAnsw) || "";
+    const noHead = !/^\s*<b>Comprehension/.test(q.question || "") && /<b>SubQuestion[^<]*<\/b>/.test(q.question || "");
     const comp = COMP.exec(q.question || "");
-    return { n: i + 1, r: {}, q: comp ? comp[2].trim() : clean(q.question || ""), qImage: q.questionImage || null, opt, pic, ans, ex: q.answerEx === q.correctAnsw ? "" : q.answerEx || "", exImage: q.answerExImage || null, passage: comp ? comp[1] : q.direQuestion || "", section: q.section || "", exmShift: q.exmShift || "", check: !ans, orig: q, origKey: keyOf.get(q) };
+    return { n: i + 1, r: {}, q: comp ? comp[2].trim() : clean(q.question || ""), qImage: q.questionImage || null, opt, pic, ans, ex: q.answerEx === q.correctAnsw ? "" : q.answerEx || "", exImage: q.answerExImage || null, passage: comp ? comp[1] : q.direQuestion || "", noHead, section: q.section || "", exmShift: q.exmShift || "", check: !ans, orig: q, origKey: keyOf.get(q) };
   });
   return { cat, drafts };
 }
@@ -1003,7 +1079,7 @@ async function saveSet(c, name, drafts) {
   throw new Error("index.json save nahi hua");
 }
 function checkPaper(res, want = 100) {
-  if (res.length !== want || res.some((r, i) => r.n !== i + 1 || r.nopt !== 4 || !r.ans || !["A", "B", "C", "D"].every((L) => r.opt[L])))
+  if (res.length !== want || res.some((r, i) => r.n !== i + 1 || r.nopt !== r.letters.length || !r.ans || ![...r.letters].every((L) => r.opt[L])))
     throw new Error(`PDF me ${want} poore question/answer nahi mile (${res.length})`);
 }
 /* AI se saare question. cache = {"1":{...},"_fail":{}} — jo ho chuke wo dobara nahi. deadline = ms (Date.now) */
@@ -1075,7 +1151,7 @@ const saveSetFields = (c, cat, sk, v) => updateIndex(c, "index: " + v.setName + 
   for (const f of Object.keys(v)) { C[f] = C[f] || {}; C[f][sk] = v[f]; }
 });
 /* draft badla ya nahi — bina badle question file me jaise the waise hi rahenge */
-const sig = (d) => JSON.stringify([d.q, d.opt, d.ans, d.ex, d.passage, d.section, ...[d.qImage, d.exImage, ..."ABCD"].map((x) => { const v = x && x.length === 1 ? d.pic[x] : x; return !v ? "" : typeof v === "string" ? v : "nayi"; })]);
+const sig = (d) => JSON.stringify([d.q, d.opt, d.ans, d.ex, d.passage, d.section, ...[d.qImage, d.exImage, ...LET(d.opt)].map((x) => { const v = x && x.length === 1 ? d.pic[x] : x; return !v ? "" : typeof v === "string" ? v : "nayi"; })]);
 async function openSet(c, cat, s) {
   const file = setFile(c, cat, s.setNumber), { text, sha } = await ghText(c, file);
   if (text === null) throw new Error(file + " nahi mili");
@@ -1120,6 +1196,7 @@ async function updateSet(c0, edit, name, drafts) {
 /* text/image bina AI (haath jaisa), AI sirf explanation. cache = {"n":{ex}} — jo ban gaye wo dobara nahi */
 async function autoSolve(c, drafts, cache, deadline, save) {
   await aiChoose(c);
+  for (const d of drafts) if (d.r.bonus) cache[d.n] = { ex: "" };
   const todo = drafts.filter((d) => d.ans && !cache[d.n]);
   let next = 0, stop = null, row = 0, fresh = 0, saving = Promise.resolve(), last = "";
   const worker = async () => {
@@ -1146,13 +1223,21 @@ async function autoSolve(c, drafts, cache, deadline, save) {
   return miss;
 }
 window.AIR = {
-  async paper({ pdf, name, id, dry, deadline }) {
+  async paper({ pdf, name, id, dry, deadline, pattern = {} }) {
     try {
       const res = await extractPdf(Uint8Array.from(atob(pdf), (x) => x.charCodeAt(0)));
       const m = res.meta || {}, secs = m.sections || [];
-      checkPaper(res, (m.cover && m.cover.total) || (secs.length && secs[secs.length - 1].b) || 100);   // CHSL 100, CPO 200
+      checkPaper(res, +pattern.questions || wantCount(m) || 100);   // pdf_list.json ka pattern, warna PDF se
       applyMeta(m);
+      /* time / marks / negative: pdf_list.json me likha ho to wahi pakka */
+      for (const [f, k] of [["setTime", "time"], ["setMarks", "marks"], ["setNeg", "negative"]]) if (pattern[k] !== undefined && pattern[k] !== "") $(f).value = pattern[k];
+      /* section PDF ki heading se; heading na mile tabhi pdf_list.json wale */
+      if (!secs.length && pattern.sections) $("sections").value = pattern.sections;
+      log(`pattern: ${res.length} question, ${$("setTime").value} minute, +${$("setMarks").value} / −${$("setNeg").value} · ${$("sections").value}`);
       const c = cfg(), drafts = res.map(draftFromPdf);
+      if (m.groups) log("puzzle/table wale question (jaanch lo): " + m.groups.join(", "));
+      const odd = (m.groups || []).filter((g) => { const [a, z] = g.split("-").map(Number); return z - a < 2 || z - a > 4; });   // IBPS me group aam taur par 3-5 ka hota hai
+      if (odd.length) log("⚠ SHAK: in group ki ginti ajeeb hai, PDF se mila lo: " + odd.join(", "));
       const cpath = `air/cache/${id}.sol.json`, raw = (await ghText(c, cpath)).text, cache = raw ? JSON.parse(raw) : {};
       if (raw) log(`pehle ke ${Object.keys(cache).length} solution mil gaye`);
       const save = async () => { if (!dry && Object.keys(cache).length) await ghPut(c, cpath, b64Text(JSON.stringify(cache)), "solution cache " + id); };
@@ -1223,7 +1308,7 @@ function applyMeta(meta) {
   }
   return notes.join(" · ");
 }
-const guessName = (f) => { const m = /(\d{1,2})-([a-z]{3})[a-z]*-(\d{4})-shift-(\d)/i.exec(f) || null; if (m) { const mon = "janfebmaraprmayjunjulaugsepoctnovdec".indexOf(m[2].toLowerCase()) / 3 + 1; return `SSC ${examOf(f) || "CHSL"} ${m[1].padStart(2, "0")}/${String(mon).padStart(2, "0")}/${m[3]} Shift -${m[4]} Hindi`; } const k = /(\d{4})-(\d\d)-(\d\d)-S(\d)/i.exec(f); return k ? `SSC CHSL ${k[3]}/${k[2]}/${k[1]} Shift -${k[4]} Hindi` : ""; };
+const guessName = (f) => { const m = /(\d{1,2})-([a-z]{3})[a-z]*-(\d{4})-shift-(\d)/i.exec(f) || null; if (m) { const mon = "janfebmaraprmayjunjulaugsepoctnovdec".indexOf(m[2].toLowerCase()) / 3 + 1; return `${/ibps/i.test(f) ? "IBPS RRB Clerk" : /ntpc/i.test(f) ? "RRB NTPC " + (/ntpc[-_ ]ug/i.test(f) ? "UG" : "Graduate") : "SSC " + (examOf(f) || "CHSL")} ${m[1].padStart(2, "0")}/${String(mon).padStart(2, "0")}/${m[3]} Shift -${m[4]} Hindi`; } const k = /(\d{4})-(\d\d)-(\d\d)-S(\d)/i.exec(f); return k ? `SSC CHSL ${k[3]}/${k[2]}/${k[1]} Shift -${k[4]} Hindi` : ""; };
 function el(tag, props, ...kids) { const e = Object.assign(document.createElement(tag), props || {}); e.append(...kids.filter(Boolean)); return e; }
 const img = (c) => typeof c === "string" ? el("img", { src: c }) : el("img", { src: c.toDataURL(), style: `width:${Math.round(c.width / 2)}px` });
 function readImage(file) {
@@ -1280,7 +1365,7 @@ function cardAi(d, fn) {
 /* jin cards me solution nahi hai un sab ka */
 async function solveAll() {
   const list = DRAFTS, c = cfg(), all = list.length;
-  const has = (d) => !!(d.ex.trim() || d.exImage), count = () => list.filter(has).length;
+  const has = (d) => !!(d.ex.trim() || d.exImage || d.r.bonus), count = () => list.filter(has).length;
   const todo = list.filter((d) => !has(d) && d.ans), noAns = list.filter((d) => !has(d) && !d.ans).length;
   const done = (m) => { aiShow(m, count(), all); status(m); };
   if (!todo.length) return done(noAns ? `⚠ ${noAns} question me sahi answer nahi chuna` : "✅ Sab card me solution pehle se hai");
@@ -1325,12 +1410,12 @@ function showDrafts() {
       const label = (t) => el("label", { textContent: t });
       const field = (title, ...kids) => el("div", {}, label(title), ...kids);
       const sec = el("span", { textContent: d.section || sectionOf(c, i + 1) });
-      const sel = el("select", { className: "ans", onchange() { d.ans = this.value; } }, ...["", "A", "B", "C", "D"].map((k) => el("option", { value: k, textContent: k ? k.toLowerCase() : "?" })));
+      const sel = el("select", { className: "ans", onchange() { d.ans = this.value; } }, ...["", ...LET(d.opt)].map((k) => el("option", { value: k, textContent: k ? k.toLowerCase() : "?" })));
       sel.value = d.ans;
       box.append(el("div", { className: "qhead" }, `Q.${i + 1} • `, sec, " • sahi: ", sel, badge, d.check && el("span", { textContent: "⚠ answer jaanch lo" })));
       if (d.passage || d.r.direction) box.append(field("Comprehension passage (app me question ke upar)", area(d.passage, (v) => { d.passage = v; }, 4)));
       box.append(field("Question", area(d.q, (v) => { d.q = v; }, 3), d.qImage && img(d.qImage)));
-      box.append(el("div", { className: "grid" }, ...[..."ABCD"].map((k) => field("Option " + k, area(d.opt[k], (v) => { d.opt[k] = v; }, 2), d.pic[k] && img(d.pic[k])))));
+      box.append(el("div", { className: "grid" }, ...[...LET(d.opt)].map((k) => field("Option " + k, area(d.opt[k], (v) => { d.opt[k] = v; }, 2), d.pic[k] && img(d.pic[k])))));
       box.append(field("Solution / explanation (text)", area(d.ex, (v) => { d.ex = v; rememberSolution(d); }, 3), d.exImage && img(d.exImage)));
 
       const btn = (text, onclick) => el("button", { type: "button", textContent: text, onclick });
@@ -1343,7 +1428,7 @@ function showDrafts() {
         field("Section (khali = settings wala: " + sectionOf(c, i + 1) + ")", el("input", { value: d.section, oninput() { d.section = this.value.trim(); sec.textContent = d.section || sectionOf(c, i + 1); } })),
         !(d.passage || d.r.direction) && field("Passage / Direction", area(d.passage, (v) => { d.passage = v; }, 2)),
         edit("Question ki image", () => d.qImage, (v) => { d.qImage = v; }, d.r.figure || d.r.question),
-        ...[..."ABCD"].map((k) => edit(`Option ${k} ki image`, () => d.pic[k], (v) => { d.pic[k] = v; }, d.r.opt && d.r.opt[k])),
+        ...[...LET(d.opt)].map((k) => edit(`Option ${k} ki image`, () => d.pic[k], (v) => { d.pic[k] = v; }, d.r.opt && d.r.opt[k])),
         edit("Explanation ki image", () => d.exImage, (v) => { d.exImage = v; }, null),
         d.r.direction && field("PDF wala asli passage", img(d.r.direction)),
         d.r.question && field("PDF wala asli question", img(d.r.question)),
@@ -1354,7 +1439,7 @@ function showDrafts() {
 }
 function readyDrafts() {
   const list = (test) => DRAFTS.map((d, i) => (!(EDIT && d.orig && d.snap === sig(d)) && test(d) ? i + 1 : 0)).filter(Boolean).join(", ");
-  let bad = list((d) => (!d.q.trim() && !d.qImage) || [..."ABCD"].some((k) => !d.opt[k].trim() && !d.pic[k]));
+  let bad = list((d) => (!d.q.trim() && !d.qImage) || [...LET(d.opt)].some((k) => !d.opt[k].trim() && !d.pic[k]));
   if (bad) throw new Error("In question me kuch khali hai: Q." + bad);
   bad = list((d) => !d.ans); if (bad) throw new Error("Sahi answer nahi chuna: Q." + bad);
   const name = $("setName").value.trim(); if (!name) throw new Error("Set ka naam likho");
@@ -1460,7 +1545,7 @@ function fillProfiles(selected) {
   s.append(el("option", { value: "", textContent: "— chuno —" }), ...Object.keys(profiles()).map((n) => el("option", { value: n, textContent: n })));
   s.value = selected || "";
 }
-function usable() { const bad = RES.filter((r) => !r.ans || !["A", "B", "C", "D"].every((k) => r.opt[k])); if (bad.length) throw new Error("In question me option/answer nahi mila: Q." + bad.map((r) => r.n).join(", ")); }
+function usable() { const bad = RES.filter((r) => !r.ans || ![...r.letters].every((k) => r.opt[k])); if (bad.length) throw new Error("In question me option/answer nahi mila: Q." + bad.map((r) => r.n).join(", ")); }
 /* jo text me likha ja sakta hai wo text, figure/namumkin hissa image */
 async function makeText() {
   usable(); status("AI se text ban raha hai…"); aiShow("AI se jud raha hai…");
@@ -1483,8 +1568,8 @@ function initUI() {
     if (!res.length) throw new Error("Koi question nahi mila — ye AirGurukul format ki PDF nahi lagti");
     RES = res; DRAFTS = res.map(draftFromPdf); CACHE = memory("text"); const back = recallSolutions(); showDrafts();
     if (back) aiShow(`${back} solution pichhli baar ke wapas aa gaye`, back, DRAFTS.length);
-    const want = res.meta.cover ? res.meta.cover.total : total(cfg()), noAns = res.filter((r) => !r.ans).map((r) => r.n), withImg = DRAFTS.filter((d) => d.qImage || Object.values(d.pic).some(Boolean)).length;
-    status((res.length === want ? "✅ " : `⚠ (PDF ke hisaab se ${want} hone chahiye) `) + `${res.length} question: ${res.length - withImg} poore text me, ${withImg} me image. Jaanch kar neeche 'GitHub par save' dabao.` + (from ? `\nPDF se bhara — ${from}` : "") + (noAns.length ? `\n⚠ Sahi answer nahi mila: Q.${noAns.join(", ")}` : "") + (examOf(f.name) && examOf($("catName").value) && examOf(f.name) !== examOf($("catName").value) ? `\n⚠ PDF ${examOf(f.name)} ki hai par category "${$("catName").value}" hai — section 2 me category aur image folder badlo.` : ""));
+    const want = wantCount(res.meta) || total(cfg()), noAns = res.filter((r) => !r.ans).map((r) => r.n), withImg = DRAFTS.filter((d) => d.qImage || Object.values(d.pic).some(Boolean)).length;
+    status((res.length === want ? "✅ " : `⚠ (PDF ke hisaab se ${want} hone chahiye) `) + `${res.length} question: ${res.length - withImg} poore text me, ${withImg} me image. Jaanch kar neeche 'GitHub par save' dabao.` + (from ? `\nPDF se bhara — ${from}` : "") + (res.meta.groups ? `\nPuzzle/table wale question (jaanch lo): ${res.meta.groups.join(", ")}` : "") + (noAns.length ? `\n⚠ Sahi answer nahi mila: Q.${noAns.join(", ")}` : "") + (examOf(f.name) && examOf($("catName").value) && examOf(f.name) !== examOf($("catName").value) ? `\n⚠ PDF ${examOf(f.name)} ki hai par category "${$("catName").value}" hai — section 2 me category aur image folder badlo.` : ""));
   });
   $("btnSolAll").onclick = () => { const n = DRAFTS.filter((d) => !d.ex.trim() && !d.exImage && d.ans).length; if (!n || confirm(`${n} question ka AI solution banaun? AI balance lagega.`)) job(solveAll); };
   $("btnAiTest").onclick = () => job(async () => { try { aiShow(await aiTest(cfg(), (m) => aiShow(m))); } catch (e) { aiShow("❌ " + e.message); } });
@@ -1512,7 +1597,7 @@ function initUI() {
     const name = readyDrafts(), c = cfg();
     /* nayi images file ke andar hi rehti hain (sirf backup/dekhne ke liye) */
     const data = (v) => (v && typeof v !== "string" ? v.toDataURL("image/png") : v);
-    const keep = DRAFTS.map((d) => ({ ...d, qImage: data(d.qImage), exImage: data(d.exImage), pic: Object.fromEntries([..."ABCD"].map((k) => [k, data(d.pic[k])])) }));
+    const keep = DRAFTS.map((d) => ({ ...d, qImage: data(d.qImage), exImage: data(d.exImage), pic: Object.fromEntries([...LET(d.opt)].map((k) => [k, data(d.pic[k])])) }));
     const b = buildQuestions({ ...c, ghRepo: c.ghRepo || "owner/repo" }, name, keep);
     const inline = {}; for (const [p, d64] of b.uploads) inline[pagesUrl({ ...c, ghRepo: c.ghRepo || "owner/repo" }, p)] = "data:image/" + (p.endsWith(".jpg") ? "jpeg" : "png") + ";base64," + d64;
     for (const q of Object.values(b.questions)) for (const k in q) if (inline[q[k]]) q[k] = inline[q[k]];

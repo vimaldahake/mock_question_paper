@@ -1,4 +1,4 @@
-# SSC CHSL 2025 (AirGurukul format)
+# Exam PDF -> Set (AirGurukul format)
 
 ## Haath se (computer par)
 `air.html` Chrome me kholo -> PDF chuno -> jaanch lo -> "GitHub par save". AI sirf solution ke liye (marzi se).
@@ -10,7 +10,18 @@ Repo me ye files:
 - Secrets: AI_KEYS, GH_PAT (wahi purane)
 
 Kaam: pdf_list.json ke `pdfUrl` se PDF -> text bina AI (diagram image) -> AI se sirf explanation -> images, set JSON, index.json.
-pdf_list.json: har category = {categoryName, categoryImage, folder, imageFolder, pdfs:[{name, pdfUrl}]}.
+pdf_list.json: har category = {categoryName, categoryImage, folder, imageFolder, pattern, pdfs:[{name, pdfUrl}]}.
+
+## pattern (har exam ka alag)
+`"pattern": { "questions": 100, "time": 90, "marks": 1, "negative": 0.33, "sections": "G.K:40, Math:30, Reasoning:30" }`
+- questions = PDF me kul kitne question; itne poore na milein to set save nahi hota.
+- time (minute), marks, negative = yahi set me jate hain. negative sirf number (1/3 ki jagah 0.33).
+- sections = sirf tab kaam aata hai jab PDF me "Section 1: ... (Q1-40)" heading na ho. Heading ho to question usi section me jata hai.
+- pattern na likho to PDF ke pehle page se liya jata hai.
+- pdfUrl khali ho to wo paper chhod diya jata hai.
+- IBPS jaise 5 option wale paper: set me optionE aur optionEImage bhi aate hain (baaki exam me nahi).
+- IBPS ke puzzle/table box par PDF me aakhri question number nahi likha hota. Box ke baad ke question tab tak jude rehte hain jab tak alag question na aaye: apna data (Statements:, bada shabd jaise CREATION, lamba number, series/cluster) aate hi group khatam; "same / given / above ..." ya box ke naam/shabd wale question jude rehte hain.
+- Log me "puzzle/table wale question" line me range dikhti hai. "SHAK" likha ho (group 3 se chhota ya 5 se bada) to PDF se mila lo. Box ke turant baad usi vishay ka alag sawal ho to app chook sakta hai.
 categoryImage khali ho to index.json wali image rehti hai. folder me index.json na ho to naya banta hai.
 `only` me paper id ya category (jaise SSC_CPO_2020).
 
