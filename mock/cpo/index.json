@@ -177,6 +177,35 @@
         "-P9tcifJl-v1ZpW-dHXC": 7,
         "-P9tibp2oXfC40SZuROT": 8
       }
+    },
+    "-P9toStz5wrgl1M-jcKo": {
+      "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentytwo.png",
+      "categoryName": "SSC CPO 2022",
+      "setNum": 0,
+      "setInstruction": {
+        "-P9toStzpfo8NwQnallx": "⏱️ Total Duration: 120 Minutes\n📝 Total Questions: 200 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 200 Marks (1 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
+      },
+      "setMarks": {
+        "-P9toStzpfo8NwQnallx": 1
+      },
+      "setName": {
+        "-P9toStzpfo8NwQnallx": "SSC CPO 09/11/2022 Shift -1 Hindi"
+      },
+      "setNegMarks": {
+        "-P9toStzpfo8NwQnallx": 0.25
+      },
+      "setTime": {
+        "-P9toStzpfo8NwQnallx": 120
+      },
+      "setShowAnswer": {
+        "-P9toStzpfo8NwQnallx": false
+      },
+      "setQuestionCount": {
+        "-P9toStzpfo8NwQnallx": 200
+      },
+      "setNumber": {
+        "-P9toStzpfo8NwQnallx": 1
+      }
     }
   }
 }
