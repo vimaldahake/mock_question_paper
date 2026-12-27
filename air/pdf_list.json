@@ -1,7 +1,7 @@
 [
   {
     "categoryName": "SSC CPO 2024",
-    "categoryImage": "",
+    "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentyfour.png",
     "folder": "mock/cpo",
     "imageFolder": "CPO",
     "pattern": { "questions": 200, "time": 120, "marks": 1, "negative": 0.25, "sections": "Reasoning:50, G.K:50, Math:50, English:50" },
@@ -19,7 +19,7 @@
   },
   {
     "categoryName": "SSC CPO 2023",
-    "categoryImage": "",
+    "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentythree.png",
     "folder": "mock/cpo",
     "imageFolder": "CPO",
     "pattern": { "questions": 200, "time": 120, "marks": 1, "negative": 0.25, "sections": "Reasoning:50, G.K:50, Math:50, English:50" },
