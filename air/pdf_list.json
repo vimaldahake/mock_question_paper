@@ -1,102 +1,71 @@
 [
- {
-  "categoryName": "SSC CHSL 2025",
-  "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentyfive.png",
-  "folder": "mock/chsl",
-  "imageFolder": "CHSL",
-  "pdfs": [
-   {
-    "name": "SSC CHSL 12/11/2025 Shift -2 ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-12-nov-2025-shift-2(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 12/11/2025 Shift -3  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-12-nov-2025-shift-3(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 13/11/2025 Shift -1  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-13-nov-2025-shift-1(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 13/11/2025 Shift -2  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-13-nov-2025-shift-2(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 13/11/2025 Shift -3  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-13-nov-2025-shift-3(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 14/11/2025 Shift -1  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-14-nov-2025-shift-1(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 14/11/2025 Shift -2  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-14-nov-2025-shift-2(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 14/11/2025 Shift -3  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-14-nov-2025-shift-3(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 15/11/2025 Shift -1  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-15-nov-2025-shift-1(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 15/11/2025 Shift -2  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-15-nov-2025-shift-2(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 15/11/2025 Shift -3  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-15-nov-2025-shift-3(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 17/11/2025 Shift -1  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-17-nov-2025-shift-1(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 17/11/2025 Shift -2  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-17-nov-2025-shift-2(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 17/11/2025 Shift -3  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-17-nov-2025-shift-3(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 18/11/2025 Shift -1  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-18-nov-2025-shift-1(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 18/11/2025 Shift -2  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-18-nov-2025-shift-2(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 18/11/2025 Shift -3  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-18-nov-2025-shift-3(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 19/11/2025 Shift -1  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-19-nov-2025-shift-1(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 19/11/2025 Shift -2  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-19-nov-2025-shift-2(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 19/11/2025 Shift -3  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-19-nov-2025-shift-3(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 20/11/2025 Shift -2  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-20-nov-2025-shift-2(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 20/11/2025 Shift -3  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-20-nov-2025-shift-3(full%20permission).pdf"
-   },
-   {
-    "name": "SSC CHSL 21/11/2025 Shift -1  ",
-    "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/pdfs/ssc-chsl-tier-1-21-nov-2025-shift-1(full%20permission).pdf"
-   }
-  ]
- }
+  {
+    "categoryName": "SSC CPO 2024",
+    "categoryImage": "",
+    "folder": "mock/cpo",
+    "imageFolder": "CPO",
+    "pattern": { "questions": 200, "time": 120, "marks": 1, "negative": 0.25, "sections": "Reasoning:50, G.K:50, Math:50, English:50" },
+    "pdfs": [
+      { "name": "SSC CPO 27/06/2024 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-27-jun-2024-shift-1.pdf" },
+      { "name": "SSC CPO 27/06/2024 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-27-jun-2024-shift-2.pdf" },
+      { "name": "SSC CPO 27/06/2024 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-27-jun-2024-shift-3.pdf" },
+      { "name": "SSC CPO 28/06/2024 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-28-jun-2024-shift-1.pdf" },
+      { "name": "SSC CPO 28/06/2024 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-28-jun-2024-shift-2.pdf" },
+      { "name": "SSC CPO 28/06/2024 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-28-jun-2024-shift-3.pdf" },
+      { "name": "SSC CPO 29/06/2024 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-29-jun-2024-shift-1.pdf" },
+      { "name": "SSC CPO 29/06/2024 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-29-jun-2024-shift-2.pdf" },
+      { "name": "SSC CPO 29/06/2024 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-29-jun-2024-shift-3.pdf" }
+    ]
+  },
+  {
+    "categoryName": "SSC CPO 2023",
+    "categoryImage": "",
+    "folder": "mock/cpo",
+    "imageFolder": "CPO",
+    "pattern": { "questions": 200, "time": 120, "marks": 1, "negative": 0.25, "sections": "Reasoning:50, G.K:50, Math:50, English:50" },
+    "pdfs": [
+      { "name": "SSC CPO 03/10/2023 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-03-oct-2023-shift-1.pdf" },
+      { "name": "SSC CPO 03/10/2023 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-03-oct-2023-shift-2.pdf" },
+      { "name": "SSC CPO 03/10/2023 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-03-oct-2023-shift-3.pdf" },
+      { "name": "SSC CPO 04/10/2023 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-04-oct-2023-shift-1.pdf" },
+      { "name": "SSC CPO 04/10/2023 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-04-oct-2023-shift-2.pdf" },
+      { "name": "SSC CPO 04/10/2023 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-04-oct-2023-shift-3.pdf" },
+      { "name": "SSC CPO 05/10/2023 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-05-oct-2023-shift-1.pdf" },
+      { "name": "SSC CPO 05/10/2023 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-05-oct-2023-shift-2.pdf" },
+      { "name": "SSC CPO 05/10/2023 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-05-oct-2023-shift-3.pdf" }
+    ]
+  },
+  {
+    "categoryName": "SSC CPO 2022",
+    "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentytwo.png",
+    "folder": "mock/cpo",
+    "imageFolder": "CPO",
+    "pattern": { "questions": 200, "time": 120, "marks": 1, "negative": 0.25, "sections": "Reasoning:50, G.K:50, Math:50, English:50" },
+    "pdfs": [
+      { "name": "SSC CPO 09/11/2022 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-09-nov-2022-shift-1.pdf" },
+      { "name": "SSC CPO 09/11/2022 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-09-nov-2022-shift-2.pdf" },
+      { "name": "SSC CPO 09/11/2022 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-09-nov-2022-shift-3.pdf" },
+      { "name": "SSC CPO 10/11/2022 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-10-nov-2022-shift-1.pdf" },
+      { "name": "SSC CPO 10/11/2022 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-10-nov-2022-shift-2.pdf" },
+      { "name": "SSC CPO 10/11/2022 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-10-nov-2022-shift-3.pdf" },
+      { "name": "SSC CPO 11/11/2022 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-11-nov-2022-shift-1.pdf" },
+      { "name": "SSC CPO 11/11/2022 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-11-nov-2022-shift-2.pdf" },
+      { "name": "SSC CPO 11/11/2022 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-11-nov-2022-shift-3.pdf" }
+    ]
+  },
+  {
+    "categoryName": "SSC CPO 2020",
+    "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twenty.png",
+    "folder": "mock/cpo",
+    "imageFolder": "CPO",
+    "pattern": { "questions": 200, "time": 120, "marks": 1, "negative": 0.25, "sections": "Reasoning:50, G.K:50, Math:50, English:50" },
+    "pdfs": [
+      { "name": "SSC CPO 23/11/2020 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2020/ssc-cpo-23-nov-2020-shift-1.pdf" },
+      { "name": "SSC CPO 23/11/2020 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2020/ssc-cpo-23-nov-2020-shift-3.pdf" },
+      { "name": "SSC CPO 24/11/2020 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2020/ssc-cpo-24-nov-2020-shift-1.pdf" },
+      { "name": "SSC CPO 24/11/2020 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2020/ssc-cpo-24-nov-2020-shift-3.pdf" },
+      { "name": "SSC CPO 25/11/2020 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2020/ssc-cpo-25-nov-2020-shift-1.pdf" },
+      { "name": "SSC CPO 25/11/2020 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2020/ssc-cpo-25-nov-2020-shift-3.pdf" }
+    ]
+  }
 ]
