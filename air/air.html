@@ -740,14 +740,13 @@ function aiLearn(msg) {
   const m = /per minute\W+Limit:\s*(\d+)/i.exec(msg || ""); if (!m || +m[1] < 1) return;
   const g = Math.ceil(60000 / +m[1]) + 250; if (g > AI.gap) { AI.gap = g; log(`AI limit: ${m[1]} request/minute — ab har ${(g / 1000).toFixed(1)}s me ek`); }
 }
-/* pehle seedha; browser block kare (CORS) to coarena ke liye local proxy */
-let viaProxy = false;
+/* coarena: pehle local proxy (chal rahi ho to), warna seedha */
+let noProxy = false;
 async function smartFetch(url, opt) {
   const alt = url.replace(/^https:\/\/coarena\.ai\/api(?=\/)/i, "http://127.0.0.1:31416/coarena");
-  if (alt === url) return fetch(url, opt);
-  if (viaProxy) return fetch(alt, opt);
-  try { return await fetch(url, opt); }
-  catch (e) { if (e.name === "AbortError") throw e; const r = await fetch(alt, opt); viaProxy = true; return r; }
+  if (alt === url || noProxy) return fetch(url, opt);
+  try { return await fetch(alt, opt); }
+  catch (e) { if (e.name === "AbortError") throw e; const r = await fetch(url, opt); noProxy = true; return r; }
 }
 const modelIds = (j) => (j.data || j.models || j.result || (Array.isArray(j) ? j : [])).map((m) => typeof m === "string" ? m : m.id || m.name).filter(Boolean);
 async function aiHttp(c, key, path, body) {
