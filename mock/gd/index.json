@@ -24,7 +24,8 @@
         "-PA0svZ1_Wt_mfaCkIQE": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs) - Hindi ya English me se koi ek section karein\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
         "-PA0vtG-b5yMnjCw_6ps": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs) - Hindi ya English me se koi ek section karein\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
         "-PA0yu7t9e-J9vqM2xTq": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs) - Hindi ya English me se koi ek section karein\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
-        "-PA10veFr4Eztkg3ixTf": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs) - Hindi ya English me se koi ek section karein\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
+        "-PA10veFr4Eztkg3ixTf": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs) - Hindi ya English me se koi ek section karein\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "-PA13yrg44BFt8it3vsr": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs) - Hindi ya English me se koi ek section karein\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
       },
       "setMarks": {
         "-PA088feJv-CvMMLaa7K": 2,
@@ -46,7 +47,8 @@
         "-PA0svZ1_Wt_mfaCkIQE": 2,
         "-PA0vtG-b5yMnjCw_6ps": 2,
         "-PA0yu7t9e-J9vqM2xTq": 2,
-        "-PA10veFr4Eztkg3ixTf": 2
+        "-PA10veFr4Eztkg3ixTf": 2,
+        "-PA13yrg44BFt8it3vsr": 2
       },
       "setName": {
         "-PA088feJv-CvMMLaa7K": "SSC GD 20/02/2024 Shift -1",
@@ -68,7 +70,8 @@
         "-PA0svZ1_Wt_mfaCkIQE": "SSC GD 24/02/2024 Shift -1",
         "-PA0vtG-b5yMnjCw_6ps": "SSC GD 24/02/2024 Shift -2",
         "-PA0yu7t9e-J9vqM2xTq": "SSC GD 24/02/2024 Shift -3",
-        "-PA10veFr4Eztkg3ixTf": "SSC GD 24/02/2024 Shift -4"
+        "-PA10veFr4Eztkg3ixTf": "SSC GD 24/02/2024 Shift -4",
+        "-PA13yrg44BFt8it3vsr": "SSC GD 26/02/2024 Shift -1"
       },
       "setNegMarks": {
         "-PA088feJv-CvMMLaa7K": 0.25,
@@ -90,7 +93,8 @@
         "-PA0svZ1_Wt_mfaCkIQE": 0.25,
         "-PA0vtG-b5yMnjCw_6ps": 0.25,
         "-PA0yu7t9e-J9vqM2xTq": 0.25,
-        "-PA10veFr4Eztkg3ixTf": 0.25
+        "-PA10veFr4Eztkg3ixTf": 0.25,
+        "-PA13yrg44BFt8it3vsr": 0.25
       },
       "setTime": {
         "-PA088feJv-CvMMLaa7K": 60,
@@ -112,7 +116,8 @@
         "-PA0svZ1_Wt_mfaCkIQE": 60,
         "-PA0vtG-b5yMnjCw_6ps": 60,
         "-PA0yu7t9e-J9vqM2xTq": 60,
-        "-PA10veFr4Eztkg3ixTf": 60
+        "-PA10veFr4Eztkg3ixTf": 60,
+        "-PA13yrg44BFt8it3vsr": 60
       },
       "setShowAnswer": {
         "-PA088feJv-CvMMLaa7K": false,
@@ -134,7 +139,8 @@
         "-PA0svZ1_Wt_mfaCkIQE": false,
         "-PA0vtG-b5yMnjCw_6ps": false,
         "-PA0yu7t9e-J9vqM2xTq": false,
-        "-PA10veFr4Eztkg3ixTf": false
+        "-PA10veFr4Eztkg3ixTf": false,
+        "-PA13yrg44BFt8it3vsr": false
       },
       "setQuestionCount": {
         "-PA088feJv-CvMMLaa7K": 100,
@@ -156,7 +162,8 @@
         "-PA0svZ1_Wt_mfaCkIQE": 100,
         "-PA0vtG-b5yMnjCw_6ps": 100,
         "-PA0yu7t9e-J9vqM2xTq": 100,
-        "-PA10veFr4Eztkg3ixTf": 100
+        "-PA10veFr4Eztkg3ixTf": 100,
+        "-PA13yrg44BFt8it3vsr": 100
       },
       "setNumber": {
         "-PA088feJv-CvMMLaa7K": 1,
@@ -178,7 +185,8 @@
         "-PA0svZ1_Wt_mfaCkIQE": 17,
         "-PA0vtG-b5yMnjCw_6ps": 18,
         "-PA0yu7t9e-J9vqM2xTq": 19,
-        "-PA10veFr4Eztkg3ixTf": 20
+        "-PA10veFr4Eztkg3ixTf": 20,
+        "-PA13yrg44BFt8it3vsr": 21
       }
     }
   }
