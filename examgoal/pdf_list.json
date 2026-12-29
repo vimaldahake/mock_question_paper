@@ -1,87 +1,980 @@
 [
-  {"categoryName": "SSC CGL 2021", "categoryImage": "", "folder": "mock/cgl", "imageFolder": "CGL", "pdfs": [
-    {"name": "SSC CGL 12/04/2022 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2021/SSC-CGL-Tier-I-12th-April-2022-Shift-3-Question-Paper-with-Answer-Key-(Hindi).pdf"},
-    {"name": "SSC CGL 13/04/2022 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2021/SSC-CGL-Tier-I-13th-April-2022-Shift-1-Question-Paper-with-Answer-Key-(Hindi).pdf"},
-    {"name": "SSC CGL 19/04/2022 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2021/SSC-CGL-Tier-I-19th-April-2022-Shift-2-Question-Paper-with-Answer-Key-(Hindi).pdf"},
-    {"name": "SSC CGL 20/04/2022 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2021/SSC-CGL-Tier-I-20th-April-2022-Shift-3-Question-Paper-with-Answer-Key-(Hindi).pdf"},
-    {"name": "SSC CGL 21/04/2022 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2021/SSC-CGL-Tier-I-21st-April-2022-Shift-3-Question-Paper-with-Answer-Key-(Hindi).pdf"}
-  ]},
-  {"categoryName": "SSC CGL 2022", "categoryImage": "", "folder": "mock/cgl", "imageFolder": "CGL", "pdfs": [
-    {"name": "SSC CGL 07/12/2022 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-7th-december-2022-shift-1_hi.pdf"},
-    {"name": "SSC CGL 07/12/2022 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-7th-december-2022-shift-2_hi.pdf"},
-    {"name": "SSC CGL 07/12/2022 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-7th-december-2022-shift-3_hi.pdf"},
-    {"name": "SSC CGL 07/12/2022 Shift -4", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-7th-december-2022-shift-4_hi.pdf"},
-    {"name": "SSC CGL 08/12/2022 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-8th-december-2022-shift-1_hi.pdf"},
-    {"name": "SSC CGL 08/12/2022 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-8th-december-2022-shift-2_hi.pdf"},
-    {"name": "SSC CGL 08/12/2022 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-8th-december-2022-shift-3_hi.pdf"},
-    {"name": "SSC CGL 08/12/2022 Shift -4", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-8th-december-2022-shift-4_hi.pdf"},
-    {"name": "SSC CGL 09/12/2022 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-9th-december-2022-shift-1_hi.pdf"},
-    {"name": "SSC CGL 09/12/2022 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-9th-december-2022-shift-2_hi.pdf"},
-    {"name": "SSC CGL 09/12/2022 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-9th-december-2022-shift-3_hi.pdf"},
-    {"name": "SSC CGL 09/12/2022 Shift -4", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-9th-december-2022-shift-4_hi.pdf"},
-    {"name": "SSC CGL 12/12/2022 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-12th-december-2022-shift-1_hi.pdf"},
-    {"name": "SSC CGL 12/12/2022 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-12th-december-2022-shift-2_hi.pdf"},
-    {"name": "SSC CGL 12/12/2022 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-12th-december-2022-shift-3_hi.pdf"},
-    {"name": "SSC CGL 12/12/2022 Shift -4", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-12th-december-2022-shift-4_hi.pdf"},
-    {"name": "SSC CGL 13/12/2022 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-13th-december-2022-shift-1_hi.pdf"},
-    {"name": "SSC CGL 13/12/2022 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-13th-december-2022-shift-2_hi.pdf"},
-    {"name": "SSC CGL 13/12/2022 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-13th-december-2022-shift-3_hi.pdf"},
-    {"name": "SSC CGL 13/12/2022 Shift -4", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2022/ssc-cgl-tier-i-13th-december-2022-shift-4_hi.pdf"}
-  ]},
-  {"categoryName": "SSC CGL 2023", "categoryImage": "", "folder": "mock/cgl", "imageFolder": "CGL", "pdfs": [
-    {"name": "SSC CGL 17/07/2023 Shift -4", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-17th-july-2023-shift-4_hi.pdf"},
-    {"name": "SSC CGL 19/07/2023 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-19th-july-2023-shift-3_hi.pdf"},
-    {"name": "SSC CGL 21/07/2023 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-21st-july-2023-shift-1_hi.pdf"},
-    {"name": "SSC CGL 21/07/2023 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-21st-july-2023-shift-2_hi.pdf"},
-    {"name": "SSC CGL 21/07/2023 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-21st-july-2023-shift-3_hi.pdf"},
-    {"name": "SSC CGL 21/07/2023 Shift -4", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-21st-july-2023-shift-4_hi.pdf"},
-    {"name": "SSC CGL 24/07/2023 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-24th-july-2023-shift-1_hi.pdf"},
-    {"name": "SSC CGL 24/07/2023 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-24th-july-2023-shift-2_hi.pdf"},
-    {"name": "SSC CGL 24/07/2023 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-24th-july-2023-shift-3_hi.pdf"},
-    {"name": "SSC CGL 24/07/2023 Shift -4", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-24th-july-2023-shift-4_hi.pdf"},
-    {"name": "SSC CGL 25/07/2023 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-25th-july-2023-shift-1_hi.pdf"},
-    {"name": "SSC CGL 25/07/2023 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-25th-july-2023-shift-2_hi.pdf"},
-    {"name": "SSC CGL 25/07/2023 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-25th-july-2023-shift-3_hi.pdf"},
-    {"name": "SSC CGL 25/07/2023 Shift -4", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-25th-july-2023-shift-4_hi.pdf"},
-    {"name": "SSC CGL 26/07/2023 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-26th-july-2023-shift-1_hi.pdf"},
-    {"name": "SSC CGL 26/07/2023 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-26th-july-2023-shift-2_hi.pdf"},
-    {"name": "SSC CGL 26/07/2023 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-26th-july-2023-shift-3_hi.pdf"},
-    {"name": "SSC CGL 26/07/2023 Shift -4", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-26th-july-2023-shift-4_hi.pdf"},
-    {"name": "SSC CGL 27/07/2023 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-27th-july-2023-shift-1_hi.pdf"},
-    {"name": "SSC CGL 27/07/2023 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-27th-july-2023-shift-2_hi.pdf"},
-    {"name": "SSC CGL 27/07/2023 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2023/ssc-cgl-tier-i-27th-july-2023-shift-3_hi.pdf"}
-  ]},
-  {"categoryName": "SSC CGL 2024", "categoryImage": "", "folder": "mock/cgl", "imageFolder": "CGL", "pdfs": [
-    {"name": "SSC CGL 23/09/2024 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2024/ssc-cgl-tier-i-23rd-september-2024-shift-3_hi.pdf"},
-    {"name": "SSC CGL 24/09/2024 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2024/ssc-cgl-tier-i-24th-september-2024-shift-1_hi.pdf"},
-    {"name": "SSC CGL 24/09/2024 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2024/ssc-cgl-tier-i-24th-september-2024-shift-2_hi.pdf"},
-    {"name": "SSC CGL 24/09/2024 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2024/ssc-cgl-tier-i-24th-september-2024-shift-3_hi.pdf"},
-    {"name": "SSC CGL 25/09/2024 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2024/ssc-cgl-tier-i-25th-september-2024-shift-1_hi.pdf"},
-    {"name": "SSC CGL 25/09/2024 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2024/ssc-cgl-tier-i-25th-september-2024-shift-2_hi.pdf"},
-    {"name": "SSC CGL 25/09/2024 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2024/ssc-cgl-tier-i-25th-september-2024-shift-3_hi.pdf"},
-    {"name": "SSC CGL 26/09/2024 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2024/ssc-cgl-tier-i-26th-september-2024-shift-1_hi.pdf"},
-    {"name": "SSC CGL 26/09/2024 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2024/ssc-cgl-tier-i-26th-september-2024-shift-2_hi.pdf"},
-    {"name": "SSC CGL 26/09/2024 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2024/ssc-cgl-tier-i-26th-september-2024-shift-3_hi.pdf"}
-  ]},
-  {"categoryName": "SSC CGL 2025", "categoryImage": "", "folder": "mock/cgl", "imageFolder": "CGL", "pdfs": [
-    {"name": "SSC CGL 20/09/2025 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-20th-september-2025-shift-3_hi.pdf"},
-    {"name": "SSC CGL 21/09/2025 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-21st-september-2025-shift-1_hi.pdf"},
-    {"name": "SSC CGL 21/09/2025 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-21st-september-2025-shift-2_hi.pdf"},
-    {"name": "SSC CGL 21/09/2025 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-21st-september-2025-shift-3_hi.pdf"},
-    {"name": "SSC CGL 22/09/2025 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-22nd-september-2025-shift-1_hi.pdf"},
-    {"name": "SSC CGL 22/09/2025 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-22nd-september-2025-shift-2_hi.pdf"},
-    {"name": "SSC CGL 22/09/2025 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-22nd-september-2025-shift-3_hi.pdf"},
-    {"name": "SSC CGL 23/09/2025 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-23rd-september-2025-shift-1_hi.pdf"},
-    {"name": "SSC CGL 23/09/2025 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-23rd-september-2025-shift-2_hi.pdf"},
-    {"name": "SSC CGL 23/09/2025 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-23rd-september-2025-shift-3_hi.pdf"},
-    {"name": "SSC CGL 24/09/2025 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-24th-september-2025-shift-1_hi.pdf"},
-    {"name": "SSC CGL 24/09/2025 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-24th-september-2025-shift-2_hi.pdf"},
-    {"name": "SSC CGL 24/09/2025 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-24th-september-2025-shift-3_hi.pdf"},
-    {"name": "SSC CGL 25/09/2025 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-25th-september-2025-shift-1_hi.pdf"},
-    {"name": "SSC CGL 25/09/2025 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-25th-september-2025-shift-2_hi.pdf"},
-    {"name": "SSC CGL 25/09/2025 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-25th-september-2025-shift-3_hi.pdf"},
-    {"name": "SSC CGL 26/09/2025 Shift -1", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-26th-september-2025-shift-1_hi.pdf"},
-    {"name": "SSC CGL 26/09/2025 Shift -2", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-26th-september-2025-shift-2_hi.pdf"},
-    {"name": "SSC CGL 26/09/2025 Shift -3", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/CGL-Paper/2025/ssc-cgl-tier-i-26th-september-2025-shift-3_hi.pdf"}
-  ]}
+  {
+    "categoryName": "SSC GD 2024",
+    "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentyfour.png",
+    "folder": "mock/gd",
+    "imageFolder": "GD",
+    "setTime": 60,
+    "setMarks": 2,
+    "setNeg": 0.25,
+    "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+    "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+    "setShowAnswer": false,
+    "pdfs": [
+      {
+        "name": "SSC GD 20/02/2024 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-20th-february-2024-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 20/02/2024 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-20th-february-2024-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 20/02/2024 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-20th-february-2024-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 20/02/2024 Shift -4",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-20th-february-2024-shift-4_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 21/02/2024 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-21st-february-2024-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 21/02/2024 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-21st-february-2024-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 21/02/2024 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-21st-february-2024-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 21/02/2024 Shift -4",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-21st-february-2024-shift-4_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 22/02/2024 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-22nd-february-2024-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 22/02/2024 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-22nd-february-2024-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 22/02/2024 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-22nd-february-2024-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 22/02/2024 Shift -4",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-22nd-february-2024-shift-4_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 23/02/2024 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-23rd-february-2024-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 23/02/2024 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-23rd-february-2024-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 23/02/2024 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-23rd-february-2024-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 23/02/2024 Shift -4",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-23rd-february-2024-shift-4_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 24/02/2024 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-24th-february-2024-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 24/02/2024 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-24th-february-2024-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 24/02/2024 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-24th-february-2024-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 24/02/2024 Shift -4",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-24th-february-2024-shift-4_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 26/02/2024 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-26th-february-2024-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 26/02/2024 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-26th-february-2024-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 26/02/2024 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-26th-february-2024-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 26/02/2024 Shift -4",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-26th-february-2024-shift-4_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 27/02/2024 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-27th-february-2024-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 27/02/2024 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-27th-february-2024-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 27/02/2024 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-27th-february-2024-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 27/02/2024 Shift -4",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-27th-february-2024-shift-4_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 28/02/2024 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-28th-february-2024-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 28/02/2024 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-28th-february-2024-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 28/02/2024 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-28th-february-2024-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 28/02/2024 Shift -4",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-28th-february-2024-shift-4_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 29/02/2024 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-29th-february-2024-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 29/02/2024 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-29th-february-2024-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 29/02/2024 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-29th-february-2024-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 29/02/2024 Shift -4",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-29th-february-2024-shift-4_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 01/03/2024 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-1st-march-2024-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 01/03/2024 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-1st-march-2024-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 01/03/2024 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-1st-march-2024-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 01/03/2024 Shift -4",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-1st-march-2024-shift-4_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 05/03/2024 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-5th-march-2024-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 05/03/2024 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-5th-march-2024-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 05/03/2024 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-5th-march-2024-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 05/03/2024 Shift -4",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-5th-march-2024-shift-4_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 06/03/2024 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-6th-march-2024-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 06/03/2024 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-6th-march-2024-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 06/03/2024 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-6th-march-2024-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 06/03/2024 Shift -4",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-6th-march-2024-shift-4_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 07/03/2024 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-7th-march-2024-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 07/03/2024 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-7th-march-2024-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 07/03/2024 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-7th-march-2024-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 07/03/2024 Shift -4",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-7th-march-2024-shift-4_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 30/03/2024 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2024/ssc-gd-constable-30th-march-2024-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      }
+    ]
+  },
+  {
+    "categoryName": "SSC GD 2025",
+    "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentyfive.png",
+    "folder": "mock/gd",
+    "imageFolder": "GD",
+    "setTime": 60,
+    "setMarks": 2,
+    "setNeg": 0.25,
+    "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+    "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+    "setShowAnswer": false,
+    "pdfs": [
+      {
+        "name": "SSC GD 04/02/2025 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-4th-february-2025-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 04/02/2025 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-4th-february-2025-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 04/02/2025 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-4th-february-2025-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 05/02/2025 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-5th-february-2025-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 05/02/2025 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-5th-february-2025-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 05/02/2025 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-5th-february-2025-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 06/02/2025 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-6th-february-2025-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 06/02/2025 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-6th-february-2025-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 06/02/2025 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-6th-february-2025-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 07/02/2025 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-7th-february-2025-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 07/02/2025 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-7th-february-2025-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 07/02/2025 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-7th-february-2025-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 10/02/2025 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-10th-february-2025-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 10/02/2025 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-10th-february-2025-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 10/02/2025 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-10th-february-2025-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 11/02/2025 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-11th-february-2025-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 11/02/2025 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-11th-february-2025-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 11/02/2025 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-11th-february-2025-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 12/02/2025 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-12th-february-2025-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 12/02/2025 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-12th-february-2025-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 12/02/2025 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-12th-february-2025-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 13/02/2025 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-13th-february-2025-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 13/02/2025 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-13th-february-2025-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 13/02/2025 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-13th-february-2025-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 17/02/2025 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-17th-february-2025-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 17/02/2025 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-17th-february-2025-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 17/02/2025 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-17th-february-2025-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 18/02/2025 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-18th-february-2025-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 18/02/2025 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-18th-february-2025-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 18/02/2025 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-18th-february-2025-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 19/02/2025 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-19th-february-2025-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 19/02/2025 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-19th-february-2025-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 19/02/2025 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-19th-february-2025-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 20/02/2025 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-20th-february-2025-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 20/02/2025 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-20th-february-2025-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 20/02/2025 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-20th-february-2025-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 21/02/2025 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-21st-february-2025-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 21/02/2025 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-21st-february-2025-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 21/02/2025 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-21st-february-2025-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 25/02/2025 Shift -1",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-25th-february-2025-shift-1_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 25/02/2025 Shift -2",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-25th-february-2025-shift-2_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      },
+      {
+        "name": "SSC GD 25/02/2025 Shift -3",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/SSCGD/ssc-gd-constable/2025/ssc-gd-constable-25th-february-2025-shift-3_hi.pdf",
+        "setTime": 60,
+        "setMarks": 2,
+        "setNeg": 0.25,
+        "sections": "Reasoning:20, G.K:20, Math:20, Hindi:20, English:20",
+        "setInstruction": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "setShowAnswer": false
+      }
+    ]
+  }
 ]
