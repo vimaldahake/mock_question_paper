@@ -5,28 +5,36 @@
       "categoryName": "SSC GD 2024",
       "setNum": 0,
       "setInstruction": {
-        "-PABtfscbu9VztuWZYth": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs) - Hindi ya English me se koi ek section karein\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
+        "-PABtfscbu9VztuWZYth": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs) - Hindi ya English me se koi ek section karein\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00.",
+        "-PABu0Lx9N-7eQokOc9R": "⏱️ Total Duration: 60 Minutes\n📝 Total Questions: 80 Multiple Choice Questions (MCQs) - Hindi ya English me se koi ek section karein\n🎯 Total Marks: 160 Marks (2 Marks per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
       },
       "setMarks": {
-        "-PABtfscbu9VztuWZYth": 2
+        "-PABtfscbu9VztuWZYth": 2,
+        "-PABu0Lx9N-7eQokOc9R": 2
       },
       "setName": {
-        "-PABtfscbu9VztuWZYth": "SSC GD 20/02/2024 Shift -1"
+        "-PABtfscbu9VztuWZYth": "SSC GD 20/02/2024 Shift -1",
+        "-PABu0Lx9N-7eQokOc9R": "SSC GD 20/02/2024 Shift -2"
       },
       "setNegMarks": {
-        "-PABtfscbu9VztuWZYth": 0.25
+        "-PABtfscbu9VztuWZYth": 0.25,
+        "-PABu0Lx9N-7eQokOc9R": 0.25
       },
       "setTime": {
-        "-PABtfscbu9VztuWZYth": 60
+        "-PABtfscbu9VztuWZYth": 60,
+        "-PABu0Lx9N-7eQokOc9R": 60
       },
       "setShowAnswer": {
-        "-PABtfscbu9VztuWZYth": false
+        "-PABtfscbu9VztuWZYth": false,
+        "-PABu0Lx9N-7eQokOc9R": false
       },
       "setQuestionCount": {
-        "-PABtfscbu9VztuWZYth": 80
+        "-PABtfscbu9VztuWZYth": 80,
+        "-PABu0Lx9N-7eQokOc9R": 80
       },
       "setNumber": {
-        "-PABtfscbu9VztuWZYth": 1
+        "-PABtfscbu9VztuWZYth": 1,
+        "-PABu0Lx9N-7eQokOc9R": 2
       }
     }
   }
