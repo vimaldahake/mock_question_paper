@@ -1,71 +1,686 @@
 [
   {
-    "categoryName": "SSC CPO 2024",
-    "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentyfour.png",
-    "folder": "mock/cpo",
-    "imageFolder": "CPO",
-    "pattern": { "questions": 200, "time": 120, "marks": 1, "negative": 0.25, "sections": "Reasoning:50, G.K:50, Math:50, English:50" },
+    "categoryName": "RRB NTPC Graduate 2025",
+    "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentyfive.png",
+    "folder": "mock/ntpc_graduate",
+    "imageFolder": "NTPC_Graduate",
+    "pattern": {
+      "questions": 100,
+      "time": 90,
+      "marks": 1,
+      "negative": 0.33,
+      "sections": "G.K:40, Math:30, Reasoning:30"
+    },
     "pdfs": [
-      { "name": "SSC CPO 27/06/2024 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-27-jun-2024-shift-1.pdf" },
-      { "name": "SSC CPO 27/06/2024 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-27-jun-2024-shift-2.pdf" },
-      { "name": "SSC CPO 27/06/2024 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-27-jun-2024-shift-3.pdf" },
-      { "name": "SSC CPO 28/06/2024 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-28-jun-2024-shift-1.pdf" },
-      { "name": "SSC CPO 28/06/2024 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-28-jun-2024-shift-2.pdf" },
-      { "name": "SSC CPO 28/06/2024 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-28-jun-2024-shift-3.pdf" },
-      { "name": "SSC CPO 29/06/2024 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-29-jun-2024-shift-1.pdf" },
-      { "name": "SSC CPO 29/06/2024 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-29-jun-2024-shift-2.pdf" },
-      { "name": "SSC CPO 29/06/2024 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2024/ssc-cpo-29-jun-2024-shift-3.pdf" }
+      {
+        "name": "RRB NTPC Graduate 16/03/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-16-mar-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 16/03/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-16-mar-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 16/03/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-16-mar-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 17/03/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-17-mar-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 17/03/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-17-mar-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 17/03/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-17-mar-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 18/03/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-18-mar-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 18/03/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-18-mar-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 18/03/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-18-mar-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 19/03/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-19-mar-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 19/03/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-19-mar-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 19/03/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-19-mar-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 22/03/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-22-mar-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 22/03/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-22-mar-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 22/03/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-22-mar-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 24/03/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-24-mar-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 24/03/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-24-mar-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 24/03/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-24-mar-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 25/03/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-25-mar-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 25/03/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-25-mar-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 25/03/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-25-mar-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 27/03/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-27-mar-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 27/03/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-27-mar-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 27/03/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2025/rrb-ntpc-graduate-cbt1-27-mar-2026-shift-3.pdf"
+      }
     ]
   },
   {
-    "categoryName": "SSC CPO 2023",
-    "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentythree.png",
-    "folder": "mock/cpo",
-    "imageFolder": "CPO",
-    "pattern": { "questions": 200, "time": 120, "marks": 1, "negative": 0.25, "sections": "Reasoning:50, G.K:50, Math:50, English:50" },
+    "categoryName": "RRB NTPC Graduate 2024",
+    "categoryImage": "",
+    "folder": "mock/ntpc_graduate",
+    "imageFolder": "NTPC_Graduate",
+    "pattern": {
+      "questions": 100,
+      "time": 90,
+      "marks": 1,
+      "negative": 0.33,
+      "sections": "G.K:40, Math:30, Reasoning:30"
+    },
     "pdfs": [
-      { "name": "SSC CPO 03/10/2023 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-03-oct-2023-shift-1.pdf" },
-      { "name": "SSC CPO 03/10/2023 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-03-oct-2023-shift-2.pdf" },
-      { "name": "SSC CPO 03/10/2023 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-03-oct-2023-shift-3.pdf" },
-      { "name": "SSC CPO 04/10/2023 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-04-oct-2023-shift-1.pdf" },
-      { "name": "SSC CPO 04/10/2023 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-04-oct-2023-shift-2.pdf" },
-      { "name": "SSC CPO 04/10/2023 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-04-oct-2023-shift-3.pdf" },
-      { "name": "SSC CPO 05/10/2023 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-05-oct-2023-shift-1.pdf" },
-      { "name": "SSC CPO 05/10/2023 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-05-oct-2023-shift-2.pdf" },
-      { "name": "SSC CPO 05/10/2023 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2023/ssc-cpo-05-oct-2023-shift-3.pdf" }
+      {
+        "name": "RRB NTPC Graduate 05/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-05-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 05/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-05-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 05/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-05-jun-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 06/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-06-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 06/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-06-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 06/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-06-jun-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 09/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-09-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 09/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-09-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 09/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-09-jun-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 10/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-10-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 10/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-10-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 10/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-10-jun-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 11/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-11-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 11/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-11-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 11/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-11-jun-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 12/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-12-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 12/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-12-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 12/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-12-jun-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 13/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-13-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 13/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-13-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 13/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-13-jun-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 14/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-14-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 14/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-14-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 16/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-16-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 16/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-16-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 16/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-16-jun-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 17/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-17-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 17/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-17-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 17/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-17-jun-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 18/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-18-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 18/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-18-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 18/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-18-jun-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 19/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-19-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 19/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-19-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 19/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-19-jun-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 20/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-20-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 20/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-20-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 20/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-20-jun-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 21/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-21-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 21/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-21-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 21/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-21-jun-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 23/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-23-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 23/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-23-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 23/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-23-jun-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 24/06/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-24-jun-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 24/06/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-24-jun-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC Graduate 24/06/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Graduate-CBT-1/2024/rrb-ntpc-graduate-cbt1-2025-24-jun-2025-shift-3.pdf"
+      }
     ]
   },
   {
-    "categoryName": "SSC CPO 2022",
-    "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentytwo.png",
-    "folder": "mock/cpo",
-    "imageFolder": "CPO",
-    "pattern": { "questions": 200, "time": 120, "marks": 1, "negative": 0.25, "sections": "Reasoning:50, G.K:50, Math:50, English:50" },
+    "categoryName": "RRB NTPC UG 2025",
+    "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentyfive.png",
+    "folder": "mock/ntpc_ug",
+    "imageFolder": "NTPC_UG",
+    "pattern": {
+      "questions": 100,
+      "time": 90,
+      "marks": 1,
+      "negative": 0.33,
+      "sections": "G.K:40, Math:30, Reasoning:30"
+    },
     "pdfs": [
-      { "name": "SSC CPO 09/11/2022 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-09-nov-2022-shift-1.pdf" },
-      { "name": "SSC CPO 09/11/2022 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-09-nov-2022-shift-2.pdf" },
-      { "name": "SSC CPO 09/11/2022 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-09-nov-2022-shift-3.pdf" },
-      { "name": "SSC CPO 10/11/2022 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-10-nov-2022-shift-1.pdf" },
-      { "name": "SSC CPO 10/11/2022 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-10-nov-2022-shift-2.pdf" },
-      { "name": "SSC CPO 10/11/2022 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-10-nov-2022-shift-3.pdf" },
-      { "name": "SSC CPO 11/11/2022 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-11-nov-2022-shift-1.pdf" },
-      { "name": "SSC CPO 11/11/2022 Shift -2 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-11-nov-2022-shift-2.pdf" },
-      { "name": "SSC CPO 11/11/2022 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2022/ssc-cpo-11-nov-2022-shift-3.pdf" }
+      {
+        "name": "RRB NTPC UG 07/05/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-07-may-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 07/05/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-07-may-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 07/05/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-07-may-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 08/05/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-08-may-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 08/05/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-08-may-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 08/05/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-08-may-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 09/05/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-09-may-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 09/05/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-09-may-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 09/05/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-09-may-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 14/06/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-14-jun-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 14/06/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-14-jun-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 14/06/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-14-jun-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 15/06/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-15-jun-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 15/06/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-15-jun-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 16/06/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-16-jun-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 16/06/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-16-jun-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 16/06/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-16-jun-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 17/06/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-17-jun-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 17/06/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-17-jun-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 17/06/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-17-jun-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 18/06/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-18-jun-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 18/06/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-18-jun-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 18/06/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-18-jun-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 19/06/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-19-jun-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 19/06/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-19-jun-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 19/06/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-19-jun-2026-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 20/06/2026 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-20-jun-2026-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 20/06/2026 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-20-jun-2026-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 20/06/2026 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2025/rrb-ntpc-ug-cbt1-20-jun-2026-shift-3.pdf"
+      }
     ]
   },
   {
-    "categoryName": "SSC CPO 2020",
-    "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twenty.png",
-    "folder": "mock/cpo",
-    "imageFolder": "CPO",
-    "pattern": { "questions": 200, "time": 120, "marks": 1, "negative": 0.25, "sections": "Reasoning:50, G.K:50, Math:50, English:50" },
+    "categoryName": "RRB NTPC UG 2024",
+    "categoryImage": "",
+    "folder": "mock/ntpc_ug",
+    "imageFolder": "NTPC_UG",
+    "pattern": {
+      "questions": 100,
+      "time": 90,
+      "marks": 1,
+      "negative": 0.33,
+      "sections": "G.K:40, Math:30, Reasoning:30"
+    },
     "pdfs": [
-      { "name": "SSC CPO 23/11/2020 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2020/ssc-cpo-23-nov-2020-shift-1.pdf" },
-      { "name": "SSC CPO 23/11/2020 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2020/ssc-cpo-23-nov-2020-shift-3.pdf" },
-      { "name": "SSC CPO 24/11/2020 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2020/ssc-cpo-24-nov-2020-shift-1.pdf" },
-      { "name": "SSC CPO 24/11/2020 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2020/ssc-cpo-24-nov-2020-shift-3.pdf" },
-      { "name": "SSC CPO 25/11/2020 Shift -1 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2020/ssc-cpo-25-nov-2020-shift-1.pdf" },
-      { "name": "SSC CPO 25/11/2020 Shift -3 Hindi", "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/cpopaper/SSC-CPO/2020/ssc-cpo-25-nov-2020-shift-3.pdf" }
+      {
+        "name": "RRB NTPC UG 07/08/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-07-aug-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 07/08/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-07-aug-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 07/08/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-07-aug-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 08/08/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-08-aug-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 08/08/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-08-aug-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 08/08/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-08-aug-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 11/08/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-11-aug-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 11/08/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-11-aug-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 11/08/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-11-aug-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 12/08/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-12-aug-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 12/08/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-12-aug-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 12/08/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-12-aug-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 13/08/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-13-aug-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 13/08/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-13-aug-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 13/08/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-13-aug-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 14/08/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-14-aug-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 14/08/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-14-aug-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 14/08/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-14-aug-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 18/08/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-18-aug-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 18/08/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-18-aug-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 18/08/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-18-aug-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 19/08/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-19-aug-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 19/08/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-19-aug-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 19/08/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-19-aug-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 20/08/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-20-aug-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 20/08/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-20-aug-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 20/08/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-20-aug-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 21/08/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-21-aug-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 21/08/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-21-aug-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 22/08/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-22-aug-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 22/08/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-22-aug-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 22/08/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-22-aug-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 28/08/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-28-aug-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 28/08/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-28-aug-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 28/08/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-28-aug-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 29/08/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-29-aug-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 29/08/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-29-aug-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 29/08/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-29-aug-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 01/09/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-01-sep-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 01/09/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-01-sep-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 01/09/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-01-sep-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 02/09/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-02-sep-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 02/09/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-02-sep-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 02/09/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-02-sep-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 03/09/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-03-sep-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 03/09/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-03-sep-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 03/09/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-03-sep-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 04/09/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-04-sep-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 04/09/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-04-sep-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 04/09/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-04-sep-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 08/09/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-08-sep-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 08/09/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-08-sep-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 08/09/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-08-sep-2025-shift-3.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 09/09/2025 Shift -1 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-09-sep-2025-shift-1.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 09/09/2025 Shift -2 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-09-sep-2025-shift-2.pdf"
+      },
+      {
+        "name": "RRB NTPC UG 09/09/2025 Shift -3 Hindi",
+        "pdfUrl": "https://vimaldahake.github.io/mock_question_paper/NTPC-Under-Graduate-CBT-1/2024/rrb-ntpc-ug-cbt1-2025-09-sep-2025-shift-3.pdf"
+      }
     ]
   }
 ]
