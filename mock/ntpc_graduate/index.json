@@ -212,6 +212,35 @@
         "-PAHtO-RkGsAeOfntNUA": 23,
         "-PAHw8U04t93EyrEwOaA": 24
       }
+    },
+    "-PAHzLZWcoIV_sHiFG3u": {
+      "categoryImage": "https://vimaldahake.github.io/demohscproject1/hsclogo/twentyfive.png",
+      "categoryName": "RRB NTPC Graduate 2024",
+      "setNum": 0,
+      "setInstruction": {
+        "-PAHzLZWG_0LCjY-qsmu": "⏱️ Total Duration: 90 Minutes\n📝 Total Questions: 100 Multiple Choice Questions (MCQs)\n🎯 Total Marks: 100 Marks (1 Mark per correct answer)\n⏳ Timer Behavior: Starts automatically when you tap On Sets.\n⚡ Auto-Submission: System will lock and submit when timer hits 00:00."
+      },
+      "setMarks": {
+        "-PAHzLZWG_0LCjY-qsmu": 1
+      },
+      "setName": {
+        "-PAHzLZWG_0LCjY-qsmu": "RRB NTPC Graduate 05/06/2025 Shift -1 Hindi"
+      },
+      "setNegMarks": {
+        "-PAHzLZWG_0LCjY-qsmu": 0.33
+      },
+      "setTime": {
+        "-PAHzLZWG_0LCjY-qsmu": 90
+      },
+      "setShowAnswer": {
+        "-PAHzLZWG_0LCjY-qsmu": false
+      },
+      "setQuestionCount": {
+        "-PAHzLZWG_0LCjY-qsmu": 100
+      },
+      "setNumber": {
+        "-PAHzLZWG_0LCjY-qsmu": 1
+      }
     }
   }
 }
